@@ -17,9 +17,9 @@ EPG_VIRI = [
 IZHODNA_DATOTEKA = "./filmi.json"
 CACHE_DATOTEKA = "./prevodi_cache.json"
 
-VELIKOST_PAKETA = 3
-PREMOR_MED_PAKETI = 8
-MAX_NOVIH_NA_ZAGON = 24
+VELIKOST_PAKETA = 1
+PREMOR_MED_PAKETI = 10
+MAX_NOVIH_NA_ZAGON = 15
 MAX_ZAPOREDNIH_NAPAK = 3
 
 KANALI_ZEMLJEVID = {
@@ -224,9 +224,7 @@ def prevedi_paket_z_gemini(postavke, api_key, izbrani_model=None):
             return {}, izbrani_model
 
     modeli = [
-        "gemini-2.5-flash-lite",
-        "gemini-flash-latest",
-        "gemini-2.5-flash"
+        "gemini-2.5-flash-lite"
     ]
 
     for model in modeli:
