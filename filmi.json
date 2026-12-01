@@ -1,40 +1,7 @@
 {
-  "posodobljeno": "01.12.2026 ob 09:23",
-  "stevilo_filmov": 232,
+  "posodobljeno": "01.12.2026 ob 09:36",
+  "stevilo_filmov": 229,
   "filmi": [
-    {
-      "kanal": "Cinemax",
-      "naslov": "Oklada",
-      "datum": "2026-12-01",
-      "ura": "07:25",
-      "trajanje": 100,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Didier i Bernard dvojica su muškaraca koji na prvi pogled nemaju ništa zajedničko, osim činjenice da su oženjeni dvjema sestrama. Jedne večere Didier i Bernard oklade se da prestanu pušiti."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Divlji, Divlji Svemir",
-      "datum": "2026-12-01",
-      "ura": "07:26",
-      "trajanje": 91,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Ovaj originalni HBO-ov dokumentarac promatra utrku za svrgavanje kozmičke dominacije Elona Muska i revoluciju u istraživanju svemira."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Carissa",
-      "datum": "2026-12-01",
-      "ura": "07:30",
-      "trajanje": 90,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "U mirnom selu, baka nagovara mladu ženu da se prijavi za posao na novom golfskom imanju koje se razvija u planinama."
-    },
     {
       "kanal": "HBO 3",
       "naslov": "Milijun Minuta",
