@@ -4,13 +4,17 @@ import xml.etree.ElementTree as ET
 import json
 import os
 import re
+import time
+import hashlib
 from datetime import datetime, timedelta
 
 EPG_VIRI = [
-    "https://epg.today/free/exyu.xml.gz"
+    "https://epgshare01.online/epgshare01/epg_ripper_SI1.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz"
 ]
 
-IZHODNA_DATOTEKA = "/volume1/web/filmi/filmi.json"
+IZHODNA_DATOTEKA = "./filmi.json"
+CACHE_DATOTEKA = "./prevodi_cache.json"
 
 KANALI_ZEMLJEVID = {
     "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1", "tv slovenija 1"],
@@ -42,16 +46,16 @@ KANALI_ZEMLJEVID = {
 }
 
 PRAVILA_ZVRSTI = {
-    "Komedija": ["komedij", "humor", "romantična komedij", "parodij", "satir", "duhovito", "šaljiv", "smešn"],
-    "Akcija": ["akcij", "boriln", "eksplozij", "napad", "boj", "plačanec", "agent", "vohun", "lov na", "zasledov"],
-    "Triler": ["triler", "napetost", "psihološk", "ugrabitev", "maščevanj", "sledenje", "nevarnost"],
-    "Kriminalka": ["kriminal", "detektiv", "policij", "preiskav", "umor", "morilec", "rop", "mafij", "zapornik", "zločin", "sodišč"],
+    "Komedija": ["komedij", "humor", "romantična komedij", "parodij", "satir", "duhovito", "šaljiv", "smešn", "comedy"],
+    "Akcija": ["akcij", "boriln", "eksplozij", "napad", "boj", "plačanec", "agent", "vohun", "lov na", "zasledov", "action"],
+    "Triler": ["triler", "napetost", "psihološk", "ugrabitev", "maščevanj", "sledenje", "nevarnost", "thriller"],
+    "Kriminalka": ["kriminal", "detektiv", "policij", "preiskav", "umor", "morilec", "rop", "mafij", "zapornik", "zločin", "sodišč", "crime"],
     "Drama": ["dram", "čustven", "družinsk", "odnos", "preizkušnj", "tragedij", "življenj"],
-    "ZF & Fantazija": ["znanstven", "fantazij", "vesolj", "čarovnic", "magij", "mutant", "robot", "prihodnost", "vesoljsk"],
-    "Grozljivka": ["grozljiv", "duhovi", "pošast", "demon", "krvav", "vampir", "zombi", "nočna mora"],
-    "Romantika": ["romant", "ljubezen", "ljubezens", "porok", "zaljub"],
-    "Pustolovščina": ["pustolov", "odprav", "potovanj", "otok", "zaklad", "džungl"],
-    "Družinski": ["družinsk", "otrošk", "božič", "mladinsk", "kuža", "pes"]
+    "ZF & Fantazija": ["znanstven", "fantazij", "vesolj", "čarovnic", "magij", "mutant", "robot", "prihodnost", "vesoljsk", "sci-fi", "fantasy"],
+    "Grozljivka": ["grozljiv", "duhovi", "pošast", "demon", "krvav", "vampir", "zombi", "nočna mora", "horror"],
+    "Romantika": ["romant", "ljubezen", "ljubezens", "porok", "zaljub", "romance"],
+    "Pustolovščina": ["pustolov", "odprav", "potovanj", "otok", "zaklad", "džungl", "adventure"],
+    "Družinski": ["družinsk", "otrošk", "božič", "mladinsk", "kuža", "pes", "family"]
 }
 
 def doloci_zvrsti(kategorije, naslov, opis):
@@ -69,17 +73,12 @@ def doloci_zvrsti(kategorije, naslov, opis):
 
 def ocisti_ime_kanala(ime):
     ime = ime.lower().strip()
-    ime = re.sub(r'\b(hd|fhd|uhd|4k|slo|si|hr|sr|ba|slovenija|hrvatska)\b', '', ime)
+    ime = re.sub(r'\b(hd|fhd|uhd|4k|slo|si|hr|slovenija|hrvatska)\b', '', ime)
     ime = re.sub(r'[^a-z0-9čšžćđ\s]', ' ', ime)
     return " ".join(ime.split())
 
-def poisci_tvoj_kanal(epg_ime, ch_id=""):
+def poisci_tvoj_kanal(epg_ime):
     cisto = ocisti_ime_kanala(epg_ime)
-    # Izloči očitno tuje različice kanala, če je v ID-ju ali imenu navedena druga država (razen HRT 2)
-    id_niz = ch_id.lower()
-    if any(oz in id_niz for oz in [".hr", ".rs", ".ba"]) and "hrt" not in cisto:
-        return None
-
     for prikazno_ime, vzdevki in KANALI_ZEMLJEVID.items():
         if cisto in vzdevki:
             return prikazno_ime
@@ -101,6 +100,117 @@ def pretvori_cas(xml_cas):
     cisti_cas = xml_cas.split(" ")[0]
     return datetime.strptime(cisti_cas, "%Y%m%d%H%M%S")
 
+def kljuc_prevoda(naslov, opis):
+    surovo = f"{naslov}||{opis}".strip()
+    return hashlib.sha256(surovo.encode("utf-8")).hexdigest()
+
+def nalozi_cache():
+    if os.path.exists(CACHE_DATOTEKA):
+        try:
+            with open(CACHE_DATOTEKA, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            return {}
+    return {}
+
+def shrani_cache(cache):
+    with open(CACHE_DATOTEKA, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=2)
+
+def prevedi_serijo_z_gemini(postavke, api_key):
+    if not api_key or not postavke:
+        return {}
+
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={api_key}"
+
+    navodilo = (
+        "Ti si natančen prevajalec za televizijski filmski spored. "
+        "Prevedi opise filmov v naravno, tekočo slovenščino. "
+        "Pri naslovih ohrani uveljavljena lastna imena, franšize ali že znane slovenske/izvirne naslove, sicer jih prevedi v slovenščino, kjer je smiselno. "
+        "Vrni IZKLJUČNO veljaven JSON seznam objektov s ključi 'id', 'naslov' in 'opis' brez dodatnega besedila ali markdown oznak."
+    )
+
+    payload = {
+        "contents": [
+            {
+                "parts": [
+                    {"text": navodilo + "\n\n" + json.dumps(postavke, ensure_ascii=False)}
+                ]
+            }
+        ],
+        "generationConfig": {
+            "temperature": 0.2,
+            "responseMimeType": "application/json"
+        }
+    }
+
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST"
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        besedilo = data["candidates"][0]["content"]["parts"][0]["text"]
+        prevedeno_seznam = json.loads(besedilo)
+        rezultat = {}
+        for item in prevedeno_seznam:
+            if isinstance(item, dict) and "id" in item:
+                rezultat[item["id"]] = {
+                    "naslov": (item.get("naslov") or "").strip(),
+                    "opis": (item.get("opis") or "").strip()
+                }
+        return rezultat
+    except Exception as e:
+        print(f"Opozorilo pri prevajanju z Gemini: {e}")
+        return {}
+
+def uporabi_prevode(filmi, cache):
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    za_prevod = []
+    videni_id = set()
+
+    for f in filmi:
+        k = kljuc_prevoda(f["naslov"], f["opis"])
+        if k not in cache and k not in videni_id and (f["naslov"] or f["opis"]):
+            videni_id.add(k)
+            za_prevod.append({
+                "id": k,
+                "naslov": f["naslov"],
+                "opis": f["opis"]
+            })
+
+    if api_key and za_prevod:
+        print(f"Prevajam {len(za_prevod)} novih filmov z Gemini API...")
+        velikost_serije = 20
+        for i in range(0, len(za_prevod), velikost_serije):
+            serija = za_prevod[i:i + velikost_serije]
+            prevedeno = prevedi_serijo_z_gemini(serija, api_key)
+            for item in serija:
+                pid = item["id"]
+                if pid in prevedeno:
+                    cache[pid] = {
+                        "naslov": prevedeno[pid]["naslov"] or item["naslov"],
+                        "opis": prevedeno[pid]["opis"] or item["opis"]
+                    }
+            if i + velikost_serije < len(za_prevod):
+                time.sleep(1.5)
+        shrani_cache(cache)
+    elif not api_key and za_prevod:
+        print("GEMINI_API_KEY ni nastavljen – prevajanje z UI je preskočeno.")
+
+    for f in filmi:
+        k = kljuc_prevoda(f["naslov"], f["opis"])
+        if k in cache:
+            if cache[k].get("naslov"):
+                f["naslov"] = cache[k]["naslov"]
+            if cache[k].get("opis"):
+                f["opis"] = cache[k]["opis"]
+        f["zanri"] = doloci_zvrsti([], f["naslov"], f["opis"])
+
 def zajemi():
     filmi = []
     videni_kljuci = set()
@@ -121,16 +231,12 @@ def zajemi():
 
         kanali_map = {}
         for channel in root.findall("channel"):
-            ch_id = channel.get("id", "")
-            # Preglej vse display-name oznake za kanal
-            for dn in channel.findall("display-name"):
-                if dn.text:
-                    ujeti_kanal = poisci_tvoj_kanal(dn.text, ch_id=ch_id)
-                    if ujeti_kanal:
-                        kanali_map[ch_id] = ujeti_kanal
-                        break
-
-        print(f"Najdenih ujemajočih kanalov v tem viru: {len(kanali_map)}")
+            ch_id = channel.get("id")
+            display_name = channel.find("display-name")
+            if ch_id and display_name is not None and display_name.text:
+                ujeti_kanal = poisci_tvoj_kanal(display_name.text)
+                if ujeti_kanal:
+                    kanali_map[ch_id] = ujeti_kanal
 
         for prog in root.findall("programme"):
             ch_id = prog.get("channel")
@@ -180,6 +286,9 @@ def zajemi():
             })
 
     filmi.sort(key=lambda x: (x["datum"], x["ura"], x["kanal"]))
+
+    cache = nalozi_cache()
+    uporabi_prevode(filmi, cache)
 
     izhod = {
         "posodobljeno": datetime.now().strftime("%d.%m.%Y ob %H:%M"),
