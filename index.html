@@ -7,16 +7,18 @@
   <style>
     :root {
       --bg: #0f1115;
-      --surface: #181b22;
-      --surface-2: #222732;
-      --border: #2c3240;
-      --text: #f3f5f8;
-      --muted: #9aa3b2;
+      --surface: #161920;
+      --surface-hover: #1c2029;
+      --border: #252b37;
+      --text: #f2f4f8;
+      --muted: #8e98a8;
       --accent: #ff6a00;
-      --accent-soft: rgba(255, 106, 0, 0.16);
-      --chip-bg: #202530;
-      --chip-active: #ff6a00;
-      --chip-active-text: #ffffff;
+      --accent-soft: rgba(255, 106, 0, 0.14);
+      --chip-bg: transparent;
+      --chip-border: #272d3a;
+      --chip-active-bg: rgba(255, 106, 0, 0.18);
+      --chip-active-border: rgba(255, 106, 0, 0.65);
+      --chip-active-text: #ff8533;
     }
 
     * {
@@ -36,15 +38,15 @@
     .app {
       max-width: 780px;
       margin: 0 auto;
-      padding: 14px 14px 48px;
+      padding: 12px 14px 48px;
     }
 
     header.top-bar {
       position: static;
       background: var(--bg);
-      padding: 10px 0 12px;
+      padding: 4px 0 12px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .title-row {
@@ -57,69 +59,56 @@
 
     h1 {
       margin: 0;
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 700;
       letter-spacing: 0.2px;
+      color: var(--text);
+    }
+
+    h1 span {
       color: var(--accent);
     }
 
     .updated {
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       color: var(--muted);
       white-space: nowrap;
     }
 
-    .filter-group {
-      margin-top: 10px;
-    }
-
-    .filter-label {
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-
-    .chips-scroll {
+    .filter-row {
       display: flex;
-      gap: 8px;
+      gap: 6px;
       overflow-x: auto;
-      padding-bottom: 4px;
+      padding: 2px 0;
+      margin-top: 6px;
       scrollbar-width: none;
     }
 
-    .chips-scroll::-webkit-scrollbar {
+    .filter-row::-webkit-scrollbar {
       display: none;
-    }
-
-    .chips-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
     }
 
     .chip {
       background: var(--chip-bg);
-      color: var(--text);
-      border: 1px solid var(--border);
+      color: var(--muted);
+      border: 1px solid var(--chip-border);
       border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 0.84rem;
+      padding: 5px 11px;
+      font-size: 0.8rem;
       font-weight: 500;
       cursor: pointer;
       white-space: nowrap;
-      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
     }
 
     .chip:hover {
-      border-color: #465066;
+      color: var(--text);
+      border-color: #3a4354;
     }
 
     .chip.active {
-      background: var(--chip-active);
-      border-color: var(--chip-active);
+      background: var(--chip-active-bg);
+      border-color: var(--chip-active-border);
       color: var(--chip-active-text);
       font-weight: 600;
     }
@@ -128,13 +117,14 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin: 12px 2px 10px;
-      font-size: 0.85rem;
+      margin: 8px 2px 10px;
+      font-size: 0.8rem;
       color: var(--muted);
     }
 
     .meta-row strong {
       color: var(--text);
+      font-weight: 600;
     }
 
     .movies-list {
@@ -144,16 +134,56 @@
     }
 
     .movie-card {
+      position: relative;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 12px 14px;
+      padding: 12px 14px 12px 16px;
+      overflow: hidden;
       transition: border-color 0.15s ease, background 0.15s ease;
     }
 
     .movie-card:hover {
-      border-color: #454e63;
-      background: var(--surface-2);
+      border-color: #363f50;
+      background: var(--surface-hover);
+    }
+
+    /* Zgornja in spodnja tanka oranžna črta, ki obkroži vogala */
+    .movie-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 12px;
+      pointer-events: none;
+      border: 1.5px solid var(--accent);
+      -webkit-mask-image: linear-gradient(to right, #000 0%, #000 28px, transparent 56px);
+      mask-image: linear-gradient(to right, #000 0%, #000 28px, transparent 56px);
+    }
+
+    /* Debelejši navpični levi rob, ki se proti zgornjemu in spodnjemu vogalu zoži */
+    .movie-card::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 4.5px;
+      pointer-events: none;
+      background: var(--accent);
+      -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0px,
+        #000 18px,
+        #000 calc(100% - 18px),
+        transparent 100%
+      );
+      mask-image: linear-gradient(
+        to bottom,
+        transparent 0px,
+        #000 18px,
+        #000 calc(100% - 18px),
+        transparent 100%
+      );
     }
 
     .card-top {
@@ -175,7 +205,7 @@
       background: var(--accent-soft);
       color: var(--accent);
       font-weight: 700;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       padding: 2px 8px;
       border-radius: 6px;
       flex-shrink: 0;
@@ -183,7 +213,7 @@
 
     .channel-name {
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: #e2e7f0;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -191,7 +221,7 @@
     }
 
     .duration {
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--muted);
       white-space: nowrap;
       flex-shrink: 0;
@@ -211,9 +241,9 @@
     }
 
     .genre-tag {
-      font-size: 0.75rem;
-      background: var(--chip-bg);
-      color: #c7d0df;
+      font-size: 0.73rem;
+      background: rgba(255, 255, 255, 0.03);
+      color: #b5bfd0;
       border: 1px solid var(--border);
       border-radius: 6px;
       padding: 2px 8px;
@@ -223,8 +253,8 @@
       margin-top: 10px;
       padding-top: 10px;
       border-top: 1px solid var(--border);
-      font-size: 0.9rem;
-      color: #d6dce6;
+      font-size: 0.89rem;
+      color: #d4dae4;
       display: block;
       white-space: pre-line;
     }
@@ -243,29 +273,17 @@
   <div class="app">
     <header class="top-bar">
       <div class="title-row">
-        <h1>T-2 Filmi</h1>
+        <h1><span>T-2</span> Filmi</h1>
         <div class="updated" id="updatedAt">Nalagam...</div>
       </div>
 
-      <div class="filter-group">
-        <div class="filter-label">Dan</div>
-        <div class="chips-scroll" id="dayFilters"></div>
-      </div>
-
-      <div class="filter-group">
-        <div class="filter-label">Od ure dalje</div>
-        <div class="chips-scroll" id="hourFilters"></div>
-      </div>
-
-      <div class="filter-group">
-        <div class="filter-label">Zvrst</div>
-        <div class="chips-wrap" id="genreFilters"></div>
-      </div>
+      <div class="filter-row" id="dayFilters" aria-label="Dan"></div>
+      <div class="filter-row" id="hourFilters" aria-label="Od ure dalje"></div>
+      <div class="filter-row" id="genreFilters" aria-label="Zvrst"></div>
     </header>
 
     <div class="meta-row">
       <div>Najdenih filmov: <strong id="movieCount">0</strong></div>
-      <div>Opisi so prikazani samodejno</div>
     </div>
 
     <main class="movies-list" id="moviesList"></main>
