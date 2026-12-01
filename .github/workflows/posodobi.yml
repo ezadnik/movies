@@ -22,7 +22,7 @@ jobs:
 
       - name: Zaženi skripto za zajem sporeda
         run: |
-          sed -i 's|/volume1/web/filmi/filmi.json|filmi.json|g' zajemi_spored.py
+          python -c "p='zajemi_spored.py'; s=open(p,encoding='utf-8').read().replace('/volume1/web/filmi/filmi.json','filmi.json'); open(p,'w',encoding='utf-8').write(s)"
           python zajemi_spored.py
 
       - name: Shrani posodobljen filmi.json na GitHub
