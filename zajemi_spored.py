@@ -17,6 +17,10 @@ EPG_VIRI = [
 IZHODNA_DATOTEKA = "./filmi.json"
 CACHE_DATOTEKA = "./prevodi_cache.json"
 
+VELIKOST_PAKETA = 5
+PREMOR_MED_PAKETI = 6
+MAX_NOVIH_NA_ZAGON = 30
+
 KANALI_ZEMLJEVID = {
     "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1", "tv slovenija 1"],
     "TV SLO 2": ["tv slo 2", "slo 2", "slovenija 2", "tv slovenija 2"],
@@ -105,13 +109,19 @@ def kljuc_prevoda(naslov, opis):
     surovo = f"{naslov}||{opis}".strip()
     return hashlib.sha256(surovo.encode("utf-8")).hexdigest()
 
+def kljuc_naslova(naslov):
+    cisto = " ".join((naslov or "").lower().strip().split())
+    return hashlib.sha256(cisto.encode("utf-8")).hexdigest()
+
 def nalozi_cache():
     if os.path.exists(CACHE_DATOTEKA):
         try:
             with open(CACHE_DATOTEKA, "r", encoding="utf-8") as f:
-                return json.load(f)
+                data = json.load(f)
+                if isinstance(data, dict):
+                    return data
         except Exception:
-            return {}
+            pass
     return {}
 
 def shrani_cache(cache):
@@ -130,9 +140,14 @@ def najdi_razpolozljivi_model(api_key):
             ime = m.get("name", "").replace("models/", "")
             if "generateContent" in metode:
                 imena.append(ime)
-        print("Razpoložljivi modeli za ta ključ:", imena)
+        for prednost in ["gemini-2.5-flash-lite", "gemini-flash-latest", "gemini-2.5-flash"]:
+            if prednost in imena:
+                return prednost
         for ime in imena:
-            if "flash" in ime:
+            if "flash" in ime and "lite" in ime:
+                return ime
+        for ime in imena:
+            if "flash" in ime and "image" not in ime and "tts" not in ime:
                 return ime
         return imena[0] if imena else None
     except Exception as e:
@@ -166,19 +181,19 @@ def poklici_gemini_model(model, data_bytes, api_key):
                 if e.code == 404 and api_ver == "v1beta":
                     break
                 if e.code in (429, 503) and poskus < 2:
-                    cakalni_cas = (poskus + 1) * 5
+                    cakalni_cas = (poskus + 1) * 7
                     print(f"Čakam {cakalni_cas}s zaradi {e.code} pri {model}...")
                     time.sleep(cakalni_cas)
                     continue
                 raise
 
-def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
+def prevedi_paket_z_gemini(postavke, api_key, izbrani_model=None):
     if not api_key or not postavke:
         return {}, izbrani_model
 
     navodilo = (
         "Ti si natančen prevajalec za televizijski filmski spored. "
-        "Prevedi opise filmov v naravno, tekočo slovenščino. "
+        "Prevedi naslove in opise filmov v naravno, tekočo slovenščino. "
         "Pri naslovih ohrani uveljavljena lastna imena, franšize ali že znane slovenske/izvirne naslove, sicer jih prevedi v slovenščino, kjer je smiselno. "
         "Vrni IZKLJUČNO veljaven JSON seznam objektov s ključi 'id', 'naslov' in 'opis' brez dodatnega besedila ali markdown oznak."
     )
@@ -204,13 +219,12 @@ def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
             rez = poklici_gemini_model(izbrani_model, data_bytes, api_key)
             return rez, izbrani_model
         except Exception as e:
-            print(f"Opozorilo pri prevajanju z Gemini ({izbrani_model}): {e}")
+            print(f"Opozorilo pri prevajanju ({izbrani_model}): {e}")
             return {}, izbrani_model
 
     modeli = [
         "gemini-2.5-flash-lite",
         "gemini-flash-latest",
-        "gemini-3-flash-preview",
         "gemini-2.5-flash"
     ]
 
@@ -218,28 +232,39 @@ def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
         try:
             rez = poklici_gemini_model(model, data_bytes, api_key)
             if rez:
+                print(f"Uspešno povezan z modelom: {model}")
                 return rez, model
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 continue
-            print(f"Opozorilo pri prevajanju z Gemini ({model}): {e}")
+            print(f"Opozorilo pri prevajanju ({model}): {e}")
             return {}, None
         except Exception as e:
-            print(f"Opozorilo pri prevajanju z Gemini ({model}): {e}")
+            print(f"Opozorilo pri prevajanju ({model}): {e}")
             return {}, None
 
     nadomestni_model = najdi_razpolozljivi_model(api_key)
     if nadomestni_model:
-        print(f"Uporabljam zaznani model Gemini: {nadomestni_model}")
         try:
             rez = poklici_gemini_model(nadomestni_model, data_bytes, api_key)
-            return rez, nadomestni_model
+            if rez:
+                print(f"Uspešno povezan z modelom: {nadomestni_model}")
+                return rez, nadomestni_model
         except Exception as e:
-            print(f"Opozorilo pri prevajanju z Gemini ({nadomestni_model}): {e}")
+            print(f"Opozorilo pri prevajanju ({nadomestni_model}): {e}")
             return {}, nadomestni_model
 
-    print("Opozorilo pri prevajanju z Gemini: nobeden od modelov ni vrnil uspešnega odgovora.")
+    print("Opozorilo: prevajanje trenutno ni uspelo.")
     return {}, None
+
+def najdi_v_cache(cache, film):
+    k1 = kljuc_prevoda(film["naslov"], film["opis"])
+    if k1 in cache and isinstance(cache[k1], dict):
+        return cache[k1]
+    k2 = kljuc_naslova(film["naslov"])
+    if k2 in cache and isinstance(cache[k2], dict):
+        return cache[k2]
+    return None
 
 def uporabi_prevode(filmi, cache):
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -247,42 +272,61 @@ def uporabi_prevode(filmi, cache):
     videni_id = set()
 
     for f in filmi:
+        if najdi_v_cache(cache, f) is not None:
+            continue
         k = kljuc_prevoda(f["naslov"], f["opis"])
-        if k not in cache and k not in videni_id and (f["naslov"] or f["opis"]):
+        if k not in videni_id and (f["naslov"] or f["opis"]):
             videni_id.add(k)
             za_prevod.append({
                 "id": k,
+                "naslov_kljuc": kljuc_naslova(f["naslov"]),
                 "naslov": f["naslov"],
                 "opis": f["opis"]
             })
 
     if api_key and za_prevod:
-        print(f"Prevajam {len(za_prevod)} novih filmov z Gemini API...")
-        velikost_serije = 10
+        omejeni_seznam = za_prevod[:MAX_NOVIH_NA_ZAGON]
+        print(f"Neprevedenih filmov: {len(za_prevod)}. V tem zagonu prevajam največ {len(omejeni_seznam)}...")
         izbrani_model = None
-        for i in range(0, len(za_prevod), velikost_serije):
-            serija = za_prevod[i:i + velikost_serije]
-            prevedeno, izbrani_model = prevedi_serijo_z_gemini(serija, api_key, izbrani_model)
-            for item in serija:
+        prevedenih_stevec = 0
+
+        for i in range(0, len(omejeni_seznam), VELIKOST_PAKETA):
+            paket = omejeni_seznam[i:i + VELIKOST_PAKETA]
+            vhod_za_model = [
+                {"id": x["id"], "naslov": x["naslov"], "opis": x["opis"]}
+                for x in paket
+            ]
+            prevedeno, izbrani_model = prevedi_paket_z_gemini(vhod_za_model, api_key, izbrani_model)
+
+            for item in paket:
                 pid = item["id"]
                 if pid in prevedeno:
-                    cache[pid] = {
+                    vnos = {
                         "naslov": prevedeno[pid]["naslov"] or item["naslov"],
                         "opis": prevedeno[pid]["opis"] or item["opis"]
                     }
+                    cache[pid] = vnos
+                    cache[item["naslov_kljuc"]] = vnos
+                    prevedenih_stevec += 1
+
             shrani_cache(cache)
-            if i + velikost_serije < len(za_prevod):
-                time.sleep(4)
+
+            if i + VELIKOST_PAKETA < len(omejeni_seznam):
+                time.sleep(PREMOR_MED_PAKETI)
+
+        print(f"V tem zagonu uspešno prevedenih novih filmov: {prevedenih_stevec}.")
     elif not api_key and za_prevod:
-        print("GEMINI_API_KEY ni nastavljen – prevajanje z UI je preskočeno.")
+        print("GEMINI_API_KEY ni nastavljen – prevajanje je preskočeno.")
+    else:
+        print("Vsi filmi imajo že prevod v predpomnilniku.")
 
     for f in filmi:
-        k = kljuc_prevoda(f["naslov"], f["opis"])
-        if k in cache:
-            if cache[k].get("naslov"):
-                f["naslov"] = cache[k]["naslov"]
-            if cache[k].get("opis"):
-                f["opis"] = cache[k]["opis"]
+        prevod = najdi_v_cache(cache, f)
+        if prevod:
+            if prevod.get("naslov"):
+                f["naslov"] = prevod["naslov"]
+            if prevod.get("opis"):
+                f["opis"] = prevod["opis"]
         f["zanri"] = doloci_zvrsti([], f["naslov"], f["opis"])
 
 def zajemi():
