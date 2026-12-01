@@ -88,9 +88,11 @@
       display: none;
     }
 
-    .filter-row.genres-row {
-      flex-wrap: wrap;
-      overflow-x: visible;
+    @media (min-width: 768px) {
+      .filter-row.genres-row {
+        flex-wrap: wrap;
+        overflow-x: visible;
+      }
     }
 
     .chip {
