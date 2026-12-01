@@ -7,9 +7,7 @@ import re
 from datetime import datetime, timedelta
 
 EPG_VIRI = [
-    "https://epg.today/free/exyu.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_SI1.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz"
+    "https://epg.today/free/exyu.xml.gz"
 ]
 
 IZHODNA_DATOTEKA = "/volume1/web/filmi/filmi.json"
