@@ -1,29 +1,7 @@
 {
-  "posodobljeno": "01.12.2026 ob 10:17",
-  "stevilo_filmov": 227,
+  "posodobljeno": "01.12.2026 ob 10:39",
+  "stevilo_filmov": 225,
   "filmi": [
-    {
-      "kanal": "HBO",
-      "naslov": "Harry Potter I Odaja Tajni",
-      "datum": "2026-12-01",
-      "ura": "08:31",
-      "trajanje": 159,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Mladi čarobnjak Harry Potter i njegovi prijatelji Ron Weasley i Hermiona Granger suočavaju se s novim izazovima u drugom razredu Škole vještičarenja i čarobnjaštva Hogwarts dok pokušavaju otkriti..."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Sretan Škotski Božić",
-      "datum": "2026-12-01",
-      "ura": "08:35",
-      "trajanje": 100,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Otuđeni brat i sestra Lindsay i Brad Morgan putuju u Škotsku za Božić kako bi posjetili svoju majku, koja ima tajnu koju čuva od njihova djetinjstva."
-    },
     {
       "kanal": "CineStar 2",
       "naslov": "Sve O Meni",
