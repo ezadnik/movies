@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>T-2 Filmski Spored</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background-color: #0a0a0c;
+    color: #f0f0f5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    padding: 24px 36px;
+    font-size: 20px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #222;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+  }
+  h1 { font-size: 32px; color: #ff6600; letter-spacing: 0.5px; }
+  .meta { font-size: 16px; color: #888; }
+
+  .filter-skupina {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .filter-oznaka {
+    font-weight: bold;
+    color: #aaa;
+    min-width: 110px;
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+  button.chip {
+    background-color: #1c1c22;
+    color: #ddd;
+    border: 2px solid #333;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 19px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  button.chip:hover, button.chip:focus {
+    border-color: #ff6600;
+    outline: none;
+  }
+  button.chip.aktiven {
+    background-color: #ff6600;
+    color: #000;
+    border-color: #ff6600;
+    font-weight: bold;
+  }
+
+  #rezultati-stevec {
+    margin: 20px 0 14px 0;
+    font-size: 18px;
+    color: #999;
+  }
+
+  .film-kartica {
+    background-color: #141418;
+    border: 1px solid #26262e;
+    border-left: 5px solid #ff6600;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 14px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+  }
+  .film-cas {
+    min-width: 150px;
+    text-align: left;
+  }
+  .ura {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+  }
+  .kanal {
+    font-size: 18px;
+    color: #ff8833;
+    font-weight: bold;
+    margin-top: 4px;
+  }
+  .trajanje {
+    font-size: 15px;
+    color: #777;
+    margin-top: 2px;
+  }
+  .film-vsebina { flex: 1; }
+  .naslov {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 6px;
+  }
+  .zanri-oznake {
+    margin-bottom: 8px;
+  }
+  .zanr-tag {
+    display: inline-block;
+    background-color: #252530;
+    color: #bbb;
+    font-size: 14px;
+    padding: 3px 10px;
+    border-radius: 4px;
+    margin-right: 6px;
+  }
+  .opis {
+    font-size: 18px;
+    color: #b5b5c0;
+    line-height: 1.45;
+  }
+  .prazno {
+    text-align: center;
+    padding: 50px;
+    color: #777;
+    font-size: 24px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>T-2 Filmski Spored</h1>
+  <div class="meta" id="zadnja-posodobitev">Nalagam spored ...</div>
+</header>
+
+<div class="filter-skupina" id="filter-dnevi">
+  <span class="filter-oznaka">Dan:</span>
+</div>
+
+<div class="filter-skupina" id="filter-ure">
+  <span class="filter-oznaka">Od ure:</span>
+  <button class="chip aktiven" data-ura="00:00">Vse ure</button>
+  <button class="chip" data-ura="18:00">18:00+</button>
+  <button class="chip" data-ura="20:00">20:00+</button>
+  <button class="chip" data-ura="21:00">21:00+</button>
+  <button class="chip" data-ura="22:00">22:00+</button>
+</div>
+
+<div class="filter-skupina" id="filter-zanri">
+  <span class="filter-oznaka">Zvrst:</span>
+  <button class="chip aktiven" data-zanr="VSE">Vse zvrsti</button>
+</div>
+
+<div id="rezultati-stevec"></div>
+<div id="seznam-filmov"></div>
+
+<script>
+  var vsiFilmi = [];
+  var izbranDatum = "";
+  var izbranaUra = "00:00";
+  var izbraniZanri = []; // prazen seznam = vse zvrsti
+
+  function formatirajDatumOznako(datumStr) {
+    var deli = datumStr.split("-");
+    var d = new Date(parseInt(deli[0], 10), parseInt(deli[1], 10) - 1, parseInt(deli[2], 10));
+    var danes = new Date();
+    danes.setHours(0, 0, 0, 0);
+    var razlikaDni = Math.round((d - danes) / (1000 * 60 * 60 * 24));
+
+    var dneviTedna = ["Nedelja", "Ponedeljek", "Torek", "Sreda", "Četrtek", "Petek", "Sobota"];
+    var imeDneva = dneviTedna[d.getDay()];
+    var datumIzpis = deli[2] + "." + deli[1] + ".";
+
+    if (razlikaDni === 0) return "Danes (" + datumIzpis + ")";
+    if (razlikaDni === 1) return "Jutri (" + datumIzpis + ")";
+    return imeDneva + " (" + datumIzpis + ")";
+  }
+
+  function naloziPodatke() {
+    var xhr = new XMLHttpRequest();
+    xhr.open("GET", "filmi.json?t=" + new Date().getTime(), true);
+    xhr.onreadystatechange = function() {
+      if (xhr.readyState === 4) {
+        if (xhr.status === 200) {
+          var podatki = JSON.parse(xhr.responseText);
+          document.getElementById("zadnja-posodobitev").innerText = "Posodobljeno: " + podatki.posodobljeno;
+          vsiFilmi = podatki.filmi || [];
+          inicializirajFiltre();
+          osveziPrikaz();
+        } else {
+          document.getElementById("seznam-filmov").innerHTML =
+            '<div class="prazno">Datoteka filmi.json še ni ustvarjena. Na NAS-u zaženi skripto zajemi_spored.py.</div>';
+        }
+      }
+    };
+    xhr.send();
+  }
+
+  function inicializirajFiltre() {
+    var datumiSet = {};
+    var zanriSet = {};
+
+    for (var i = 0; i < vsiFilmi.length; i++) {
+      var f = vsiFilmi[i];
+      datumiSet[f.datum] = true;
+      for (var j = 0; j < f.zanri.length; j++) {
+        var z = f.zanri[j];
+        if (z.toLowerCase() !== "film" && z.toLowerCase() !== "movie") {
+          zanriSet[z] = (zanriSet[z] || 0) + 1;
+        }
+      }
+    }
+
+    // Gumbi za dneve
+    var datumi = Object.keys(datumiSet).sort();
+    var dneviKontejner = document.getElementById("filter-dnevi");
+    for (var k = 0; k < datumi.length; k++) {
+      var btn = document.createElement("button");
+      btn.className = "chip" + (k === 0 ? " aktiven" : "");
+      btn.setAttribute("data-datum", datumi[k]);
+      btn.innerText = formatirajDatumOznako(datumi[k]);
+      btn.onclick = function() {
+        var vsi = dneviKontejner.querySelectorAll(".chip");
+        for (var x = 0; x < vsi.length; x++) vsi[x].classList.remove("aktiven");
+        this.classList.add("aktiven");
+        izbranDatum = this.getAttribute("data-datum");
+        osveziPrikaz();
+      };
+      dneviKontejner.appendChild(btn);
+    }
+    if (datumi.length > 0) izbranDatum = datumi[0];
+
+    // Gumbi za ure
+    var ureKontejner = document.getElementById("filter-ure");
+    var ureGumbi = ureKontejner.querySelectorAll(".chip");
+    for (var u = 0; u < ureGumbi.length; u++) {
+      ureGumbi[u].onclick = function() {
+        for (var x = 0; x < ureGumbi.length; x++) ureGumbi[x].classList.remove("aktiven");
+        this.classList.add("aktiven");
+        izbranaUra = this.getAttribute("data-ura");
+        osveziPrikaz();
+      };
+    }
+
+    // Gumbi za žanre (večizbirni - lahko obkljukaš več zvrsti hkrati)
+    var zanri = Object.keys(zanriSet).sort();
+    var zanriKontejner = document.getElementById("filter-zanri");
+    var gumbVse = zanriKontejner.querySelector('[data-zanr="VSE"]');
+
+    gumbVse.onclick = function() {
+      izbraniZanri = [];
+      var vsi = zanriKontejner.querySelectorAll(".chip");
+      for (var x = 0; x < vsi.length; x++) vsi[x].classList.remove("aktiven");
+      gumbVse.classList.add("aktiven");
+      osveziPrikaz();
+    };
+
+    for (var m = 0; m < zanri.length; m++) {
+      var zBtn = document.createElement("button");
+      zBtn.className = "chip";
+      zBtn.setAttribute("data-zanr", zanri[m]);
+      zBtn.innerText = zanri[m];
+      zBtn.onclick = function() {
+        var zVal = this.getAttribute("data-zanr");
+        var idx = izbraniZanri.indexOf(zVal);
+        if (idx > -1) {
+          izbraniZanri.splice(idx, 1);
+          this.classList.remove("aktiven");
+        } else {
+          izbraniZanri.push(zVal);
+          this.classList.add("aktiven");
+        }
+
+        if (izbraniZanri.length === 0) {
+          gumbVse.classList.add("aktiven");
+        } else {
+          gumbVse.classList.remove("aktiven");
+        }
+        osveziPrikaz();
+      };
+      zanriKontejner.appendChild(zBtn);
+    }
+  }
+
+  function osveziPrikaz() {
+    var filtrirani = [];
+    for (var i = 0; i < vsiFilmi.length; i++) {
+      var f = vsiFilmi[i];
+      if (izbranDatum && f.datum !== izbranDatum) continue;
+      if (f.ura < izbranaUra) continue;
+
+      if (izbraniZanri.length > 0) {
+        var imaZanr = false;
+        for (var j = 0; j < f.zanri.length; j++) {
+          if (izbraniZanri.indexOf(f.zanri[j]) > -1) {
+            imaZanr = true;
+            break;
+          }
+        }
+        if (!imaZanr) continue;
+      }
+      filtrirani.push(f);
+    }
+
+    document.getElementById("rezultati-stevec").innerText = "Najdenih filmov: " + filtrirani.length;
+    var kontejner = document.getElementById("seznam-filmov");
+
+    if (filtrirani.length === 0) {
+      kontejner.innerHTML = '<div class="prazno">Za izbrane filtre ni najdenih filmov.</div>';
+      return;
+    }
+
+    var html = "";
+    for (var k = 0; k < filtrirani.length; k++) {
+      var film = filtrirani[k];
+      var zanriHtml = "";
+      for (var z = 0; z < film.zanri.length; z++) {
+        zanriHtml += '<span class="zanr-tag">' + film.zanri[z] + '</span>';
+      }
+
+      html += '<div class="film-kartica">' +
+                '<div class="film-cas">' +
+                  '<div class="ura">' + film.ura + '</div>' +
+                  '<div class="kanal">' + film.kanal + '</div>' +
+                  '<div class="trajanje">' + film.trajanje + ' min</div>' +
+                '</div>' +
+                '<div class="film-vsebina">' +
+                  '<div class="naslov">' + film.naslov + '</div>' +
+                  '<div class="zanri-oznake">' + zanriHtml + '</div>' +
+                  '<div class="opis">' + film.opis + '</div>' +
+                '</div>' +
+              '</div>';
+    }
+    kontejner.innerHTML = html;
+  }
+
+  naloziPodatke();
+</script>
+</body>
+</html>
