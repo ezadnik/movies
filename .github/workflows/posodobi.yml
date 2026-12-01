@@ -1,0 +1,33 @@
+name: Posodobi T-2 filme
+
+on:
+  schedule:
+    - cron: '0 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  posodobi:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prenesi repozitorij
+        uses: actions/checkout@v4
+
+      - name: Nastavi Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Zaženi skripto za zajem sporeda
+        run: |
+          sed -i 's|/volume1/web/filmi/filmi.json|filmi.json|g' zajemi_spored.py
+          python zajemi_spored.py
+
+      - name: Shrani posodobljen filmi.json na GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add filmi.json
+          git diff --staged --quiet || (git commit -m "Posodobi filmi.json" && git push)
