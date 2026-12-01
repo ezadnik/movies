@@ -1,51 +1,7 @@
 {
-  "posodobljeno": "01.12.2026 ob 10:54",
-  "stevilo_filmov": 225,
+  "posodobljeno": "01.12.2026 ob 11:16",
+  "stevilo_filmov": 221,
   "filmi": [
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Sve O Meni",
-      "datum": "2026-12-01",
-      "ura": "08:55",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Dolina Ruhr, Njemačka, 1972. g. Hans-Peter je debeljuškasti devetogodišnjak koji odrasta u sigurnosti svoje obitelji i rođaka željnih zabave."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Oblačno S Ćuftama",
-      "datum": "2026-12-01",
-      "ura": "08:57",
-      "trajanje": 88,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Ekscentrični mladi izumitelj Flint Lockwood živi u gradiću Affenfels, gdje se sve vrti oko sardina, ali on je odlučan u svojoj namjeri da to promijeni."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Bumerang",
-      "datum": "2026-12-01",
-      "ura": "09:00",
-      "trajanje": 85,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "\"Bumerang\" je zanimljiva studija odnosa, novih i starih, i fascinantan prikaz suvremenog života i običaja u Teheranu."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Dva Tužitelja",
-      "datum": "2026-12-01",
-      "ura": "09:05",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "U SSSR-u 1937. godine novoimenovani tužitelj istražuje slučaj disidentskog boljševičkog pisca koji je nepravedno zatvoren i mučen."
-    },
     {
       "kanal": "STAR Movies",
       "naslov": "Što Je Novo S Morganima",
