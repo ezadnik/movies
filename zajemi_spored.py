@@ -140,25 +140,31 @@ def najdi_razpolozljivi_model(api_key):
         return None
 
 def poklici_gemini_model(model, data_bytes, api_key):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-    req = urllib.request.Request(
-        url,
-        data=data_bytes,
-        headers={"Content-Type": "application/json"},
-        method="POST"
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    besedilo = data["candidates"][0]["content"]["parts"][0]["text"]
-    prevedeno_seznam = json.loads(besedilo)
-    rezultat = {}
-    for item in prevedeno_seznam:
-        if isinstance(item, dict) and "id" in item:
-            rezultat[item["id"]] = {
-                "naslov": (item.get("naslov") or "").strip(),
-                "opis": (item.get("opis") or "").strip()
-            }
-    return rezultat
+    for api_ver in ["v1beta", "v1"]:
+        url = f"https://generativelanguage.googleapis.com/{api_ver}/models/{model}:generateContent?key={api_key}"
+        req = urllib.request.Request(
+            url,
+            data=data_bytes,
+            headers={"Content-Type": "application/json"},
+            method="POST"
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            besedilo = data["candidates"][0]["content"]["parts"][0]["text"]
+            prevedeno_seznam = json.loads(besedilo)
+            rezultat = {}
+            for item in prevedeno_seznam:
+                if isinstance(item, dict) and "id" in item:
+                    rezultat[item["id"]] = {
+                        "naslov": (item.get("naslov") or "").strip(),
+                        "opis": (item.get("opis") or "").strip()
+                    }
+            return rezultat
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and api_ver == "v1beta":
+                continue
+            raise
 
 def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
     if not api_key or not postavke:
@@ -196,9 +202,10 @@ def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
             return {}, izbrani_model
 
     modeli = [
-        "gemini-2.0-flash",
-        "gemini-2.5-flash",
-        "gemini-1.5-flash"
+        "gemini-flash-latest",
+        "gemini-2.5-flash-lite",
+        "gemini-3-flash-preview",
+        "gemini-2.5-flash"
     ]
 
     for model in modeli:
