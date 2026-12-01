@@ -142,29 +142,35 @@ def najdi_razpolozljivi_model(api_key):
 def poklici_gemini_model(model, data_bytes, api_key):
     for api_ver in ["v1beta", "v1"]:
         url = f"https://generativelanguage.googleapis.com/{api_ver}/models/{model}:generateContent?key={api_key}"
-        req = urllib.request.Request(
-            url,
-            data=data_bytes,
-            headers={"Content-Type": "application/json"},
-            method="POST"
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            besedilo = data["candidates"][0]["content"]["parts"][0]["text"]
-            prevedeno_seznam = json.loads(besedilo)
-            rezultat = {}
-            for item in prevedeno_seznam:
-                if isinstance(item, dict) and "id" in item:
-                    rezultat[item["id"]] = {
-                        "naslov": (item.get("naslov") or "").strip(),
-                        "opis": (item.get("opis") or "").strip()
-                    }
-            return rezultat
-        except urllib.error.HTTPError as e:
-            if e.code == 404 and api_ver == "v1beta":
-                continue
-            raise
+        for poskus in range(3):
+            req = urllib.request.Request(
+                url,
+                data=data_bytes,
+                headers={"Content-Type": "application/json"},
+                method="POST"
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                besedilo = data["candidates"][0]["content"]["parts"][0]["text"]
+                prevedeno_seznam = json.loads(besedilo)
+                rezultat = {}
+                for item in prevedeno_seznam:
+                    if isinstance(item, dict) and "id" in item:
+                        rezultat[item["id"]] = {
+                            "naslov": (item.get("naslov") or "").strip(),
+                            "opis": (item.get("opis") or "").strip()
+                        }
+                return rezultat
+            except urllib.error.HTTPError as e:
+                if e.code == 404 and api_ver == "v1beta":
+                    break
+                if e.code in (429, 503) and poskus < 2:
+                    cakalni_cas = (poskus + 1) * 5
+                    print(f"Čakam {cakalni_cas}s zaradi {e.code} pri {model}...")
+                    time.sleep(cakalni_cas)
+                    continue
+                raise
 
 def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
     if not api_key or not postavke:
@@ -202,8 +208,8 @@ def prevedi_serijo_z_gemini(postavke, api_key, izbrani_model=None):
             return {}, izbrani_model
 
     modeli = [
-        "gemini-flash-latest",
         "gemini-2.5-flash-lite",
+        "gemini-flash-latest",
         "gemini-3-flash-preview",
         "gemini-2.5-flash"
     ]
@@ -252,7 +258,7 @@ def uporabi_prevode(filmi, cache):
 
     if api_key and za_prevod:
         print(f"Prevajam {len(za_prevod)} novih filmov z Gemini API...")
-        velikost_serije = 20
+        velikost_serije = 10
         izbrani_model = None
         for i in range(0, len(za_prevod), velikost_serije):
             serija = za_prevod[i:i + velikost_serije]
@@ -264,9 +270,9 @@ def uporabi_prevode(filmi, cache):
                         "naslov": prevedeno[pid]["naslov"] or item["naslov"],
                         "opis": prevedeno[pid]["opis"] or item["opis"]
                     }
+            shrani_cache(cache)
             if i + velikost_serije < len(za_prevod):
-                time.sleep(1.5)
-        shrani_cache(cache)
+                time.sleep(4)
     elif not api_key and za_prevod:
         print("GEMINI_API_KEY ni nastavljen – prevajanje z UI je preskočeno.")
 
