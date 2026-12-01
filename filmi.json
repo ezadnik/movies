@@ -1,18 +1,7 @@
 {
-  "posodobljeno": "01.12.2026 ob 08:47",
-  "stevilo_filmov": 234,
+  "posodobljeno": "01.12.2026 ob 08:53",
+  "stevilo_filmov": 233,
   "filmi": [
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Drvo Života",
-      "datum": "2026-12-01",
-      "ura": "06:50",
-      "trajanje": 170,
-      "zanri": [
-        "Film"
-      ],
-      "opis": "Priča o obitelji iz Waca, u Teksasu, 1956. godine. Najstariji sin doživi gubitak nevinosti i bori se s kontradiktornim učenjima roditelja."
-    },
     {
       "kanal": "Diva",
       "naslov": "Romansa U Raskošnom Apartmanu",
@@ -20,7 +9,7 @@
       "ura": "06:55",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Uživajući u boravku u luksuznom hotelu, siromašna, ali glamurozna spisateljica upoznaje Iana, uglednog plemića. No ni on nije onakav kakvim se čini!"
     },
@@ -31,7 +20,7 @@
       "ura": "07:25",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Didier i Bernard dvojica su muškaraca koji na prvi pogled nemaju ništa zajedničko, osim činjenice da su oženjeni dvjema sestrama. Jedne večere Didier i Bernard oklade se da prestanu pušiti."
     },
@@ -42,7 +31,7 @@
       "ura": "07:26",
       "trajanje": 91,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Ovaj originalni HBO-ov dokumentarac promatra utrku za svrgavanje kozmičke dominacije Elona Muska i revoluciju u istraživanju svemira."
     },
@@ -53,9 +42,9 @@
       "ura": "07:30",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "U mirnom selu, baka nagovara mladu ženu da se prijavi za posao na novom golfskom imanju koje se razvija u planinama."
+      "opis": "U mirnom selu, baka nagovara mladu žensko da se prijavi za posao na novom golfskom imanju koje se razvija u planinama."
     },
     {
       "kanal": "HBO 3",
@@ -64,9 +53,9 @@
       "ura": "07:45",
       "trajanje": 126,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Ovo je istinita priča o obitelji u kojoj oca inspirira želja njegove kćeri, a četvero ljudi kreće na putovanje života."
+      "opis": "Ovo je istinita zgodba o družini u kojoj oca inspirira želja njegove kćeri, a četvero ljudi kreće na putovanje življenja."
     },
     {
       "kanal": "Viasat Kino",
@@ -75,7 +64,7 @@
       "ura": "07:45",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Zohan je zakon!. Izraelski vojnik specijalnih snaga lažira svoju smrt da bi se mogao pojaviti kao frizer u New Yorku."
     },
@@ -86,9 +75,9 @@
       "ura": "08:31",
       "trajanje": 159,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Mladi čarobnjak Harry Potter i njegovi prijatelji Ron Weasley i Hermiona Granger suočavaju se s novim izazovima u drugom razredu Škole vještičarenja i čarobnjaštva Hogwarts dok pokušavaju otkriti..."
+      "opis": "Mladi čarobnjak Harry Potter i njegovi prijatelji Ron Weasley i Hermiona Granger suočavaju se s novim izazovima u drugom razredu Škole vještičarenja i čarobnjaštva Hogwarts dok poskušajo otkriti..."
     },
     {
       "kanal": "Diva",
@@ -97,9 +86,9 @@
       "ura": "08:35",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Otuđeni brat i sestra Lindsay i Brad Morgan putuju u Škotsku za Božić kako bi posjetili svoju majku, koja ima tajnu koju čuva od njihova djetinjstva."
+      "opis": "Otuđeni brat i sestra Lindsay i Brad Morgan putuju u Škotsku za božič kako bi posjetili svoju majku, koja ima skrivnost koju čuva od njihova djetinjstva."
     },
     {
       "kanal": "CineStar 2",
@@ -108,9 +97,9 @@
       "ura": "08:55",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Dolina Ruhr, Njemačka, 1972. g. Hans-Peter je debeljuškasti devetogodišnjak koji odrasta u sigurnosti svoje obitelji i rođaka željnih zabave."
+      "opis": "Dolina Ruhr, Njemačka, 1972. g. Hans-Peter je debeljuškasti devetogodišnjak koji odrasta u sigurnosti svoje družini i rođaka željnih zabave."
     },
     {
       "kanal": "HBO 2",
@@ -119,7 +108,7 @@
       "ura": "08:57",
       "trajanje": 88,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Ekscentrični mladi izumitelj Flint Lockwood živi u gradiću Affenfels, gdje se sve vrti oko sardina, ali on je odlučan u svojoj namjeri da to promijeni."
     },
@@ -130,9 +119,9 @@
       "ura": "09:00",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "\"Bumerang\" je zanimljiva studija odnosa, novih i starih, i fascinantan prikaz suvremenog života i običaja u Teheranu."
+      "opis": "\"Bumerang\" je zanimljiva studija odnosa, novih i starih, i fascinantan prikaz suvremenog življenja i običaja u Teheranu."
     },
     {
       "kanal": "Cinemax",
@@ -141,7 +130,7 @@
       "ura": "09:05",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "U SSSR-u 1937. godine novoimenovani tužitelj istražuje slučaj disidentskog boljševičkog pisca koji je nepravedno zatvoren i mučen."
     },
@@ -152,7 +141,7 @@
       "ura": "09:40",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Što je novo s Morganima?. Par iz New Yorka koji je izgubio bliskost svjedoči ubojstvu i mora se preseliti u gradić u Wyomingu u sklopu programa zaštite svjedoka."
     },
@@ -163,9 +152,9 @@
       "ura": "10:10",
       "trajanje": 175,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Žena otkriva kako je nadvladala svoje korijene iz ribarskog sela i postala jedna od najslavnijih gejši u Japanu."
+      "opis": "ženska odkrije kako je nadvladala svoje korijene iz ribarskog sela i postala jedna od najslavnijih gejši u Japanu."
     },
     {
       "kanal": "Diva",
@@ -174,9 +163,9 @@
       "ura": "10:15",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Christina, TV stručnjakinja za veze s vlastitim problemima, nađe se zaglavljena na ranču u božićno vrijeme. Tu je zgodni rančer Corey da joj pomogne."
+      "opis": "Christina, TV stručnjakinja za veze s vlastitim problemima, nađe se zaglavljena na ranču u božićno čas. Tu je zgodni rančer Corey da joj pomogne."
     },
     {
       "kanal": "Cinemax 2",
@@ -185,7 +174,8 @@
       "ura": "10:25",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Komedija",
+        "Romantika"
       ],
       "opis": "Luda noć u Vegasu dovodi do nesretnog braka za dvoje njujorških samaca koji trebaju rastavu na brzinu u ovoj razuzdanoj romantičnoj komediji."
     },
@@ -196,7 +186,7 @@
       "ura": "10:25",
       "trajanje": 96,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Trojica mladića natječu se za posao u odvjetničkom uredu u gradskoj vijećnici. Samo jedan može pobijediti – sve dok se ne dogodi nešto neočekivano."
     },
@@ -207,9 +197,9 @@
       "ura": "10:36",
       "trajanje": 91,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Boreći se da spasi svoj dom i ostane trijezna nakon suprugove smrti, Grace prihvaća posao u jedinoj muslimanskoj obitelji u svom gradu."
+      "opis": "Boreći se da spasi svoj dom i ostane trijezna nakon suprugove smrti, Grace prihvaća posao u jedinoj muslimanskoj družini u svom mestu."
     },
     {
       "kanal": "CineStar 2",
@@ -218,7 +208,7 @@
       "ura": "10:45",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Rose je samohrana majka koja mora poslati sedmogodišnjeg sina u privatnu školu."
     },
@@ -229,7 +219,7 @@
       "ura": "11:05",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Nakon što napravi ozbiljnu pogrešku, agorafobična 20-godišnjakinja Corina mora prevladati svoje strahove kako bi sačuvala svoj posao."
     },
@@ -240,9 +230,9 @@
       "ura": "11:05",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Povučeni poslovni čovjek Sandy Patterson kreće iz Denvera na Floridu kako bi pronašao ženu koja mu je ukrala identitet i godinama se predstavljala kao on."
+      "opis": "Povučeni poslovni človek Sandy Patterson kreće iz Denvera na Floridu kako bi pronašao žensko koja mu je ukrala identitet i godinama se predstavljala kao on."
     },
     {
       "kanal": "HBO",
@@ -251,9 +241,9 @@
       "ura": "11:10",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Dirljiva priča o kuji Belli koja se upušta u pustolovinu svog života da bi pronašla svog voljenog vlasnika Lucasa."
+      "opis": "Dirljiva zgodba o kuji Belli koja se upušta u pustolovinu svog življenja da bi pronašla svog voljenog vlasnika Lucasa."
     },
     {
       "kanal": "STAR Movies",
@@ -262,9 +252,10 @@
       "ura": "11:50",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Romantika"
       ],
-      "opis": "Modna dizajnerica mora kreirati smoking za poželjnog neženju, za božićnu dobrotvornu gala večer. Dok radi na njemu, otkriva pravi razlog njegove dobrotvorne akcije i na koncu se zaljubljuje."
+      "opis": "Modna dizajnerica mora kreirati smoking za poželjnog neženju, za božićnu dobrotvornu gala večer. Dok radi na njemu, odkrije pravi razlog njegove dobrotvorne akcije i na koncu se zaljubljuje."
     },
     {
       "kanal": "Diva",
@@ -273,7 +264,7 @@
       "ura": "12:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Jess je božićna kraljica džempera, koja želi pobijediti na natjecanju s linijom luksuznog pletiva. Udružuje se s vlasnikom farme alpaka u nevolji."
     },
@@ -284,7 +275,8 @@
       "ura": "12:05",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Kriminalka",
+        "Pustolovščina"
       ],
       "opis": "Pago i Rice prate Bibija u Sofiju kako bi upoznao svoju novu simpatiju, gdje završe na meti balkanskog kriminala i talijanskih tajnih službi."
     },
@@ -295,9 +287,9 @@
       "ura": "12:07",
       "trajanje": 98,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Mladić i zrela žena započinju tajanstvenu vezu u Španjolskoj, u kojoj se isprepleću ljubav, sjećanje i putovanje kroz vrijeme."
+      "opis": "Mladić i zrela ženska započinju tajanstvenu vezu u Španjolskoj, u kojoj se isprepleću ljubezen, sjećanje i putovanje kroz čas."
     },
     {
       "kanal": "CineStar 2",
@@ -306,7 +298,7 @@
       "ura": "12:30",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Godine 1941, ubijene su tisuće Židova iz istočne Europe. Izbjegavši smrt, trojica braće bježe u šumu koju poznaju od djetinjstva. Tamo započinju svoju očajničku bitku sa nacistima."
     },
@@ -317,9 +309,9 @@
       "ura": "12:45",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "J. R. dječak je bez oca koji odrasta u sjaju bara u kojem je barmen njegov stric Charlie, najživopisnija od svih neobičnih očinskih figura."
+      "opis": "J. R. deček je bez oca koji odrasta u sjaju bara u kojem je barmen njegov stric Charlie, najživopisnija od svih neobičnih očinskih figura."
     },
     {
       "kanal": "HBO",
@@ -328,7 +320,7 @@
       "ura": "12:45",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Film se temelji na istinitoj priči o stvarnom prijateljstvu između novinara Toma Junoda (Matthew Rhys) i Freda Rogersa (Tom Hanks), poštovanog voditelja i tvorca popularnog dječjeg televizijskog..."
     },
@@ -339,9 +331,9 @@
       "ura": "13:01",
       "trajanje": 94,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "G. Popper uspješan je poslovni čovjek koji nema pojma o stvarima koje su uistinu važne u životu… Sve dok ne naslijedi šest pingvina."
+      "opis": "G. Popper uspješan je poslovni človek koji nema pojma o stvarima koje su uistinu važne u življenju… Sve dok ne naslijedi šest pingvina."
     },
     {
       "kanal": "Viasat Kino",
@@ -350,7 +342,7 @@
       "ura": "13:05",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Wallace i njegov vjerni pas Gromit spremaju se razotkriti misterij u pozadini sabotiranja vrtova koje muči njihovo selo i ugrožava godišnje natjecanje u uzgoju divovskog povrća."
     },
@@ -361,9 +353,9 @@
       "ura": "13:40",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Tisućama godina ljudi su slušali priču čovjeka kojeg je pojeo kit i koji je to preživio! Ali nikada nam to nije ispričalo povrće... sve do sada!"
+      "opis": "Tisućama godina ljudi su slušali zgodbo čovjeka kojeg je pojeo kit i koji je to preživio! Ali nikada nam to nije ispričalo povrće... sve do sada!"
     },
     {
       "kanal": "Cinemax 2",
@@ -372,9 +364,9 @@
       "ura": "13:45",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Dok počinju pripreme za sprovod njezina ujaka, Shula i njezine rođakinje otkrivaju zakopane tajne svoje zambijske obitelji srednje klase."
+      "opis": "Dok počinju pripreme za sprovod njezina ujaka, Shula i njezine rođakinje otkrivaju zakopane tajne svoje zambijske družini srednje klase."
     },
     {
       "kanal": "HBO 3",
@@ -383,9 +375,9 @@
       "ura": "13:45",
       "trajanje": 96,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "15-godišnji dječak Ahmet iz udaljenog sela Yuruk u Sjevernoj Makedoniji pronalazi utočište u glazbi dok se bori s očevim očekivanjima."
+      "opis": "15-godišnji deček Ahmet iz udaljenog sela Yuruk u Sjevernoj Makedoniji najde utočište u glazbi dok se bori s očevim očekivanjima."
     },
     {
       "kanal": "Diva",
@@ -394,9 +386,9 @@
       "ura": "14:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Tijekom putovanja u Škotsku, dizajner pomaže maloj zajednici postaviti blagdanske lampice i pronalazi romansu koja se pojavljuje iz neočekivanog ugla."
+      "opis": "med putovanja u Škotsku, dizajner pomaže maloj zajednici postaviti blagdanske lampice i najde romansu koja se pojavljuje iz neočekivanog ugla."
     },
     {
       "kanal": "Cinemax",
@@ -405,7 +397,7 @@
       "ura": "14:30",
       "trajanje": 116,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Plastični kirurg Danny (A. Sandler) koji svojim šarmom osvaja žene pretvarajući se da je nesretan u braku."
     },
@@ -416,7 +408,7 @@
       "ura": "14:30",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Against the Tide. Viša inspektorica Vera Stanhope dobila je poziv na udaljeni svjetionik gdje se nasukala jedrilica u kojoj je mrtvo tijelo."
     },
@@ -427,7 +419,7 @@
       "ura": "14:35",
       "trajanje": 136,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Bivši agent specijalnih snaga koji pati zbog nestanka svoje supruge regrutiran je da ubije arhitekta umjetne inteligencije."
     },
@@ -438,9 +430,9 @@
       "ura": "14:35",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Horton, slon s velikim srcem, brani mikroskopski svijet Kojih na prašinskoj čestici, unatoč sumnjama i prijetnjama susjeda koji ga smatraju ludim."
+      "opis": "Horton, slon s velikim srcem, brani mikroskopski svet Kojih na prašinskoj čestici, unatoč sumnjama i prijetnjama susjeda koji ga smatraju ludim."
     },
     {
       "kanal": "CineStar 2",
@@ -449,9 +441,9 @@
       "ura": "14:50",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Triler"
       ],
-      "opis": "U trileru sa vrtoglavo visokim ulozima, Adam Cassidy (Liam Hemsworth) je šarmantni mladi poslovni čovjek koji se trudi napredovati na novom poslu u kompaniji Wyatt Telecom."
+      "opis": "U trileru sa vrtoglavo visokim ulozima, Adam Cassidy (Liam Hemsworth) je šarmantni mladi poslovni človek koji se trudi napredovati na novom poslu u kompaniji Wyatt Telecom."
     },
     {
       "kanal": "Viasat Kino",
@@ -460,9 +452,9 @@
       "ura": "14:50",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Božica Eris optužuje Sinbada za krađu Knjige mira te mora otputovati u njezino carstvo na kraju svijeta kako bi je vratio i spasio život svog prijatelja iz djetinjstva, princa Proteja."
+      "opis": "Božica Eris optužuje Sinbada za krađu Knjige mira te mora otputovati u njezino carstvo na kraju sveta kako bi je vratio i spasio življenje svog prijatelja iz djetinjstva, princa Proteja."
     },
     {
       "kanal": "HBO 3",
@@ -471,7 +463,7 @@
       "ura": "15:21",
       "trajanje": 84,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Sakati lopov u egzoskeletnom odijelu, njegova nećakinja i buntovna pop-zvijezda bore se protiv genetički poboljšane vladajuće elite."
     },
@@ -482,7 +474,7 @@
       "ura": "15:25",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Film prati učitelja i odmetnika dok sklapaju dogovor i razvijaju neobično prijateljstvo na putu do malog grada Fortunea."
     },
@@ -493,7 +485,7 @@
       "ura": "15:30",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "ZF & Fantazija"
       ],
       "opis": "Znanstvenik je zarobio superinteligentne bebe koje govore, ali stvari polaze po zlu kad dođe do zabune između bebe genijalca i njezina blizanca."
     },
@@ -504,9 +496,10 @@
       "ura": "15:45",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "Ubojstvo sutkinje. 38-godišnja domaćica Morgane Alvaro visokog je intelektualnog potencijala. Iako buntovne prirode, nalazi se u poziciji da može pomoći u policijskim istragama, surađujući s detektivom Adamom Karadecom."
+      "opis": "umor sutkinje. 38-godišnja domaćica Morgane Alvaro visokog je intelektualnog potencijala. Iako buntovne prirode, nalazi se u poziciji da može pomoći u policijskim istragama, surađujući s detektivom Adamom Karadecom."
     },
     {
       "kanal": "Discovery",
@@ -515,7 +508,7 @@
       "ura": "16:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Monster Jump Live. U svijetu vozila koja voze na dizel, Heavy D, Diesel Dave i njihova ekipa u Diesel Sellerzu izrađuju najveće i najopakije kamione. Naporno rade, ali se i dobro zabavljaju."
     },
@@ -526,9 +519,9 @@
       "ura": "16:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Ožalošćenu postdiplomku JJ i Norvežanina Henrika spaja trol. Pridruživši mu se na obiteljskom Božiću u Bergenu, JJ pronalazi vlastitu sudbinu."
+      "opis": "Ožalošćenu postdiplomku JJ i Norvežanina Henrika spaja trol. Pridruživši mu se na obiteljskom Božiću u Bergenu, JJ najde vlastitu sudbinu."
     },
     {
       "kanal": "HBO 2",
@@ -537,9 +530,9 @@
       "ura": "16:00",
       "trajanje": 107,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Argentinskom glumcu dijagnosticiraju terminalnu bolest te on bježi s filmskog seta vođen pitanjem: može li biti hrabar u stvarnom životu?"
+      "opis": "Argentinskom glumcu dijagnosticiraju terminalnu bolest te on bježi s filmskog seta vođen pitanjem: može li biti hrabar u stvarnom življenju?"
     },
     {
       "kanal": "Cinemax",
@@ -548,7 +541,7 @@
       "ura": "16:26",
       "trajanje": 99,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Didier i Bernard dvojica su muškaraca koji na prvi pogled nemaju ništa zajedničko, osim činjenice da su oženjeni dvjema sestrama. Jedne večere Didier i Bernard oklade se da prestanu pušiti."
     },
@@ -559,9 +552,9 @@
       "ura": "16:40",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Agent FBI-a Ernie Rodriguez za tajnu misiju angažira bivšeg profesionalnog majstora stolnog tenisa."
+      "opis": "Agent FBI-a Ernie Rodriguez za skrivnost misiju angažira bivšeg profesionalnog majstora stolnog tenisa."
     },
     {
       "kanal": "CineStar 2",
@@ -570,9 +563,9 @@
       "ura": "16:45",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon što strašna oluja uništi njihov dom, ljenivica Laura i njezina šarolika obitelj sele se u veliki grad u svom starom, zahrđalom kamionu za hranu, sanjajući o uspjehu u poslovnom svijetu."
+      "opis": "Nakon što strašna oluja uništi njihov dom, ljenivica Laura i njezina šarolika družina sele se u veliki mesto u svom starom, zahrđalom kamionu za hranu, sanjajući o uspjehu u poslovnom svijetu."
     },
     {
       "kanal": "HBO 3",
@@ -581,9 +574,9 @@
       "ura": "16:45",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Film nastao prema istoimenom romanu Franka Herberta, prati mladog plemića Paula Atreidesa koji postaje vođa svog naroda u borbi protiv nemilosrdnog baruna."
+      "opis": "Film nastao prema istoimenom romanu Franka Herberta, prati mladega plemića Paula Atreidesa koji postane vođa svog naroda u boju protiv nemilosrdnog baruna."
     },
     {
       "kanal": "HBO",
@@ -592,9 +585,9 @@
       "ura": "16:51",
       "trajanje": 139,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon što izgubi posao, Man-suov se savršeni život raspada, tjerajući ga da učini sve što je potrebno kako bi povratio svoj status i identitet."
+      "opis": "Nakon što izgubi posao, Man-suov se savršeni življenje raspada, tjerajući ga da učini sve što je potrebno kako bi povratio svoj status i identitet."
     },
     {
       "kanal": "Cinemax 2",
@@ -603,9 +596,9 @@
       "ura": "17:00",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "U mirnom selu, baka nagovara mladu ženu da se prijavi za posao na novom golfskom imanju koje se razvija u planinama."
+      "opis": "U mirnom selu, baka nagovara mladu žensko da se prijavi za posao na novom golfskom imanju koje se razvija u planinama."
     },
     {
       "kanal": "STAR Movies",
@@ -614,9 +607,9 @@
       "ura": "17:30",
       "trajanje": 155,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Smrtno bolesna žena mora odabrati ljubavnicu njezina bivšeg muža koja će postati pomajka njihove djece."
+      "opis": "Smrtno bolesna ženska mora odabrati ljubavnicu njezina bivšeg muža koja će postati pomajka njihove djece."
     },
     {
       "kanal": "HBO 2",
@@ -625,9 +618,9 @@
       "ura": "17:47",
       "trajanje": 104,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Istinita priča o Herbertu Helleru koji je godinama od obitelji skrivao da je kao tinejdžer preživio Auschwitz."
+      "opis": "Istinita zgodba o Herbertu Helleru koji je godinama od družini skrivao da je kao tinejdžer preživio Auschwitz."
     },
     {
       "kanal": "Diva",
@@ -636,7 +629,7 @@
       "ura": "18:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Unatoč međusobnoj netrpeljivosti, sestre Faith i Kelly odlaze u francuske Alpe u čast pokojnih bake i djeda. Može li im putovanje pomoći da se zbliže?"
     },
@@ -647,9 +640,9 @@
       "ura": "18:05",
       "trajanje": 116,
       "zanri": [
-        "Film"
+        "Triler"
       ],
-      "opis": "Pripremite se za neviđenog Hamleta. Shakespeareova bezvremenska priča o osveti preoblikovana je u psihološki triler smješten u moderno doba."
+      "opis": "Pripremite se za neviđenog Hamleta. Shakespeareova bezvremenska zgodba o osveti preoblikovana je u psihološki triler smješten u moderno doba."
     },
     {
       "kanal": "CineStar 2",
@@ -658,9 +651,9 @@
       "ura": "18:25",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Romantika"
       ],
-      "opis": "Tinejdžer genijalac Stillman (Butterfield) zaljubljen je u djevojku Debbie (Turner) koja ga iznenada napusti nakon godine dana."
+      "opis": "Tinejdžer genijalac Stillman (Butterfield) zaljubljen je u dekle Debbie (Turner) koja ga iznenada napusti nakon godine dana."
     },
     {
       "kanal": "Cinemax 2",
@@ -669,7 +662,7 @@
       "ura": "18:30",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Steve Jobs vodi nas iza kulisa digitalne revolucije oslikavajući portret briljantnog čovjeka u njegovu epicentru."
     },
@@ -680,7 +673,7 @@
       "ura": "18:35",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Političke spletke i obmane odvijaju se u Ujedinjenim narodima, gdje agent tajne službe istražuje prevoditeljicu koja tvrdi da je slučajno čula razgovor u kojem se planira atentat na predsjednika..."
     },
@@ -691,9 +684,10 @@
       "ura": "19:31",
       "trajanje": 171,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "U drugoj godini borbe protiv kriminala, Batman otkriva korupciju u Gotham Cityju povezanu s njegovom obitelji dok progoni Riddlera, serijskog ubojicu koji cilja na gradsku elitu."
+      "opis": "U drugoj godini borbe protiv kriminala, Batman odkrije korupciju u Gotham Cityju povezanu s njegovom družini dok progoni Riddlera, serijskog ubojicu koji cilja na gradsku elitu."
     },
     {
       "kanal": "Diva",
@@ -702,9 +696,9 @@
       "ura": "20:00",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila život omiljenog srednjoškolskog profesora."
+      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila življenje omiljenog srednjoškolskog profesora."
     },
     {
       "kanal": "Cinemax",
@@ -713,9 +707,9 @@
       "ura": "20:01",
       "trajanje": 104,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon što sazna da je zbog greške knjigovođe bankrotirao, Rocky Balboa je prisiljen vratiti se s obitelji u staru četvrt."
+      "opis": "Nakon što sazna da je zbog greške knjigovođe bankrotirao, Rocky Balboa je prisiljen vratiti se s družini u staru četvrt."
     },
     {
       "kanal": "STAR Movies",
@@ -724,7 +718,7 @@
       "ura": "20:05",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Jim Phelps je poslan u Prag spriječiti krađu povjerljivih informacija. Jimova supruga Claire i njegov partner Ethan Hunt, članovi su njegovog tima."
     },
@@ -735,7 +729,7 @@
       "ura": "20:20",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Grozljivka"
       ],
       "opis": "U švicarskim Alpama 1307. godine, Wilhelm Tell, legendarni strijelac, biva uvučen u krvavi sukob protiv habsburških tirana koji tlače njegov narod."
     },
@@ -746,7 +740,7 @@
       "ura": "20:30",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Sudska ovršiteljica Orsolya ima loš dan – deložacija beskućnika iz podruma završava tragedijom, a ona počinje razmišljati: \"Je li to moja krivnja?\"."
     },
@@ -757,7 +751,7 @@
       "ura": "21:00",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Komedija"
       ],
       "opis": "Kad iskusni scenarist komedija Charlie Burnz upozna njujoršku uličnu pjevačicu Emmu Payge, oni sklope nevjerojatno, ali urnebesno i dirljivo prijateljstvo koje otklanja generacijski jaz i..."
     },
@@ -768,9 +762,9 @@
       "ura": "21:00",
       "trajanje": 165,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "U svijetu budućnosti opustošenog epidemijom, vlasti šalju zatvorenika Jamesa Colea (Bruce Willis) u prošlost da bi skupio informacije o virusu koji je poharao većinu ljudske populacije na planetu."
+      "opis": "U svijetu prihodnosti opustošenog epidemijom, vlasti šalju zapornika Jamesa Colea (Bruce Willis) u prošlost da bi skupio informacije o virusu koji je poharao većinu ljudske populacije na planetu."
     },
     {
       "kanal": "HRT 2",
@@ -779,7 +773,7 @@
       "ura": "21:12",
       "trajanje": 94,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Majka i kći žive same na udaljenom ranču i bore se za opstanak. Jednog dana pronađu ranjenog odmetnika koji je opljačkao banku i odluče mu pružiti pomoć u svojoj kolibi."
     },
@@ -790,9 +784,9 @@
       "ura": "21:45",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon zasjede afganistanski prevoditelj Ahmed ulaže herkulijanske napore kako bi spasio život narednika američke vojske Johna Kinleyja."
+      "opis": "Nakon zasjede afganistanski prevoditelj Ahmed ulaže herkulijanske napore kako bi spasio življenje narednika američke vojske Johna Kinleyja."
     },
     {
       "kanal": "Diva",
@@ -801,9 +795,9 @@
       "ura": "21:55",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Dugogodišnji suparnici Blair i Josh spletom okolnosti završe u istoj bazi i moraju dežurati tijekom blagdana. Može li ih blagdanski duh pomiriti?"
+      "opis": "Dugogodišnji suparnici Blair i Josh spletom okolnosti završe u istoj bazi i moraju dežurati med blagdana. Može li ih blagdanski duh pomiriti?"
     },
     {
       "kanal": "Cinemax 2",
@@ -812,9 +806,9 @@
       "ura": "22:20",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Napravljen po uznemirujućoj knjizi Anthonyja Burgessa o totalitarnoj Engleskoj iz budućnosti, ovaj film nam donosi Malcoma McDowella kao Alexa, ljubitelja Beethovena i punkera koji predvodi svoju..."
+      "opis": "Napravljen po uznemirujućoj knjizi Anthonyja Burgessa o totalitarnoj Engleskoj iz prihodnosti, ovaj film nam donosi Malcoma McDowella kao Alexa, ljubitelja Beethovena i punkera koji predvodi svoju..."
     },
     {
       "kanal": "HBO",
@@ -823,7 +817,7 @@
       "ura": "22:20",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Slučajni susret mrzovoljnog čovjeka iz predgrađa s mafijom šalje ga na brutalan put koji će otkriti njegove mračne i smrtonosne tajne."
     },
@@ -834,7 +828,7 @@
       "ura": "22:20",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Prvog dana na poslu kao policajac za narkotike u Los Angelesu, novak ide na 24-satni tečaj obuke s odmetnutim detektivom koji nije ono što se čini."
     },
@@ -845,7 +839,7 @@
       "ura": "22:22",
       "trajanje": 101,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Progonjeni i zarobljeni u smrtonosnoj vremenskoj petlji, Clover i prijatelji imaju ograničene šanse za preživljavanje."
     },
@@ -856,9 +850,9 @@
       "ura": "22:40",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
-      "opis": "Ovo je priča o vrhunskom vozaču, hollywoodskom kaskaderu (Ryan Gosling), usamljeniku po prirodi koji dodatno zarađuje kao vozač za bijeg, odrađujući prljave poslove za kriminalno podzemlje."
+      "opis": "Ovo je zgodba o vrhunskom vozaču, hollywoodskom kaskaderu (Ryan Gosling), usamljeniku po prirodi koji dodatno zarađuje kao vozač za bijeg, odrađujući prljave poslove za kriminalno podzemlje."
     },
     {
       "kanal": "HBO 3",
@@ -867,9 +861,9 @@
       "ura": "23:17",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
-      "opis": "Na petu godišnjicu braka Nick Dunne prijavi nestanak svoje žene. Pod pritiskom policije i medija njegove laži i neobično ponašanje tjeraju sve da se zapitaju isto… Je li Nick Dunne ubio svoju ženu?"
+      "opis": "Na petu godišnjicu braka Nick Dunne prijavi nestanak svoje žene. Pod pritiskom policije i medija njegove laži i neobično ponašanje tjeraju sve da se zapitaju isto… Je li Nick Dunne ubio svoju žensko?"
     },
     {
       "kanal": "HRT 2",
@@ -878,7 +872,7 @@
       "ura": "23:36",
       "trajanje": 89,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Against the Tide. Viša inspektorica Vera Stanhope dobila je poziv na udaljeni svjetionik gdje se nasukala jedrilica u kojoj je mrtvo tijelo."
     },
@@ -889,9 +883,9 @@
       "ura": "23:45",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Ostarjeli i nepredvidivi pjesnik pronalazi smisao u mentoriranju talentirane tinejdžerice. Ali njezin ulazak u svijet pjesnika možda nije pravi put."
+      "opis": "Ostarjeli i nepredvidivi pjesnik najde smisao u mentoriranju talentirane tinejdžerice. Ali njezin ulazak u svet pjesnika možda nije pravi put."
     },
     {
       "kanal": "Viasat Kino",
@@ -900,9 +894,9 @@
       "ura": "23:45",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Godinu dana nakon upoznavanja, muškarac zaprosi svoju djevojku, ali iznenadni događaji neprestano ih ometaju dok pokušavaju zajedno prošetati do oltara."
+      "opis": "Godinu dana nakon upoznavanja, muškarac zaprosi svoju dekle, ali iznenadni događaji neprestano ih ometaju dok poskušajo zajedno prošetati do oltara."
     },
     {
       "kanal": "Diva",
@@ -911,7 +905,7 @@
       "ura": "23:50",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Kada Campbell upozna svog otuđenog biološkog oca, koji za nju ne zna, odlučuje hoće li riskirati ponovno odbijanje i otkriti mu njihovo srodstvo."
     },
@@ -922,9 +916,11 @@
       "ura": "23:50",
       "trajanje": 126,
       "zanri": [
-        "Film"
+        "Komedija",
+        "Kriminalka",
+        "Drama"
       ],
-      "opis": "Redatelj Sean Baker (\"Projekt Florida\", \"Tangerine\") potpisuje ovu hvaljenu humorističnu dramu u kojoj Simon Rex glumi propalog pornoglumca koji se vraća u rodni grad i obitelj, gdje baš i nije..."
+      "opis": "Redatelj Sean Baker (\"Projekt Florida\", \"Tangerine\") potpisuje ovu hvaljenu humorističnu dramu u kojoj Simon Rex glumi propalog pornoglumca koji se vraća u rodni mesto i družina, gdje baš i nije..."
     },
     {
       "kanal": "HBO 2",
@@ -933,7 +929,7 @@
       "ura": "00:03",
       "trajanje": 109,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Smušeni policijski dvojac dobije zadatak da se infiltrira među srednjoškolce kako bi otkrili tko stoji iza prodaje sintetičke droge."
     },
@@ -944,9 +940,9 @@
       "ura": "00:30",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Pisac koji uživa u svemu što Los Angeles i Las Vegas mogu pružiti kreće u potragu za ljubavlju i samim sobom kroz niz pustolovina sa šest žena."
+      "opis": "Pisac koji uživa u svemu što Los Angeles i Las Vegas mogu pružiti kreće u potragu za ljubavlju i samim sobom kroz niz pustolovina sa šest ženska."
     },
     {
       "kanal": "Cinemax 2",
@@ -955,9 +951,9 @@
       "ura": "00:35",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "18-godišnja Lilja posjećuje svoju otuđenu baku i djeda. Ali unutar zidova njihove klaustrofobične vile krije se nedokučiva obiteljska tajna."
+      "opis": "18-godišnja Lilja posjećuje svoju otuđenu baku i djeda. Ali unutar zidova njihove klaustrofobične vile krije se nedokučiva obiteljska skrivnost."
     },
     {
       "kanal": "STAR Movies",
@@ -966,9 +962,9 @@
       "ura": "00:50",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Cleveland Heep, domar stambene zgrade, spašava tajanstvenu mladu ženu iz bazena. Ubrzo otkriva da je ona zapravo lik iz priče za laku noć koji se pokušava vratiti kući."
+      "opis": "Cleveland Heep, domar stambene zgrade, spašava tajanstvenu mladu žensko iz bazena. Ubrzo odkrije da je ona zapravo lik iz priče za laku noć koji se poskuša vratiti kući."
     },
     {
       "kanal": "HRT 2",
@@ -977,7 +973,7 @@
       "ura": "01:35",
       "trajanje": 215,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "U noćnim satima prikazujemo nove spotove, snimke koncerata i festivala te glazbene emisije iz arhive HTV-a."
     },
@@ -988,9 +984,9 @@
       "ura": "01:45",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Poslovna žena Ella Neezer kaže \"fuj\" blagdanskom veselju i odlazi u Australiju. No tri blagdanska duha na letu pomognu Elli da promijeni svoje navike."
+      "opis": "Poslovna ženska Ella Neezer kaže \"fuj\" blagdanskom veselju i odlazi u Australiju. No tri blagdanska duha na letu pomognu Elli da promijeni svoje navike."
     },
     {
       "kanal": "Cinemax",
@@ -999,9 +995,9 @@
       "ura": "01:50",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "19. stoljeće. Mlada djevojka uspijeva pobjeći iz opresivne zajednice. Godinama poslije vraća se kako bi osvetila ubijene roditelje."
+      "opis": "19. stoljeće. mlada dekle uspijeva pobjeći iz opresivne zajednice. Godinama poslije vraća se kako bi osvetila ubijene roditelje."
     },
     {
       "kanal": "HBO 2",
@@ -1010,7 +1006,7 @@
       "ura": "01:52",
       "trajanje": 104,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Kada Fabiousovu zaručnicu Belladonnu otme zli čarobnjak, on pođe sa svojim bratom Thadeousom u potragu za njom."
     },
@@ -1021,9 +1017,9 @@
       "ura": "01:56",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon što izazove smrtonosnu prometnu nesreću, par pronalazi dva milijuna eura u prtljažniku žrtava, što pokreće niz sve kaotičnijih događaja."
+      "opis": "Nakon što izazove smrtonosnu prometnu nesreću, par najde dva milijuna eura u prtljažniku žrtava, što pokreće niz sve kaotičnijih događaja."
     },
     {
       "kanal": "Viasat Kino",
@@ -1032,7 +1028,7 @@
       "ura": "02:15",
       "trajanje": 180,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Radnja se odvija iza kulisa predstavljanja tri proizvoda, a završava 1998. godine otkrivanjem računala iMac. Film vodi iza kulisa digitalne revolucije i oslikava portret čovjeka u njezinu središtu."
     },
@@ -1043,7 +1039,7 @@
       "ura": "02:25",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Mirno selo potresaju vandalski činovi s grafitima s penisima dok raste zabrinutost zbog sve većeg broja samoubojstava."
     },
@@ -1054,7 +1050,7 @@
       "ura": "02:30",
       "trajanje": 103,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Posljednji je dan školske godine u srednjoj školi u Bronxu. Učenici kreću na autobus za doma. Razuzdana se grupa agresivnih i površnih tinejdžera transformira kako se autobus prazni."
     },
@@ -1065,7 +1061,7 @@
       "ura": "03:10",
       "trajanje": 170,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Bivši rob, a sada lovac na ucjene, uz pomoć mentora odlazi od okrutnog vlasnika plantaže u Mississippiju spasiti suprugu."
     },
@@ -1076,9 +1072,9 @@
       "ura": "03:25",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Kad Anne i Ben Keller rezerviraju krstarenje Dunavom s troje odrasle djece, njihova djeca moraju naučiti prevladati rivalstvo među braćom i sestrama."
+      "opis": "Kad Anne i Ben Keller rezerviraju krstarenje Dunavom s troje odrasle djece, njihova otroci moraju naučiti prevladati rivalstvo među braćom i sestrama."
     },
     {
       "kanal": "HBO 2",
@@ -1087,9 +1083,9 @@
       "ura": "03:36",
       "trajanje": 144,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Nakon ubojstva svojih bogatih roditelja Bruce Wayne putuje svijetom tražeći sredstva za borbu protiv nepravde."
+      "opis": "Nakon ubojstva svojih bogatih roditelja Bruce Wayne putuje svijetom tražeći sredstva za boj protiv nepravde."
     },
     {
       "kanal": "HBO",
@@ -1098,9 +1094,9 @@
       "ura": "03:46",
       "trajanje": 134,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon što izgubi posao, Man-suov se savršeni život raspada, tjerajući ga da učini sve što je potrebno kako bi povratio svoj status i identitet."
+      "opis": "Nakon što izgubi posao, Man-suov se savršeni življenje raspada, tjerajući ga da učini sve što je potrebno kako bi povratio svoj status i identitet."
     },
     {
       "kanal": "Cinemax",
@@ -1109,7 +1105,7 @@
       "ura": "03:55",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Dvojica prijatelja iz djetinjstva iz malog sjevernoindijskog sela ganjaju policijski posao koji im obećava dugo uskraćivano dostojanstvo."
     },
@@ -1120,9 +1116,9 @@
       "ura": "03:56",
       "trajanje": 124,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Ben Affleck briljira u ulozi naizgled dosadnog računovođe i matematičkog stručnjaka koji zapravo krije mračnu tajnu: dok kao računovođa radi u malom CPA uredu, istovremeno radi i za najopasnije..."
+      "opis": "Ben Affleck briljira u ulozi naizgled dosadnog računovođe i matematičkog stručnjaka koji zapravo krije mračnu skrivnost: dok kao računovođa radi u malom CPA uredu, istovremeno radi i za najopasnije..."
     },
     {
       "kanal": "CineStar 2",
@@ -1131,7 +1127,7 @@
       "ura": "04:13",
       "trajanje": 272,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "CineStar TV Channels emitiraju vrhunske filmove i prikazuju atraktivne materijale o snimanju najnovijih filmskih hitova, filmske vijesti te intervjue s poznatim glumcima i redateljima."
     },
@@ -1142,9 +1138,9 @@
       "ura": "05:15",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Uspješni domaćin talk shawa odlazi iz Los Angelesa da bi posjetio svoju obitelj koja živi na Jugu."
+      "opis": "Uspješni domaćin talk shawa odlazi iz Los Angelesa da bi posjetio svoju družina koja živi na Jugu."
     },
     {
       "kanal": "Cinemax",
@@ -1153,7 +1149,7 @@
       "ura": "06:00",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Plastični kirurg Danny (A. Sandler) koji svojim šarmom osvaja žene pretvarajući se da je nesretan u braku."
     },
@@ -1164,9 +1160,9 @@
       "ura": "06:00",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Harry Potter vraća se u Hogwarts na treću godinu, gdje ga očekuju novi izazovi i opasnosti nakon što iz zatvora pobjegne zloglasni Sirius Black."
+      "opis": "Harry Potter vraća se u Hogwarts na treću godinu, gdje ga očekuju novi izazovi i nevarnosti nakon što iz zatvora pobjegne zloglasni Sirius Black."
     },
     {
       "kanal": "HBO 2",
@@ -1175,9 +1171,9 @@
       "ura": "06:00",
       "trajanje": 106,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Argentinskom glumcu dijagnosticiraju terminalnu bolest te on bježi s filmskog seta vođen pitanjem: može li biti hrabar u stvarnom životu?"
+      "opis": "Argentinskom glumcu dijagnosticiraju terminalnu bolest te on bježi s filmskog seta vođen pitanjem: može li biti hrabar u stvarnom življenju?"
     },
     {
       "kanal": "HBO 3",
@@ -1186,9 +1182,9 @@
       "ura": "06:00",
       "trajanje": 152,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Film nastao prema istoimenom romanu Franka Herberta, prati mladog plemića Paula Atreidesa koji postaje vođa svog naroda u borbi protiv nemilosrdnog baruna."
+      "opis": "Film nastao prema istoimenom romanu Franka Herberta, prati mladega plemića Paula Atreidesa koji postane vođa svog naroda u boju protiv nemilosrdnog baruna."
     },
     {
       "kanal": "STAR Movies",
@@ -1197,9 +1193,9 @@
       "ura": "06:00",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Neposredno prije Božića, sob Niko se suočava s time da mu se majka ponovno udaje i da se mora brinuti o malom polubratu."
+      "opis": "Neposredno prije božiča, sob Niko se suočava s time da mu se majka ponovno udaje i da se mora brinuti o malom polubratu."
     },
     {
       "kanal": "Diva",
@@ -1208,7 +1204,7 @@
       "ura": "07:00",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Beatrice je skeptična prema Božiću, ali najbolja prijateljica je nagovori na putovanje u Božićnu zemlju. Može li odoljeti blagdanskom veselju?"
     },
@@ -1219,9 +1215,9 @@
       "ura": "07:35",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Doživljaji producenta iz Hollywooda koji u dva tjedna mora riješiti mnoge prepreke kako bi uspio dovršiti snimanje filma na vrijeme."
+      "opis": "Doživljaji producenta iz Hollywooda koji u dva tjedna mora riješiti mnoge prepreke kako bi uspio dovršiti snimanje filma na čas."
     },
     {
       "kanal": "Viasat Kino",
@@ -1230,9 +1226,9 @@
       "ura": "07:40",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Adaptirano prema bestseleru Bena Mezricha \"Raspad sistema\", ovo je istinita priča o šest genijalnih studenata koji su koristili mozak kako bi pobijedili unatoč dobrim šansama."
+      "opis": "Adaptirano prema bestseleru Bena Mezricha \"Raspad sistema\", ovo je istinita zgodba o šest genijalnih studenata koji su koristili mozak kako bi pobijedili unatoč dobrim šansama."
     },
     {
       "kanal": "Cinemax",
@@ -1241,9 +1237,9 @@
       "ura": "07:55",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Film \"Obiteljska borba\" prati Sarayu i Zaka, djecu bivših WWE boraca, dok pokušavaju ostvariti svoj san i postati nove kečerske zvijezde."
+      "opis": "Film \"Obiteljska borba\" prati Sarayu i Zaka, djecu bivših WWE boraca, dok poskušajo ostvariti svoj san i postati nove kečerske zvijezde."
     },
     {
       "kanal": "HBO",
@@ -1252,7 +1248,7 @@
       "ura": "08:20",
       "trajanje": 151,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Harry Potter i njegovi prijatelji započinju četvrtu godinu u školi čarobnjaštva."
     },
@@ -1263,7 +1259,7 @@
       "ura": "08:32",
       "trajanje": 133,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "\"Bohemian Rhapsody\" očaravajuća je proslava grupe Queen, njihove glazbe i izvanrednog pjevača Freddieja Mercuryja koji je prkosio stereotipima i razbio konvencije kako bi postao jedan od omiljenih..."
     },
@@ -1274,9 +1270,9 @@
       "ura": "08:40",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "ZF & Fantazija"
       ],
-      "opis": "Film donosi novu priču o mladom znanstveniku Flintu koji misli da je uništenjem stroja spasio svijet."
+      "opis": "Film donosi novu zgodbo o mladom znanstveniku Flintu koji misli da je uništenjem stroja spasio svet."
     },
     {
       "kanal": "CineStar 2",
@@ -1285,7 +1281,7 @@
       "ura": "08:45",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Romantika"
       ],
       "opis": "Petnaestogodišnji Oliver (C. Roberts) zaljubljen je u tamnokosu školsku ljepoticu Jordanu (Y. Paige) i ona je počela reagirati na njega."
     },
@@ -1296,7 +1292,7 @@
       "ura": "08:50",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Anya slijedi primjer pokojnog oca sudjelujući u utrci psećih saonica u Finskoj. Nakon ozljede glavnog psa, udružuje se s bivšim natjecateljem Coleom."
     },
@@ -1307,7 +1303,7 @@
       "ura": "09:45",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Isprani pjevač ima nekoliko dana da komponira hit koji će zauzeti prvo mjesto za ambicioznu tinejdžersku senzaciju."
     },
@@ -1318,9 +1314,9 @@
       "ura": "09:55",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Triler"
       ],
-      "opis": "Pripremite se za neviđenog Hamleta. Shakespeareova bezvremenska priča o osveti preoblikovana je u psihološki triler smješten u moderno doba."
+      "opis": "Pripremite se za neviđenog Hamleta. Shakespeareova bezvremenska zgodba o osveti preoblikovana je u psihološki triler smješten u moderno doba."
     },
     {
       "kanal": "Viasat Kino",
@@ -1329,9 +1325,9 @@
       "ura": "10:10",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Komedija"
       ],
-      "opis": "Komedija koja je smještena u svijet u kojem nitko ne laže, sve dok jedan pisac ne iskoristi priliku za osobnu korist."
+      "opis": "Komedija koja je smještena u svet u kojem nitko ne laže, sve dok jedan pisac ne iskoristi priliku za osobnu korist."
     },
     {
       "kanal": "HBO 2",
@@ -1340,9 +1336,10 @@
       "ura": "10:15",
       "trajanje": 171,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "U drugoj godini borbe protiv kriminala, Batman otkriva korupciju u Gotham Cityju povezanu s njegovom obitelji dok progoni Riddlera, serijskog ubojicu koji cilja na gradsku elitu."
+      "opis": "U drugoj godini borbe protiv kriminala, Batman odkrije korupciju u Gotham Cityju povezanu s njegovom družini dok progoni Riddlera, serijskog ubojicu koji cilja na gradsku elitu."
     },
     {
       "kanal": "CineStar 2",
@@ -1351,7 +1348,7 @@
       "ura": "10:30",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Suzu je sramežljiva srednjoškolka koja živi u ruralnom selu. Godinama je samo sjena same sebe."
     },
@@ -1362,7 +1359,7 @@
       "ura": "10:30",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Organizatorica događanja Lottie i Tristan, nasljednik imanja Warby, tragaju za vrijednim starinskim orašarom koji je nestao uoči humanitarne aukcije."
     },
@@ -1373,9 +1370,9 @@
       "ura": "10:51",
       "trajanje": 86,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "U vrijeme Aztečkog Carstva, mladi Yohualli Coatl trenira i razvija oružje u hramu boga šišmiša Tzinacana kako bi se suprotstavio invaziji Španjolaca."
+      "opis": "U čas Aztečkog Carstva, mladi Yohualli Coatl trenira i razvija oružje u hramu boga šišmiša Tzinacana kako bi se suprotstavio invaziji Španjolaca."
     },
     {
       "kanal": "STAR Life",
@@ -1384,7 +1381,7 @@
       "ura": "11:05",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Komedija"
       ],
       "opis": "Kad iskusni scenarist komedija Charlie Burnz upozna njujoršku uličnu pjevačicu Emmu Payge, oni sklope nevjerojatno, ali urnebesno i dirljivo prijateljstvo koje otklanja generacijski jaz i..."
     },
@@ -1395,7 +1392,8 @@
       "ura": "11:31",
       "trajanje": 99,
       "zanri": [
-        "Film"
+        "Komedija",
+        "Romantika"
       ],
       "opis": "Lucy Hale i Nat Wolff glume u ovoj zabavnoj romantičnoj komediji o dvoje ljudi koji odmah privuku jedno drugo na vjenčanju zajedničkog prijatelja."
     },
@@ -1406,9 +1404,9 @@
       "ura": "11:50",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Nakon što sazna da je zbog greške knjigovođe bankrotirao, Rocky Balboa je prisiljen vratiti se s obitelji u staru četvrt."
+      "opis": "Nakon što sazna da je zbog greške knjigovođe bankrotirao, Rocky Balboa je prisiljen vratiti se s družini u staru četvrt."
     },
     {
       "kanal": "STAR Movies",
@@ -1417,9 +1415,9 @@
       "ura": "12:00",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Maggie se sama sprema za Božić sve dok ne pojavi neočekivani gost: Lucas."
+      "opis": "Maggie se sama sprema za božič sve dok ne pojavi neočekivani gost: Lucas."
     },
     {
       "kanal": "Viasat Kino",
@@ -1428,9 +1426,9 @@
       "ura": "12:15",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Priča o tri nevjerojatna junaka, neprilagođenom mišu, nesretnom štakoru i nespretnoj sluškinji s ušima nalik na cvjetaču."
+      "opis": "zgodba o tri nevjerojatna junaka, neprilagođenom mišu, nesretnom štakoru i nespretnoj sluškinji s ušima nalik na cvjetaču."
     },
     {
       "kanal": "HBO",
@@ -1439,7 +1437,7 @@
       "ura": "12:17",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Kad Sveti Nick na Badnjak primi zakašnjelo pismo od Princeze Srca, kreće u Zemlju Čudesa kako bi joj dostavio dar."
     },
@@ -1450,9 +1448,9 @@
       "ura": "12:20",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila život omiljenog srednjoškolskog profesora."
+      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila življenje omiljenog srednjoškolskog profesora."
     },
     {
       "kanal": "CineStar 2",
@@ -1461,9 +1459,9 @@
       "ura": "12:40",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Romantika"
       ],
-      "opis": "Tinejdžer genijalac Stillman (Butterfield) zaljubljen je u djevojku Debbie (Turner) koja ga iznenada napusti nakon godine dana."
+      "opis": "Tinejdžer genijalac Stillman (Butterfield) zaljubljen je u dekle Debbie (Turner) koja ga iznenada napusti nakon godine dana."
     },
     {
       "kanal": "HBO 3",
@@ -1472,9 +1470,9 @@
       "ura": "13:10",
       "trajanje": 86,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Radnje smještene 1970-ih, film je nekonvencionalna komična drama o bipolarnom ocu iz stare obitelji jenkijevaca koji se brine za dvije mlade kćeri u Cambridgeu u Massachusettsu, dok mu žena..."
+      "opis": "Radnje smještene 1970-ih, film je nekonvencionalna komična drama o bipolarnom ocu iz stare družini jenkijevaca koji se brine za dvije mlade kćeri u Cambridgeu u Massachusettsu, dok mu ženska..."
     },
     {
       "kanal": "Cinemax",
@@ -1483,9 +1481,9 @@
       "ura": "13:35",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Kaloyan se vraća u Bugarsku nakon puno godina kako bi prodao stan svog pokojnog oca. Ovaj rutinski zadatak postupno postaje putovanje samospoznaje."
+      "opis": "Kaloyan se vraća u Bugarsku nakon puno godina kako bi prodao stan svog pokojnog oca. Ovaj rutinski zadatak postupno postane putovanje samospoznaje."
     },
     {
       "kanal": "HBO",
@@ -1494,9 +1492,9 @@
       "ura": "13:42",
       "trajanje": 83,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Part I. Gerta odrasta u češko-njemačkoj obitelji. Tijekom okupacije uključuje se u otpor dok joj otac i brat postaju nacisti."
+      "opis": "Part I. Gerta odrasta u češko-njemačkoj družini. med okupacije uključuje se u otpor dok joj otac i brat postaju nacisti."
     },
     {
       "kanal": "STAR Movies",
@@ -1505,9 +1503,9 @@
       "ura": "13:50",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Dirljiva priča o kuji Belli koja se upušta u pustolovinu svog života da bi pronašla svog voljenog vlasnika Lucasa."
+      "opis": "Dirljiva zgodba o kuji Belli koja se upušta u pustolovinu svog življenja da bi pronašla svog voljenog vlasnika Lucasa."
     },
     {
       "kanal": "Diva",
@@ -1516,7 +1514,7 @@
       "ura": "14:10",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Unatoč međusobnoj netrpeljivosti, sestre Faith i Kelly odlaze u francuske Alpe u čast pokojnih bake i djeda. Može li im putovanje pomoći da se zbliže?"
     },
@@ -1527,9 +1525,9 @@
       "ura": "14:10",
       "trajanje": 97,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Liječnica Elsa skriva od svijeta činjenicu da može vidjeti mrtve i pomoći im da prijeđu na drugu stranu."
+      "opis": "Liječnica Elsa skriva od sveta činjenicu da može vidjeti mrtve i pomoći im da prijeđu na drugu stranu."
     },
     {
       "kanal": "Viasat Kino",
@@ -1538,9 +1536,9 @@
       "ura": "14:10",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Rent-a-mama. Uspješna, neudana poslovna žena koja silno želi imati dijete dozna da je neplodna te angažira ženu iz radničke klase da joj bude zamjenska majka."
+      "opis": "Rent-a-mama. Uspješna, neudana poslovna ženska koja silno želi imati otrok dozna da je neplodna te angažira žensko iz radničke klase da joj bude zamjenska majka."
     },
     {
       "kanal": "HRT 2",
@@ -1549,7 +1547,7 @@
       "ura": "14:30",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "For the Grace of God. Viša inspektorica Vera Stanhope mora u ranu zoru izaći na mjesto nasilne smrti beskućnika. Dok sviće prohladno jutro nad ulicama Newcastlea, Vera susreće novu patologinju, dr."
     },
@@ -1560,7 +1558,7 @@
       "ura": "14:35",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Usprkos statusu vojnog veterana Jordan O'Neil (Demi Moore) nema pravo sudjelovanja u Zaljevskom ratu."
     },
@@ -1571,7 +1569,7 @@
       "ura": "14:36",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Dirljiv, vjerom ispunjen portret O'Learyjeve otpornosti dok se bori za preživljavanje i uči što zaista znači živjeti."
     },
@@ -1582,7 +1580,7 @@
       "ura": "15:05",
       "trajanje": 88,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Part II. Gerta, kći nacista i Čeha, plaća za grijehe koje nije počinila. Sa svojom kćeri, Gerta je otjerana u progon Nijemaca."
     },
@@ -1593,7 +1591,7 @@
       "ura": "15:10",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Novinarski par bori se da ostane vjeran sebi i jedno drugomu unatoč represijama koje guše Bjelorusiju nakon prosvjeda 2020. godine."
     },
@@ -1604,9 +1602,10 @@
       "ura": "15:45",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "Ubojstvo pilota. 38-godišnja domaćica Morgane Alvaro visokog je intelektualnog potencijala. Iako buntovne prirode, nalazi se u poziciji da može pomoći u policijskim istragama, surađujući s detektivom Adamom Karadecom."
+      "opis": "umor pilota. 38-godišnja domaćica Morgane Alvaro visokog je intelektualnog potencijala. Iako buntovne prirode, nalazi se u poziciji da može pomoći u policijskim istragama, surađujući s detektivom Adamom Karadecom."
     },
     {
       "kanal": "HBO 2",
@@ -1615,9 +1614,9 @@
       "ura": "15:47",
       "trajanje": 99,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Komičar Nate Bargatze glumi oca koji na urnebesan način pokušava spriječiti raspad svoje obitelji."
+      "opis": "Komičar Nate Bargatze glumi oca koji na urnebesan način poskuša spriječiti raspad svoje družini."
     },
     {
       "kanal": "STAR Movies",
@@ -1626,9 +1625,9 @@
       "ura": "15:50",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "U mitsko doba adolescent postaje jahač zmajeva uz pomoć mudrog starca."
+      "opis": "U mitsko doba adolescent postane jahač zmajeva uz pomoć mudrog starca."
     },
     {
       "kanal": "Diva",
@@ -1637,9 +1636,9 @@
       "ura": "16:05",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Otuđeni brat i sestra Lindsay i Brad Morgan putuju u Škotsku za Božić kako bi posjetili svoju majku, koja ima tajnu koju čuva od njihova djetinjstva."
+      "opis": "Otuđeni brat i sestra Lindsay i Brad Morgan putuju u Škotsku za božič kako bi posjetili svoju majku, koja ima skrivnost koju čuva od njihova djetinjstva."
     },
     {
       "kanal": "Viasat Kino",
@@ -1648,9 +1647,10 @@
       "ura": "16:10",
       "trajanje": 155,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Pustolovščina"
       ],
-      "opis": "Iako maksimalno pokušava izbjeći nove avanture, prijetnja nadolazećem statusu Kalifornije potiče pustolovnog Alejandra de la Vegu i njegovu suprugu Elenu na akciju."
+      "opis": "Iako maksimalno poskuša izbjeći nove avanture, prijetnja nadolazećem statusu Kalifornije potiče pustolovnog Alejandra de la Vegu i njegovu suprugu Elenu na akciju."
     },
     {
       "kanal": "HBO 3",
@@ -1659,9 +1659,9 @@
       "ura": "16:26",
       "trajanje": 161,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Putovanje Paula Atreidesa dok se ujedinjuje s Chani i Fremenima na putu osvete urotnicima koji su uništili njegovu obitelj."
+      "opis": "Putovanje Paula Atreidesa dok se ujedinjuje s Chani i Fremenima na putu osvete urotnicima koji su uništili njegovu družina."
     },
     {
       "kanal": "HBO",
@@ -1670,9 +1670,9 @@
       "ura": "16:33",
       "trajanje": 107,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Dvoje stranaca otkriva čarobna vrata koja im omogućuju da ožive svoju prošlost i preispitaju svoju budućnost."
+      "opis": "Dvoje stranaca odkrije čarobna vrata koja im omogućuju da ožive svoju prošlost i preispitaju svoju budućnost."
     },
     {
       "kanal": "Cinemax",
@@ -1681,9 +1681,9 @@
       "ura": "16:35",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Film \"Obiteljska borba\" prati Sarayu i Zaka, djecu bivših WWE boraca, dok pokušavaju ostvariti svoj san i postati nove kečerske zvijezde."
+      "opis": "Film \"Obiteljska borba\" prati Sarayu i Zaka, djecu bivših WWE boraca, dok poskušajo ostvariti svoj san i postati nove kečerske zvijezde."
     },
     {
       "kanal": "CineStar 2",
@@ -1692,7 +1692,7 @@
       "ura": "16:50",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Godine 1969. pas je lansiran u svemir. Neobična nezgoda pretvorila ga je u superheroja te ga je lansirala u budućnost."
     },
@@ -1703,9 +1703,9 @@
       "ura": "17:26",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Kaskader koji radi na filmskoj produkciji angažiran je da pronađe nestaloga glavnog glumca, no umjesto toga biva optužen za ubojstvo."
+      "opis": "Kaskader koji radi na filmskoj produkciji angažiran je da pronađe nestaloga glavnog glumca, no umjesto toga biva optužen za umor."
     },
     {
       "kanal": "Diva",
@@ -1714,9 +1714,9 @@
       "ura": "18:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Melissa je trgovac nekretninama iz Atlante koja se udružuje sa starom školskom simpatijom Davidom kako bi obnovili i prodali kuću njezine majke."
+      "opis": "Melissa je trgovac nekretninama iz Atlante koja se udružuje sa starom školskom simpatijom Davidom kako bi obnovili i prodali hišo njezine majke."
     },
     {
       "kanal": "STAR Movies",
@@ -1725,7 +1725,7 @@
       "ura": "18:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Romantika"
       ],
       "opis": "Usamljeni dizajner vrtova zaljubljuje se u duh prekrasne žene koja je nekad živjela u njegovom novom stanu."
     },
@@ -1736,7 +1736,7 @@
       "ura": "18:20",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Novinar Samuel i njegova kći, pripravnica Ava izvještavaju o brutalnom ubojstvu mlade djevojke i otkrivaju sličnosti s ubojstvom druge žene."
     },
@@ -1747,7 +1747,7 @@
       "ura": "18:20",
       "trajanje": 102,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "U večernjim satima 31. ožujka 1943. godine legendarni tekstopisac Lorenz Hart suočava se sa svojim poljuljanim samopouzdanjem u baru Sardi's."
     },
@@ -1758,9 +1758,9 @@
       "ura": "18:35",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Graham se osjeća užasno dok svojoj obitelji govori da zbog poslovnih rokova neće moći doći kući za Božić."
+      "opis": "Graham se osjeća užasno dok svojoj družini govori da zbog poslovnih rokova neće moći doći kući za božič."
     },
     {
       "kanal": "Viasat Kino",
@@ -1769,9 +1769,9 @@
       "ura": "18:45",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Ova povijesna drama prati oštru borbu sestara Mary (Scarlett Johansson) i Anne Boleyn (Natalie Portman), dok se trude steći naklonost kralja Henrika VIII."
+      "opis": "Ova povijesna drama prati oštru boj sestara Mary (Scarlett Johansson) i Anne Boleyn (Natalie Portman), dok se trude steći naklonost kralja Henrika VIII."
     },
     {
       "kanal": "Cinemax",
@@ -1780,7 +1780,7 @@
       "ura": "20:00",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "U ustanovi za delikventice na izoliranom otoku, Nellie, Daisy i Lou bune se protiv sustava, pronalazeći snagu u svojem prijateljstvu."
     },
@@ -1791,7 +1791,7 @@
       "ura": "20:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Ekscentrična Settie Rose angažira Juana da joj pomogne osvojiti natječaj za najbolje pismo. Može li mu njezina kći pomoći prevladati autorsku blokadu?"
     },
@@ -1802,9 +1802,9 @@
       "ura": "20:00",
       "trajanje": 155,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Agenta Ethana Hunta šalju na misiju da pronađe i uništi laboratorij s umjetno stvorenom genetskom bolešću Chimerom. Misija postaje nemoguća jer on nije jedini koji želi uzorke te bolesti."
+      "opis": "Agenta Ethana Hunta šalju na misiju da pronađe i uništi laboratorij s umjetno stvorenom genetskom bolešću Chimerom. Misija postane nemoguća jer on nije jedini koji želi uzorke te bolesti."
     },
     {
       "kanal": "HBO",
@@ -1813,7 +1813,7 @@
       "ura": "20:02",
       "trajanje": 139,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Skrivene istine izlaze na vidjelo kada šokantno otkriće jednog studenta prisili profesoricu da se suoči sa svojom najmračnijom tajnom."
     },
@@ -1824,9 +1824,9 @@
       "ura": "20:20",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "U budućnosti je Zemlja zbog neuspjelog eksperimenta koji je trebao zaustaviti globalno zatopljenje već 17 godina okovana u snijeg i led."
+      "opis": "U prihodnosti je Zemlja zbog neuspjelog eksperimenta koji je trebao zaustaviti globalno zatopljenje već 17 godina okovana u snijeg i led."
     },
     {
       "kanal": "STAR Life",
@@ -1835,9 +1835,9 @@
       "ura": "21:00",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Na sinovoj promociji raspiruju se stare strasti između oca i majke, ali stvar komplicira to što su razvedeni, a on ima novu ženu."
+      "opis": "Na sinovoj promociji raspiruju se stare strasti između oca i majke, ali stvar komplicira to što su razvedeni, a on ima novu žensko."
     },
     {
       "kanal": "Viasat Kino",
@@ -1846,7 +1846,7 @@
       "ura": "21:00",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Nakon što im se roditelji vjenčaju, dvojica sredovječnih gubitnika protiv svoje volje postaju cimeri."
     },
@@ -1857,7 +1857,7 @@
       "ura": "21:15",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Benedict Cumberbatch je Thomas Edison, a Michael Shannon George Westinghouse u epskoj priči o žestokom natjecanju najvećih izumitelja industrijskog doba oko toga čiji će električni sustav napajati..."
     },
@@ -1868,9 +1868,9 @@
       "ura": "21:23",
       "trajanje": 117,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Očaravajuća i dirljiva ljubavna priča prati emocionalno putovanje udovca u potrazi za svojom prvom ljubavi."
+      "opis": "Očaravajuća i dirljiva ljubavna zgodba prati emocionalno putovanje udovca u potrazi za svojom prvom ljubezni."
     },
     {
       "kanal": "Cinemax",
@@ -1879,7 +1879,7 @@
       "ura": "21:25",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Internetska romansa sa strancem vodi usamljenu sredovječnu uzgajivačicu pilića u nepoznatu zemlju."
     },
@@ -1890,7 +1890,7 @@
       "ura": "22:00",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Scenaristica Lucy angažirana je da napiše scenarij za film, ali kada ode istražiti set, vrati se u prošlost u 1946. godinu."
     },
@@ -1901,9 +1901,9 @@
       "ura": "22:35",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
-      "opis": "Radnja filma događa se u prašnjavom pustinjskom gradu u kojemu se ništa ne događa, jer se šef policije iznenada suoči s umorstvima dviju žena istoga imena. \"Jedno umorstvo je zločin."
+      "opis": "Radnja filma događa se u prašnjavom pustinjskom mestu u kojemu se ništa ne događa, jer se šef policije iznenada suoči s umorstvima dviju ženska istoga imena. \"Jedno umorstvo je zločin."
     },
     {
       "kanal": "STAR Movies",
@@ -1912,7 +1912,7 @@
       "ura": "22:35",
       "trajanje": 155,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Veteran zadužen za izvlačenje preostalih resursa na zemlji počinje preispitivati svoje znanje o misiji i samom sebi."
     },
@@ -1923,9 +1923,9 @@
       "ura": "23:05",
       "trajanje": 155,
       "zanri": [
-        "Film"
+        "Romantika"
       ],
-      "opis": "Mladi Shakespeare, koji ima kreativnu blokadu i nema novca, upozna ženu svojih snova koja ga nadahnjuje da napiše jedno od svojih najpoznatijih djela."
+      "opis": "Mladi Shakespeare, koji ima kreativnu blokadu i nema novca, upozna žensko svojih snova koja ga nadahnjuje da napiše jedno od svojih najpoznatijih djela."
     },
     {
       "kanal": "Cinemax",
@@ -1934,7 +1934,7 @@
       "ura": "23:10",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Romantika"
       ],
       "opis": "Policajac na tajnom zadatku, zadužen za namamljivanje i uhićenje homoseksualaca, prkosi profesionalnim naredbama kada se zaljubi u svoju metu."
     },
@@ -1945,9 +1945,9 @@
       "ura": "23:15",
       "trajanje": 146,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Dvadeset pet godina nakon što Zemlja postane nenastanjiva, krhku rutinu bogate obitelji koja živi u bunkeru poremeti dolazak tajanstvene djevojke."
+      "opis": "Dvadeset pet godina nakon što Zemlja postane nenastanjiva, krhku rutinu bogate družini koja živi u bunkeru poremeti dolazak tajanstvene djevojke."
     },
     {
       "kanal": "HBO 2",
@@ -1956,7 +1956,7 @@
       "ura": "23:20",
       "trajanje": 108,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Nakon što su dvaput prošli kroz srednju školu, velike promjene čekaju policajce na tajnom zadatku Schmidta i Jenka kada moraju glumiti studente i razotkriti neuhvatljivoga dilera droge na kampusu."
     },
@@ -1967,7 +1967,7 @@
       "ura": "23:32",
       "trajanje": 149,
       "zanri": [
-        "Film"
+        "Triler"
       ],
       "opis": "Psihološki triler o manipulativnom cirkuskom radniku koji se udružuje s prijetvornom psihijatricom kako bi prevario njujorške bogataše 1940-ih."
     },
@@ -1978,9 +1978,9 @@
       "ura": "23:55",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Christina, TV stručnjakinja za veze s vlastitim problemima, nađe se zaglavljena na ranču u božićno vrijeme. Tu je zgodni rančer Corey da joj pomogne."
+      "opis": "Christina, TV stručnjakinja za veze s vlastitim problemima, nađe se zaglavljena na ranču u božićno čas. Tu je zgodni rančer Corey da joj pomogne."
     },
     {
       "kanal": "HRT 2",
@@ -1989,7 +1989,7 @@
       "ura": "23:55",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "For the Grace of God. Viša inspektorica Vera Stanhope mora u ranu zoru izaći na mjesto nasilne smrti beskućnika. Dok sviće prohladno jutro nad ulicama Newcastlea, Vera susreće novu patologinju, dr."
     },
@@ -2000,9 +2000,9 @@
       "ura": "00:25",
       "trajanje": 100,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Biografska priča o Jackie Kennedy, udovici američkog predsjednika Johna F. Kennedyja, nakon njegovog ubojstva."
+      "opis": "Biografska zgodba o Jackie Kennedy, udovici američkog predsjednika Johna F. Kennedyja, nakon njegovog ubojstva."
     },
     {
       "kanal": "Cinemax",
@@ -2011,7 +2011,7 @@
       "ura": "00:45",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Vozač kamiona pokupi trudnu autostoperku, samo kako bi ga njegova prošlost ponovno progonila."
     },
@@ -2022,7 +2022,7 @@
       "ura": "01:08",
       "trajanje": 106,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Kad skupina kriminalaca otme 12-godišnju balerinu, moraju je nadzirati preko noći kako bi naplatili otkupninu."
     },
@@ -2033,9 +2033,9 @@
       "ura": "01:10",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Par pokušava popraviti svoj brak dok boravi u hotelu u Francuskoj."
+      "opis": "Par poskuša popraviti svoj brak dok boravi u hotelu u Francuskoj."
     },
     {
       "kanal": "Viasat Kino",
@@ -2044,9 +2044,10 @@
       "ura": "01:40",
       "trajanje": 195,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "Varalica Irving Rosenfeld, sa zanosnom partnericom Sydney Prosser, prisiljen je raditi za divljeg agenta FBI-a, Richieja DiMasa, koji ih progura u svijet utjecajnih u Jerseyju i mafiji."
+      "opis": "Varalica Irving Rosenfeld, sa zanosnom partnericom Sydney Prosser, prisiljen je raditi za divljeg agenta FBI-a, Richieja DiMasa, koji ih progura u svet utjecajnih u Jerseyju i mafiji."
     },
     {
       "kanal": "HBO",
@@ -2055,7 +2056,7 @@
       "ura": "01:41",
       "trajanje": 116,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "Snovi najboljih prijatelja o vođenju kioska na bazenu ubrzo propadaju i mogli bi ih koštati zarade te ugroziti njihovo cjeloživotno prijateljstvo."
     },
@@ -2066,9 +2067,9 @@
       "ura": "01:50",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Pokušavajući pobjeći od kaotičnog života na božićnom odmoru u Vermontu, Abby odsjeda u gostionici udovca Toma, astronoma koji čeka zvijezdu."
+      "opis": "Pokušavajući pobjeći od kaotičnog življenja na božićnom odmoru u Vermontu, Abby odsjeda u gostionici udovca Toma, astronoma koji čeka zvijezdu."
     },
     {
       "kanal": "HRT 2",
@@ -2077,7 +2078,7 @@
       "ura": "02:00",
       "trajanje": 190,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "U noćnim satima prikazujemo nove spotove, snimke koncerata i festivala te glazbene emisije iz arhive HTV-a."
     },
@@ -2088,9 +2089,9 @@
       "ura": "02:05",
       "trajanje": 92,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Scenarist Taksista, Pobješnjelog bika i Američkog žigola ponovo na velika platna donosi originalnu i napetu priču o tamnoj strani života."
+      "opis": "Scenarist Taksista, Pobješnjelog bika i Američkog žigola ponovo na velika platna donosi originalnu i napetu zgodbo o tamnoj strani življenja."
     },
     {
       "kanal": "Cinemax",
@@ -2099,7 +2100,8 @@
       "ura": "02:20",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Akcija",
+        "Kriminalka"
       ],
       "opis": "Jedina je želja smrtno bolesne Gilde umrijeti bez boli, a kako svi njezini pokušaji samoubojstva komično propadaju, odlučuje potražiti stručnu pomoć."
     },
@@ -2110,9 +2112,9 @@
       "ura": "03:35",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Za vrijeme izvještavanja o Potsdamskoj konferenciji u Berlinu, američki ratni novinar uvučen je u istragu o ubojstvu u koju je upletena njegova bivša ljubavnica i njegov vozač."
+      "opis": "Za čas izvještavanja o Potsdamskoj konferenciji u Berlinu, američki ratni novinar uvučen je u preiskavo o ubojstvu u koju je upletena njegova bivša ljubavnica i njegov vozač."
     },
     {
       "kanal": "Viasat Kino",
@@ -2121,9 +2123,9 @@
       "ura": "04:55",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Priča o tri nevjerojatna junaka, neprilagođenom mišu, nesretnom štakoru i nespretnoj sluškinji s ušima nalik na cvjetaču."
+      "opis": "zgodba o tri nevjerojatna junaka, neprilagođenom mišu, nesretnom štakoru i nespretnoj sluškinji s ušima nalik na cvjetaču."
     },
     {
       "kanal": "Viasat Kino",
@@ -2132,7 +2134,7 @@
       "ura": "06:50",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Wallace i njegov vjerni pas Gromit spremaju se razotkriti misterij u pozadini sabotiranja vrtova koje muči njihovo selo i ugrožava godišnje natjecanje u uzgoju divovskog povrća."
     },
@@ -2143,7 +2145,7 @@
       "ura": "07:00",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Unatoč međusobnoj netrpeljivosti, sestre Faith i Kelly odlaze u francuske Alpe u čast pokojnih bake i djeda. Može li im putovanje pomoći da se zbliže?"
     },
@@ -2154,9 +2156,9 @@
       "ura": "07:00",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Smrtno bolesna žena mora odabrati ljubavnicu njezina bivšeg muža koja će postati pomajka njihove djece."
+      "opis": "Smrtno bolesna ženska mora odabrati ljubavnicu njezina bivšeg muža koja će postati pomajka njihove djece."
     },
     {
       "kanal": "Viasat Kino",
@@ -2165,9 +2167,9 @@
       "ura": "08:35",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Božica Eris optužuje Sinbada za krađu Knjige mira te mora otputovati u njezino carstvo na kraju svijeta kako bi je vratio i spasio život svog prijatelja iz djetinjstva, princa Proteja."
+      "opis": "Božica Eris optužuje Sinbada za krađu Knjige mira te mora otputovati u njezino carstvo na kraju sveta kako bi je vratio i spasio življenje svog prijatelja iz djetinjstva, princa Proteja."
     },
     {
       "kanal": "Diva",
@@ -2176,9 +2178,9 @@
       "ura": "08:45",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Poslovna žena Ella Neezer kaže \"fuj\" blagdanskom veselju i odlazi u Australiju. No tri blagdanska duha na letu pomognu Elli da promijeni svoje navike."
+      "opis": "Poslovna ženska Ella Neezer kaže \"fuj\" blagdanskom veselju i odlazi u Australiju. No tri blagdanska duha na letu pomognu Elli da promijeni svoje navike."
     },
     {
       "kanal": "STAR Movies",
@@ -2187,9 +2189,9 @@
       "ura": "09:30",
       "trajanje": 135,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Mladog marinca Jacka Ryana nakon ozljede u nesreći s helikopterom u Afganistanu, pridobiva CIA."
+      "opis": "mladega marinca Jacka Ryana nakon ozljede u nesreči s helikopterom u Afganistanu, pridobiva CIA."
     },
     {
       "kanal": "Viasat Kino",
@@ -2198,7 +2200,7 @@
       "ura": "10:20",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Političke spletke i obmane odvijaju se u Ujedinjenim narodima, gdje agent tajne službe istražuje prevoditeljicu koja tvrdi da je slučajno čula razgovor u kojem se planira atentat na predsjednika..."
     },
@@ -2209,9 +2211,9 @@
       "ura": "10:30",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Kad Anne i Ben Keller rezerviraju krstarenje Dunavom s troje odrasle djece, njihova djeca moraju naučiti prevladati rivalstvo među braćom i sestrama."
+      "opis": "Kad Anne i Ben Keller rezerviraju krstarenje Dunavom s troje odrasle djece, njihova otroci moraju naučiti prevladati rivalstvo među braćom i sestrama."
     },
     {
       "kanal": "STAR Life",
@@ -2220,9 +2222,9 @@
       "ura": "11:05",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Na sinovoj promociji raspiruju se stare strasti između oca i majke, ali stvar komplicira to što su razvedeni, a on ima novu ženu."
+      "opis": "Na sinovoj promociji raspiruju se stare strasti između oca i majke, ali stvar komplicira to što su razvedeni, a on ima novu žensko."
     },
     {
       "kanal": "STAR Movies",
@@ -2231,9 +2233,9 @@
       "ura": "11:45",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
-      "opis": "Na svom prvom blagdanu bez oca Zoey želi napraviti čarobni Božić za svoju obitelj, onako kako je to znao činiti Mitch..."
+      "opis": "Na svom prvom blagdanu bez oca Zoey želi napraviti čarobni božič za svoju družina, onako kako je to znao činiti Mitch..."
     },
     {
       "kanal": "Diva",
@@ -2242,7 +2244,7 @@
       "ura": "12:20",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Ekscentrična Settie Rose angažira Juana da joj pomogne osvojiti natječaj za najbolje pismo. Može li mu njezina kći pomoći prevladati autorsku blokadu?"
     },
@@ -2253,7 +2255,7 @@
       "ura": "12:50",
       "trajanje": 170,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Snovi Drew Barrymore o tome da postane spisateljica nikad se nisu ostvarili zbog neplanirane trudnoće. No, dok podiže sina, smogne hrabrosti da se iznova posveti svojim snovima."
     },
@@ -2264,9 +2266,9 @@
       "ura": "13:55",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Tulio, Miguel i njihov urnebesni konj Altivo su potrazi za blagom u legendarnom Izgubljenom zlatnom gradu kad ih zamijene za bogove i obasipaju bogatstvima kakva nisu mogli ni zamisliti."
+      "opis": "Tulio, Miguel i njihov urnebesni konj Altivo su potrazi za blagom u legendarnom Izgubljenom zlatnom mestu kad ih zamijene za bogove i obasipaju bogatstvima kakva nisu mogli ni zamisliti."
     },
     {
       "kanal": "Diva",
@@ -2275,9 +2277,9 @@
       "ura": "14:20",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Melissa je trgovac nekretninama iz Atlante koja se udružuje sa starom školskom simpatijom Davidom kako bi obnovili i prodali kuću njezine majke."
+      "opis": "Melissa je trgovac nekretninama iz Atlante koja se udružuje sa starom školskom simpatijom Davidom kako bi obnovili i prodali hišo njezine majke."
     },
     {
       "kanal": "HRT 2",
@@ -2286,9 +2288,9 @@
       "ura": "14:30",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
-      "opis": "Blue. Joel Kingston je dobar i omiljen policajac iz ugledne policijske obitelji. Otac mu je legendarni Phil Kingston, ugledni policijski narednik."
+      "opis": "Blue. Joel Kingston je dobar i omiljen policajac iz ugledne policijske družini. Otac mu je legendarni Phil Kingston, ugledni policijski narednik."
     },
     {
       "kanal": "Viasat Kino",
@@ -2297,9 +2299,9 @@
       "ura": "15:40",
       "trajanje": 180,
       "zanri": [
-        "Film"
+        "ZF & Fantazija"
       ],
-      "opis": "Pojavljuje se divovsko, reptilsko čudovište koje sve uništava. Da zaustave čudovište, znanstvenik koji proučava gliste, njegova bivša djevojka i drugi neočekivani junaci udružuju se da spase grad."
+      "opis": "Pojavljuje se divovsko, reptilsko čudovište koje sve uništava. Da zaustave čudovište, znanstvenik koji proučava gliste, njegova bivša dekle i drugi neočekivani junaci udružuju se da spase mesto."
     },
     {
       "kanal": "STAR Crime",
@@ -2308,7 +2310,7 @@
       "ura": "15:45",
       "trajanje": 85,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
       "opis": "55 kg. 38-godišnja domaćica Morgane Alvaro visokog je intelektualnog potencijala. Iako buntovne prirode, nalazi se u poziciji da može pomoći u policijskim istragama, surađujući s detektivom Adamom Karadecom."
     },
@@ -2319,7 +2321,7 @@
       "ura": "15:50",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Alyssa (bogatašica) i Amanda (siroče) dvije su identične djevojčice koje se jednog dana slučajno sretnu."
     },
@@ -2330,7 +2332,7 @@
       "ura": "16:20",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Anya slijedi primjer pokojnog oca sudjelujući u utrci psećih saonica u Finskoj. Nakon ozljede glavnog psa, udružuje se s bivšim natjecateljem Coleom."
     },
@@ -2341,7 +2343,7 @@
       "ura": "17:55",
       "trajanje": 125,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Anna Brady putuje u Dublin kako bi zaprosila svog dečka Jeremyja. Prema staroj irskoj tradiciji, dečko kojeg isprose 29. veljače mora reći da."
     },
@@ -2352,9 +2354,9 @@
       "ura": "18:10",
       "trajanje": 110,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
-      "opis": "Neposredno prije Božića, agentica za nekretnine Abigail pristaje pomoći sestri da proda kuću koju je naslijedila, ali stvari ne idu po planu."
+      "opis": "Neposredno prije božiča, agentica za nekretnine Abigail pristaje pomoći sestri da proda hišo koju je naslijedila, ali stvari ne idu po planu."
     },
     {
       "kanal": "Viasat Kino",
@@ -2363,7 +2365,7 @@
       "ura": "18:40",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Kvar u kapsuli za spavanje na svemirskom brodu koji putuje na udaljeni planet kolonija, probudi jednog putnika 90 godina prije."
     },
@@ -2374,7 +2376,7 @@
       "ura": "20:00",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Četvero ljudi zapelo je u restoranu na Badnjak zbog oluje. Očajnički tražeći čudo koje bi ih vratilo kući, počinju se svađati, ali i zbližavati."
     },
@@ -2385,7 +2387,7 @@
       "ura": "20:00",
       "trajanje": 150,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Umirovljeni specijalni agent Ethan Hunt u ovom se nastavku suočava s Owenom Davianom, međunarodnim preprodavačem oružja koji ga ucjenjuje životom zaručnice."
     },
@@ -2396,9 +2398,9 @@
       "ura": "21:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Wylde Mountain Reckoning. Stručnjaci za život u divljini pomažu obiteljima čija su imanja i način života dovedeni na rub opstanka."
+      "opis": "Wylde Mountain Reckoning. Stručnjaci za življenje u divljini pomažu obiteljima čija su imanja i način življenja dovedeni na rub opstanka."
     },
     {
       "kanal": "STAR Life",
@@ -2407,9 +2409,9 @@
       "ura": "21:00",
       "trajanje": 145,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Hazel i Gus dvoje su izvanrednih tinejdžera koji dijele oštroumnost, prezir prema konvencionalnom i ljubav koja njih – i nas – vodi na nezaboravno putovanje."
+      "opis": "Hazel i Gus dvoje su izvanrednih tinejdžera koji dijele oštroumnost, prezir prema konvencionalnom i ljubezen koja njih – i nas – vodi na nezaboravno putovanje."
     },
     {
       "kanal": "Viasat Kino",
@@ -2418,7 +2420,7 @@
       "ura": "21:00",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Dva svjetioničara nastoje očuvati zdrav razum živeći na zabačenom i tajanstvenom otoku u Novoj Engleskoj 1890-ih godina."
     },
@@ -2429,7 +2431,7 @@
       "ura": "21:15",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Arogantni, ambiciozni političar Siniša Mesjak pred izbore se nađe u središtu namještenog skandala."
     },
@@ -2440,9 +2442,9 @@
       "ura": "21:55",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila život omiljenog srednjoškolskog profesora."
+      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila življenje omiljenog srednjoškolskog profesora."
     },
     {
       "kanal": "STAR Movies",
@@ -2451,7 +2453,7 @@
       "ura": "22:30",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "Film se zbiva 79. godine."
     },
@@ -2462,9 +2464,9 @@
       "ura": "23:20",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Potresen iznenadnom nezaposlenošću, par s Manhattana istražuje alternativne mogućnosti života. Na kraju odluči eksperimentirati sa životom u ruralnoj komuni gdje vlada slobodna ljubav."
+      "opis": "Potresen iznenadnom nezaposlenošću, par s Manhattana istražuje alternativne mogućnosti življenja. Na kraju odluči eksperimentirati sa životom u ruralnoj komuni gdje vlada slobodna ljubezen."
     },
     {
       "kanal": "Diva",
@@ -2473,7 +2475,7 @@
       "ura": "23:50",
       "trajanje": 115,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Organizatorica događanja Lottie i Tristan, nasljednik imanja Warby, tragaju za vrijednim starinskim orašarom koji je nestao uoči humanitarne aukcije."
     },
@@ -2484,9 +2486,9 @@
       "ura": "00:25",
       "trajanje": 90,
       "zanri": [
-        "Film"
+        "Kriminalka"
       ],
-      "opis": "Blue. Joel Kingston je dobar i omiljen policajac iz ugledne policijske obitelji. Otac mu je legendarni Phil Kingston, ugledni policijski narednik."
+      "opis": "Blue. Joel Kingston je dobar i omiljen policajac iz ugledne policijske družini. Otac mu je legendarni Phil Kingston, ugledni policijski narednik."
     },
     {
       "kanal": "STAR Movies",
@@ -2495,7 +2497,7 @@
       "ura": "00:40",
       "trajanje": 160,
       "zanri": [
-        "Film"
+        "Akcija"
       ],
       "opis": "Umirovljenog inženjera Franka Corvina pozovu da spasi satelit koji pada, a on traži da ga u svemir prate njegovi jednako stari kolege."
     },
@@ -2506,9 +2508,9 @@
       "ura": "01:15",
       "trajanje": 140,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Petero prijatelja koji se ponovno okupljaju da nadmaše svoj epski pohod po pubovima od prije dvadeset godina, nehotice postaje jedina nada čovječanstva za opstanak."
+      "opis": "Petero prijatelja koji se ponovno okupljaju da nadmaše svoj epski pohod po pubovima od prije dvadeset godina, nehotice postane jedina nada čovječanstva za opstanak."
     },
     {
       "kanal": "Diva",
@@ -2517,9 +2519,9 @@
       "ura": "01:45",
       "trajanje": 105,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Restauratorka Desi, opterećena dugovima, pronalazi snimljenu poruku svog pokojnog oca u njegovom kamionetu i kreće na putovanje prema pravoj romansi."
+      "opis": "Restauratorka Desi, opterećena dugovima, najde snimljenu poruku svog pokojnog oca u njegovom kamionetu i kreće na putovanje prema pravoj romansi."
     },
     {
       "kanal": "Discovery",
@@ -2528,9 +2530,9 @@
       "ura": "02:00",
       "trajanje": 120,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Wylde Mountain Reckoning. Stručnjaci za život u divljini pomažu obiteljima čija su imanja i način života dovedeni na rub opstanka."
+      "opis": "Wylde Mountain Reckoning. Stručnjaci za življenje u divljini pomažu obiteljima čija su imanja i način življenja dovedeni na rub opstanka."
     },
     {
       "kanal": "HRT 2",
@@ -2539,7 +2541,7 @@
       "ura": "02:30",
       "trajanje": 160,
       "zanri": [
-        "Film"
+        "Pustolovščina"
       ],
       "opis": "U noćnim satima prikazujemo nove spotove, snimke koncerata i festivala te glazbene emisije iz arhive HTV-a."
     },
@@ -2550,9 +2552,9 @@
       "ura": "03:20",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Politički nabijena epska priča o stanju naftne industrije iz perspektive onih koji su njome osobno pogođeni i uključeni u njezino funkcioniranje."
+      "opis": "Politički nabijena epska zgodba o stanju naftne industrije iz perspektive onih koji su njome osobno pogođeni i uključeni u njezino funkcioniranje."
     },
     {
       "kanal": "Diva",
@@ -2561,7 +2563,7 @@
       "ura": "03:30",
       "trajanje": 95,
       "zanri": [
-        "Film"
+        "Drama"
       ],
       "opis": "Kada Campbell upozna svog otuđenog biološkog oca, koji za nju ne zna, odlučuje hoće li riskirati ponovno odbijanje i otkriti mu njihovo srodstvo."
     },
@@ -2572,9 +2574,9 @@
       "ura": "03:35",
       "trajanje": 130,
       "zanri": [
-        "Film"
+        "Drama"
       ],
-      "opis": "Mladić slomljenog srca dozna da se njegova bivša djevojka podvrgla eksperimentalnom postupku brisanja memorije te i on odluči učiniti isto. U glavnim ulogama Jim Carrey i Kate Winslet."
+      "opis": "Mladić slomljenog srca dozna da se njegova bivša dekle podvrgla eksperimentalnom postupku brisanja memorije te i on odluči učiniti isto. U glavnim ulogama Jim Carrey i Kate Winslet."
     }
   ]
 }
