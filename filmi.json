@@ -1,29 +1,7 @@
 {
-  "posodobljeno": "01.12.2026 ob 09:42",
-  "stevilo_filmov": 229,
+  "posodobljeno": "01.12.2026 ob 09:49",
+  "stevilo_filmov": 227,
   "filmi": [
-    {
-      "kanal": "HBO 3",
-      "naslov": "Milijun Minuta",
-      "datum": "2026-12-01",
-      "ura": "07:45",
-      "trajanje": 126,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Ovo je istinita priča o obitelji u kojoj oca inspirira želja njegove kćeri, a četvero ljudi kreće na putovanje života."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Zohan Je Zakon",
-      "datum": "2026-12-01",
-      "ura": "07:45",
-      "trajanje": 145,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Zohan je zakon!. Izraelski vojnik specijalnih snaga lažira svoju smrt da bi se mogao pojaviti kao frizer u New Yorku."
-    },
     {
       "kanal": "HBO",
       "naslov": "Harry Potter I Odaja Tajni",
