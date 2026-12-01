@@ -1,5 +1,5 @@
 {
-  "posodobljeno": "01.12.2026 ob 09:49",
+  "posodobljeno": "01.12.2026 ob 10:02",
   "stevilo_filmov": 227,
   "filmi": [
     {
@@ -1012,14 +1012,15 @@
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Batman: Početak",
+      "naslov": "Batman: Na začetku",
       "datum": "2026-12-02",
       "ura": "03:36",
       "trajanje": 144,
       "zanri": [
-        "Akcija"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "Nakon ubojstva svojih bogatih roditelja Bruce Wayne putuje svijetom tražeći sredstva za borbu protiv nepravde."
+      "opis": "Po umoru svojih premožnih staršev Bruce Wayne potuje po svetu in išče načine za boj proti krivici."
     },
     {
       "kanal": "HBO",
@@ -1034,47 +1035,47 @@
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Kao Braća",
+      "naslov": "Kot brata",
       "datum": "2026-12-02",
       "ura": "03:55",
       "trajanje": 125,
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Dvojica prijatelja iz djetinjstva iz malog sjevernoindijskog sela ganjaju policijski posao koji im obećava dugo uskraćivano dostojanstvo."
+      "opis": "Prijatelja iz otroštva iz majhne severnoindijske vasi si prizadevata dobiti službo v policiji, ki jima obeta dolgo odrekano dostojanstvo."
     },
     {
       "kanal": "HBO 3",
-      "naslov": "Računovođa",
+      "naslov": "Računovodja",
       "datum": "2026-12-02",
       "ura": "03:56",
       "trajanje": 124,
       "zanri": [
         "Drama"
       ],
-      "opis": "Ben Affleck briljira u ulozi naizgled dosadnog računovođe i matematičkog stručnjaka koji zapravo krije mračnu tajnu: dok kao računovođa radi u malom CPA uredu, istovremeno radi i za najopasnije..."
+      "opis": "Ben Affleck blesti v vlogi na videz dolgočasnega računovodje in matematičnega strokovnjaka, ki v resnici skriva temno skrivnost: medtem ko dela v majhni računovodski pisarni, hkrati dela tudi za najnevarnejše..."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Kolaž Program",
+      "naslov": "Kolažni program",
       "datum": "2026-12-02",
       "ura": "04:13",
       "trajanje": 272,
       "zanri": [
         "Drama"
       ],
-      "opis": "CineStar TV Channels emitiraju vrhunske filmove i prikazuju atraktivne materijale o snimanju najnovijih filmskih hitova, filmske vijesti te intervjue s poznatim glumcima i redateljima."
+      "opis": "Programi CineStar TV predvajajo vrhunske filme ter prinašajo privlačne vsebine iz zakulisja snemanja najnovejših filmskih uspešnic, filmske novice in intervjuje z znanimi igralci ter režiserji."
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Dobro Došao Kući, Rosco Jenkinse",
+      "naslov": "Dobrodošel doma, Roscoe Jenkins",
       "datum": "2026-12-02",
       "ura": "05:15",
       "trajanje": 145,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Uspješni domaćin talk shawa odlazi iz Los Angelesa da bi posjetio svoju obitelj koja živi na Jugu."
+      "opis": "Uspešen voditelj pogovorne oddaje zapusti Los Angeles, da bi obiskal svojo družino na ameriškem jugu."
     },
     {
       "kanal": "Cinemax",
@@ -1089,14 +1090,14 @@
     },
     {
       "kanal": "HBO",
-      "naslov": "Harry Potter I Zatočenik Azkabana",
+      "naslov": "Harry Potter in jetnik iz Azkabana",
       "datum": "2026-12-02",
       "ura": "06:00",
       "trajanje": 140,
       "zanri": [
-        "Drama"
+        "Triler"
       ],
-      "opis": "Harry Potter vraća se u Hogwarts na treću godinu, gdje ga očekuju novi izazovi i opasnosti nakon što iz zatvora pobjegne zloglasni Sirius Black."
+      "opis": "Harry Potter se vrne na Bradavičarko v tretji letnik, kjer ga čakajo novi izzivi in nevarnosti, potem ko iz zapora pobegne zloglasni Sirius Black."
     },
     {
       "kanal": "HBO 2",
@@ -1122,36 +1123,37 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Niko 2: Mali Brat, Velika Frka",
+      "naslov": "Jelenček Niko 2: Mali brat, velika težava",
       "datum": "2026-12-02",
       "ura": "06:00",
       "trajanje": 95,
       "zanri": [
-        "Pustolovščina"
+        "Družinski"
       ],
-      "opis": "Neposredno prije Božića, sob Niko se suočava s time da mu se majka ponovno udaje i da se mora brinuti o malom polubratu."
+      "opis": "Tik pred božičem se jelenček Niko sooča z dejstvom, da se njegova mama znova poroči in da mora paziti na malega polbrata."
     },
     {
       "kanal": "Diva",
-      "naslov": "Vjeruj U Božić",
+      "naslov": "Verjemi v božič",
       "datum": "2026-12-02",
       "ura": "07:00",
       "trajanje": 110,
       "zanri": [
-        "Drama"
+        "Pustolovščina",
+        "Družinski"
       ],
-      "opis": "Beatrice je skeptična prema Božiću, ali najbolja prijateljica je nagovori na putovanje u Božićnu zemlju. Može li odoljeti blagdanskom veselju?"
+      "opis": "Beatrice je skeptična do božiča, a jo najboljša prijateljica pregovori v potovanje v Božično deželo. Se bo zmogla upreti prazničnemu veselju?"
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Pikantne Holivudske Priče",
+      "naslov": "Pikantne hollywoodske zgodbe",
       "datum": "2026-12-02",
       "ura": "07:35",
       "trajanje": 130,
       "zanri": [
         "Drama"
       ],
-      "opis": "Doživljaji producenta iz Hollywooda koji u dva tjedna mora riješiti mnoge prepreke kako bi uspio dovršiti snimanje filma na vrijeme."
+      "opis": "Prigode hollywoodskega producenta, ki mora v dveh tednih premagati številne ovire, da bi mu uspelo pravočasno dokončati snemanje filma."
     },
     {
       "kanal": "Viasat Kino",
@@ -1162,7 +1164,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Adaptirano prema bestseleru Bena Mezricha \"Raspad sistema\", ovo je istinita priča o šest genijalnih studenata koji su koristili mozak kako bi pobijedili unatoč dobrim šansama."
+      "opis": "Film, posnet po uspešnici Bena Mezricha, prinaša resnično zgodbo o šestih genialnih študentih, ki so z lastno bistrostjo premagali igralnico kljub vsem možnostim."
     },
     {
       "kanal": "Cinemax",
