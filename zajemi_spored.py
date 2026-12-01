@@ -7,6 +7,7 @@ import re
 from datetime import datetime, timedelta
 
 EPG_VIRI = [
+    "https://epg.today/free/exyu.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_SI1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz"
 ]
@@ -14,8 +15,8 @@ EPG_VIRI = [
 IZHODNA_DATOTEKA = "/volume1/web/filmi/filmi.json"
 
 KANALI_ZEMLJEVID = {
-    "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1"],
-    "TV SLO 2": ["tv slo 2", "slo 2", "slovenija 2"],
+    "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1", "tv slovenija 1"],
+    "TV SLO 2": ["tv slo 2", "slo 2", "slovenija 2", "tv slovenija 2"],
     "Kanal A": ["kanal a"],
     "POP TV": ["pop tv", "poptv"],
     "HBO": ["hbo"],
@@ -42,72 +43,6 @@ KANALI_ZEMLJEVID = {
     "Diva": ["diva", "diva universal"]
 }
 
-# Slovar najpogostejših hrvaških izrazov -> slovenščina
-HR_V_SL = {
-    r"\btijekom\b": "med",
-    r"\bpriču\b": "zgodbo",
-    r"\bpriča\b": "zgodba",
-    r"\bobitelj\b": "družina",
-    r"\bobitelji\b": "družini",
-    r"\bobiteljski\b": "družinski",
-    r"\bodvjetnik\b": "odvetnik",
-    r"\bodvjetnica\b": "odvetnica",
-    r"\bmladog\b": "mladega",
-    r"\bmlada\b": "mlada",
-    r"\bpokušava\b": "poskuša",
-    r"\bpokušavaju\b": "poskušajo",
-    r"\bživot\b": "življenje",
-    r"\bživota\b": "življenja",
-    r"\bživotu\b": "življenju",
-    r"\bgradu\b": "mestu",
-    r"\bgrad\b": "mesto",
-    r"\bubojica\b": "morilec",
-    r"\bubojstvo\b": "umor",
-    r"\bzatvorenik\b": "zapornik",
-    r"\bzatvorenika\b": "zapornika",
-    r"\bzatvoru\b": "zaporu",
-    r"\bsvijet\b": "svet",
-    r"\bsvijeta\b": "sveta",
-    r"\bvremena\b": "časa",
-    r"\bvrijeme\b": "čas",
-    r"\bženu\b": "žensko",
-    r"\bžena\b": "ženska",
-    r"\bkuću\b": "hišo",
-    r"\bkuća\b": "hiša",
-    r"\bljubav\b": "ljubezen",
-    r"\bljubavi\b": "ljubezni",
-    r"\brat\b": "vojna",
-    r"\brata\b": "vojne",
-    r"\bzločin\b": "zločin",
-    r"\bpolicija\b": "policija",
-    r"\bpolicije\b": "policije",
-    r"\bistragu\b": "preiskavo",
-    r"\btajnu\b": "skrivnost",
-    r"\btajna\b": "skrivnost",
-    r"\bpronalazi\b": "najde",
-    r"\botkriva\b": "odkrije",
-    r"\bpostaje\b": "postane",
-    r"\bčovjek\b": "človek",
-    r"\bdjevojka\b": "dekle",
-    r"\bdjevojku\b": "dekle",
-    r"\bdječak\b": "deček",
-    r"\bdijete\b": "otrok",
-    r"\bdjeca\b": "otroci",
-    r"\bprijatelja\b": "prijatelja",
-    r"\bprijatelji\b": "prijatelji",
-    r"\bbožić\b": "božič",
-    r"\bbožića\b": "božiča",
-    r"\bprošlosti\b": "preteklosti",
-    r"\bbudućnosti\b": "prihodnosti",
-    r"\bnesreće\b": "nesreče",
-    r"\bnesreći\b": "nesreči",
-    r"\bopasnosti\b": "nevarnosti",
-    r"\bborbu\b": "boj",
-    r"\bborbi\b": "boju",
-    r"\bnapada\b": "napade",
-    r"\bnapad\b": "napad"
-}
-
 PRAVILA_ZVRSTI = {
     "Komedija": ["komedij", "humor", "romantična komedij", "parodij", "satir", "duhovito", "šaljiv", "smešn"],
     "Akcija": ["akcij", "boriln", "eksplozij", "napad", "boj", "plačanec", "agent", "vohun", "lov na", "zasledov"],
@@ -121,14 +56,6 @@ PRAVILA_ZVRSTI = {
     "Družinski": ["družinsk", "otrošk", "božič", "mladinsk", "kuža", "pes"]
 }
 
-def sloveni_besedilo(besedilo):
-    if not besedilo:
-        return ""
-    rezultat = besedilo
-    for vzorec, zamenjava in HR_V_SL.items():
-        rezultat = re.sub(vzorec, zamenjava, rezultat, flags=re.IGNORECASE)
-    return rezultat
-
 def doloci_zvrsti(kategorije, naslov, opis):
     najdene = []
     besedilo_za_analizo = f"{' '.join(kategorije)} {naslov} {opis}".lower()
@@ -137,7 +64,6 @@ def doloci_zvrsti(kategorije, naslov, opis):
         if any(kb in besedilo_za_analizo for kb in kljucne_besede):
             najdene.append(zvrst)
 
-    # Če nobeno pravilo ne ujame, vrni vsaj eno splošno zvrst
     if not najdene:
         najdene.append("Drama" if len(opis) > 120 else "Pustolovščina")
 
@@ -145,12 +71,17 @@ def doloci_zvrsti(kategorije, naslov, opis):
 
 def ocisti_ime_kanala(ime):
     ime = ime.lower().strip()
-    ime = re.sub(r'\b(hd|fhd|uhd|4k|slo|si|hr|slovenija|hrvatska)\b', '', ime)
+    ime = re.sub(r'\b(hd|fhd|uhd|4k|slo|si|hr|sr|ba|slovenija|hrvatska)\b', '', ime)
     ime = re.sub(r'[^a-z0-9čšžćđ\s]', ' ', ime)
     return " ".join(ime.split())
 
-def poisci_tvoj_kanal(epg_ime):
+def poisci_tvoj_kanal(epg_ime, ch_id=""):
     cisto = ocisti_ime_kanala(epg_ime)
+    # Izloči očitno tuje različice kanala, če je v ID-ju ali imenu navedena druga država (razen HRT 2)
+    id_niz = ch_id.lower()
+    if any(oz in id_niz for oz in [".hr", ".rs", ".ba"]) and "hrt" not in cisto:
+        return None
+
     for prikazno_ime, vzdevki in KANALI_ZEMLJEVID.items():
         if cisto in vzdevki:
             return prikazno_ime
@@ -182,7 +113,7 @@ def zajemi():
         print(f"Prenašam: {url}")
         try:
             req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-            with urllib.request.urlopen(req, timeout=30) as response:
+            with urllib.request.urlopen(req, timeout=45) as response:
                 stisnjeni_podatki = response.read()
             xml_vsebina = gzip.decompress(stisnjeni_podatki)
             root = ET.fromstring(xml_vsebina)
@@ -192,12 +123,16 @@ def zajemi():
 
         kanali_map = {}
         for channel in root.findall("channel"):
-            ch_id = channel.get("id")
-            display_name = channel.find("display-name")
-            if ch_id and display_name is not None and display_name.text:
-                ujeti_kanal = poisci_tvoj_kanal(display_name.text)
-                if ujeti_kanal:
-                    kanali_map[ch_id] = ujeti_kanal
+            ch_id = channel.get("id", "")
+            # Preglej vse display-name oznake za kanal
+            for dn in channel.findall("display-name"):
+                if dn.text:
+                    ujeti_kanal = poisci_tvoj_kanal(dn.text, ch_id=ch_id)
+                    if ujeti_kanal:
+                        kanali_map[ch_id] = ujeti_kanal
+                        break
+
+        print(f"Najdenih ujemajočih kanalov v tem viru: {len(kanali_map)}")
 
         for prog in root.findall("programme"):
             ch_id = prog.get("channel")
@@ -228,9 +163,8 @@ def zajemi():
                 continue
 
             naslov = preberi_besedilo(prog, "title", "Neznan naslov")
-            opis_surov = preberi_besedilo(prog, "desc", "")
-            opis = sloveni_besedilo(opis_surov)
-            zanri = doloci_zvrsti(kategorije, naslov, opis_surov)
+            opis = preberi_besedilo(prog, "desc", "")
+            zanri = doloci_zvrsti(kategorije, naslov, opis)
 
             unikatni_kljuc = f"{ime_kanala}_{zacetek.strftime('%Y%m%d%H%M')}"
             if unikatni_kljuc in videni_kljuci:
