@@ -40,11 +40,8 @@
     }
 
     header.top-bar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(15, 17, 21, 0.94);
-      backdrop-filter: blur(10px);
+      position: static;
+      background: var(--bg);
       padding: 10px 0 12px;
       border-bottom: 1px solid var(--border);
       margin-bottom: 14px;
@@ -284,14 +281,12 @@
 
     const HOUR_OPTIONS = [
       { label: "Vse ure", value: 0 },
-      { label: "16:00+", value: 16 },
-      { label: "18:00+", value: 18 },
-      { label: "20:00+", value: 20 },
-      { label: "21:00+", value: 21 },
-      { label: "22:00+", value: 22 }
+      { label: "16.+", value: 16 },
+      { label: "18.+", value: 18 },
+      { label: "20.+", value: 20 },
+      { label: "21.+", value: 21 },
+      { label: "22.+", value: 22 }
     ];
-
-    const SL_DAYS = ["Ned", "Pon", "Tor", "Sre", "Čet", "Pet", "Sob"];
 
     function formatirajTrajanje(min) {
       const skupajMin = Number(min) || 0;
@@ -314,8 +309,7 @@
       const dd = String(d.getDate()).padStart(2, "0");
       const mm = String(d.getMonth() + 1).padStart(2, "0");
       if (index === 0) return `Danes (${dd}.${mm}.)`;
-      if (index === 1) return `Jutri (${dd}.${mm}.)`;
-      return `${SL_DAYS[d.getDay()]} (${dd}.${mm}.)`;
+      return `${dd}.${mm}.`;
     }
 
     function parseHour(uraStr) {
