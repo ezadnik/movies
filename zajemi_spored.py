@@ -18,9 +18,9 @@ IZHODNA_DATOTEKA = "./filmi.json"
 CACHE_DATOTEKA = "./prevodi_cache.json"
 
 VELIKOST_PAKETA = 1
-PREMOR_MED_PAKETI = 10
-MAX_NOVIH_NA_ZAGON = 15
-MAX_ZAPOREDNIH_NAPAK = 3
+PREMOR_MED_PAKETI = 8
+MAX_NOVIH_NA_ZAGON = 12
+MAX_ZAPOREDNIH_NAPAK = 2
 
 KANALI_ZEMLJEVID = {
     "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1", "tv slovenija 1"],
@@ -224,7 +224,8 @@ def prevedi_paket_z_gemini(postavke, api_key, izbrani_model=None):
             return {}, izbrani_model
 
     modeli = [
-        "gemini-2.5-flash-lite"
+        "gemini-flash-lite-latest",
+        "gemini-flash-latest"
     ]
 
     for model in modeli:
