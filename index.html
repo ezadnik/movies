@@ -151,7 +151,6 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 12px 14px;
-      cursor: pointer;
       transition: border-color 0.15s ease, background 0.15s ease;
     }
 
@@ -229,12 +228,8 @@
       border-top: 1px solid var(--border);
       font-size: 0.9rem;
       color: #d6dce6;
-      display: none;
-      white-space: pre-line;
-    }
-
-    .movie-card.expanded .movie-desc {
       display: block;
+      white-space: pre-line;
     }
 
     .empty-state {
@@ -273,7 +268,7 @@
 
     <div class="meta-row">
       <div>Najdenih filmov: <strong id="movieCount">0</strong></div>
-      <div>Tapni film za celoten opis</div>
+      <div>Opisi so prikazani samodejno</div>
     </div>
 
     <main class="movies-list" id="moviesList"></main>
@@ -481,10 +476,6 @@
         card.appendChild(titleEl);
         card.appendChild(genresEl);
         card.appendChild(descEl);
-
-        card.addEventListener("click", () => {
-          card.classList.toggle("expanded");
-        });
 
         list.appendChild(card);
       });
