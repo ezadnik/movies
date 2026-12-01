@@ -6,7 +6,6 @@ import os
 import re
 from datetime import datetime, timedelta
 
-# Javni XMLTV viri (Slovenija + Hrvaška za HRT 2)
 EPG_VIRI = [
     "https://epgshare01.online/epgshare01/epg_ripper_SI1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz"
@@ -14,7 +13,6 @@ EPG_VIRI = [
 
 IZHODNA_DATOTEKA = "/volume1/web/filmi/filmi.json"
 
-# Tvoj izbor kanalov: "lepo ime za prikaz" -> [možni zapisi v EPG datotekah]
 KANALI_ZEMLJEVID = {
     "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1"],
     "TV SLO 2": ["tv slo 2", "slo 2", "slovenija 2"],
@@ -44,8 +42,108 @@ KANALI_ZEMLJEVID = {
     "Diva": ["diva", "diva universal"]
 }
 
+# Slovar najpogostejših hrvaških izrazov -> slovenščina
+HR_V_SL = {
+    r"\btijekom\b": "med",
+    r"\bpriču\b": "zgodbo",
+    r"\bpriča\b": "zgodba",
+    r"\bobitelj\b": "družina",
+    r"\bobitelji\b": "družini",
+    r"\bobiteljski\b": "družinski",
+    r"\bodvjetnik\b": "odvetnik",
+    r"\bodvjetnica\b": "odvetnica",
+    r"\bmladog\b": "mladega",
+    r"\bmlada\b": "mlada",
+    r"\bpokušava\b": "poskuša",
+    r"\bpokušavaju\b": "poskušajo",
+    r"\bživot\b": "življenje",
+    r"\bživota\b": "življenja",
+    r"\bživotu\b": "življenju",
+    r"\bgradu\b": "mestu",
+    r"\bgrad\b": "mesto",
+    r"\bubojica\b": "morilec",
+    r"\bubojstvo\b": "umor",
+    r"\bzatvorenik\b": "zapornik",
+    r"\bzatvorenika\b": "zapornika",
+    r"\bzatvoru\b": "zaporu",
+    r"\bsvijet\b": "svet",
+    r"\bsvijeta\b": "sveta",
+    r"\bvremena\b": "časa",
+    r"\bvrijeme\b": "čas",
+    r"\bženu\b": "žensko",
+    r"\bžena\b": "ženska",
+    r"\bkuću\b": "hišo",
+    r"\bkuća\b": "hiša",
+    r"\bljubav\b": "ljubezen",
+    r"\bljubavi\b": "ljubezni",
+    r"\brat\b": "vojna",
+    r"\brata\b": "vojne",
+    r"\bzločin\b": "zločin",
+    r"\bpolicija\b": "policija",
+    r"\bpolicije\b": "policije",
+    r"\bistragu\b": "preiskavo",
+    r"\btajnu\b": "skrivnost",
+    r"\btajna\b": "skrivnost",
+    r"\bpronalazi\b": "najde",
+    r"\botkriva\b": "odkrije",
+    r"\bpostaje\b": "postane",
+    r"\bčovjek\b": "človek",
+    r"\bdjevojka\b": "dekle",
+    r"\bdjevojku\b": "dekle",
+    r"\bdječak\b": "deček",
+    r"\bdijete\b": "otrok",
+    r"\bdjeca\b": "otroci",
+    r"\bprijatelja\b": "prijatelja",
+    r"\bprijatelji\b": "prijatelji",
+    r"\bbožić\b": "božič",
+    r"\bbožića\b": "božiča",
+    r"\bprošlosti\b": "preteklosti",
+    r"\bbudućnosti\b": "prihodnosti",
+    r"\bnesreće\b": "nesreče",
+    r"\bnesreći\b": "nesreči",
+    r"\bopasnosti\b": "nevarnosti",
+    r"\bborbu\b": "boj",
+    r"\bborbi\b": "boju",
+    r"\bnapada\b": "napade",
+    r"\bnapad\b": "napad"
+}
+
+PRAVILA_ZVRSTI = {
+    "Komedija": ["komedij", "humor", "romantična komedij", "parodij", "satir", "duhovito", "šaljiv", "smešn"],
+    "Akcija": ["akcij", "boriln", "eksplozij", "napad", "boj", "plačanec", "agent", "vohun", "lov na", "zasledov"],
+    "Triler": ["triler", "napetost", "psihološk", "ugrabitev", "maščevanj", "sledenje", "nevarnost"],
+    "Kriminalka": ["kriminal", "detektiv", "policij", "preiskav", "umor", "morilec", "rop", "mafij", "zapornik", "zločin", "sodišč"],
+    "Drama": ["dram", "čustven", "družinsk", "odnos", "preizkušnj", "tragedij", "življenj"],
+    "ZF & Fantazija": ["znanstven", "fantazij", "vesolj", "čarovnic", "magij", "mutant", "robot", "prihodnost", "vesoljsk"],
+    "Grozljivka": ["grozljiv", "duhovi", "pošast", "demon", "krvav", "vampir", "zombi", "nočna mora"],
+    "Romantika": ["romant", "ljubezen", "ljubezens", "porok", "zaljub"],
+    "Pustolovščina": ["pustolov", "odprav", "potovanj", "otok", "zaklad", "džungl"],
+    "Družinski": ["družinsk", "otrošk", "božič", "mladinsk", "kuža", "pes"]
+}
+
+def sloveni_besedilo(besedilo):
+    if not besedilo:
+        return ""
+    rezultat = besedilo
+    for vzorec, zamenjava in HR_V_SL.items():
+        rezultat = re.sub(vzorec, zamenjava, rezultat, flags=re.IGNORECASE)
+    return rezultat
+
+def doloci_zvrsti(kategorije, naslov, opis):
+    najdene = []
+    besedilo_za_analizo = f"{' '.join(kategorije)} {naslov} {opis}".lower()
+
+    for zvrst, kljucne_besede in PRAVILA_ZVRSTI.items():
+        if any(kb in besedilo_za_analizo for kb in kljucne_besede):
+            najdene.append(zvrst)
+
+    # Če nobeno pravilo ne ujame, vrni vsaj eno splošno zvrst
+    if not najdene:
+        najdene.append("Drama" if len(opis) > 120 else "Pustolovščina")
+
+    return najdene
+
 def ocisti_ime_kanala(ime):
-    # Odstrani oznake HD, FHD, SLO, SI, HR in odvečne presledke
     ime = ime.lower().strip()
     ime = re.sub(r'\b(hd|fhd|uhd|4k|slo|si|hr|slovenija|hrvatska)\b', '', ime)
     ime = re.sub(r'[^a-z0-9čšžćđ\s]', ' ', ime)
@@ -58,13 +156,25 @@ def poisci_tvoj_kanal(epg_ime):
             return prikazno_ime
     return None
 
+def preberi_besedilo(element, tag_ime, privzeto=""):
+    najdeni = element.findall(tag_ime)
+    if not najdeni:
+        return privzeto
+    for el in najdeni:
+        if el.get("lang", "").lower() in ["sl", "slv", "slo"] and el.text:
+            return el.text.strip()
+    for el in najdeni:
+        if el.text:
+            return el.text.strip()
+    return privzeto
+
 def pretvori_cas(xml_cas):
     cisti_cas = xml_cas.split(" ")[0]
     return datetime.strptime(cisti_cas, "%Y%m%d%H%M%S")
 
 def zajemi():
     filmi = []
-    videni_kljuci = set() # Prepreči podvajanje, če je kanal v obeh virih
+    videni_kljuci = set()
     zdaj = datetime.now() - timedelta(hours=2)
     meja_prihodnost = zdaj + timedelta(days=4)
 
@@ -111,18 +221,18 @@ def zajemi():
             kategorije = [c.text.strip() for c in prog.findall("category") if c.text]
             kategorije_niz = " ".join(kategorije).lower()
 
-            je_film = any(b in kategorije_niz for b in ["film", "movie", "kino", "igran", "filmovi"])
-            ni_film = any(b in kategorije_niz for b in ["poročila", "vijesti", "news", "šport", "sport", "risank", "serija", "series", "dokumentar", "magazin"])
+            je_film = any(b in kategorije_niz for b in ["film", "movie", "kino", "igran", "filmovi", "komedija", "akcija", "triler", "kriminalka", "drama"])
+            ni_film = any(b in kategorije_niz for b in ["poročila", "vijesti", "news", "šport", "sport", "risank", "serija", "series", "dokumentar", "magazin", "zabavni"])
 
             if not je_film and (trajanje_min < 80 or ni_film):
                 continue
 
-            naslov_el = prog.find("title")
-            opis_el = prog.find("desc")
-            naslov = naslov_el.text.strip() if (naslov_el is not None and naslov_el.text) else "Neznan naslov"
-            opis = opis_el.text.strip() if (opis_el is not None and opis_el.text) else ""
+            naslov = preberi_besedilo(prog, "title", "Neznan naslov")
+            opis_surov = preberi_besedilo(prog, "desc", "")
+            opis = sloveni_besedilo(opis_surov)
+            zanri = doloci_zvrsti(kategorije, naslov, opis_surov)
 
-            unikatni_kljuc = f"{ime_kanala}_{zacetek.strftime('%Y%m%d%H%M')}_{naslov}"
+            unikatni_kljuc = f"{ime_kanala}_{zacetek.strftime('%Y%m%d%H%M')}"
             if unikatni_kljuc in videni_kljuci:
                 continue
             videni_kljuci.add(unikatni_kljuc)
@@ -133,7 +243,7 @@ def zajemi():
                 "datum": zacetek.strftime("%Y-%m-%d"),
                 "ura": zacetek.strftime("%H:%M"),
                 "trajanje": trajanje_min,
-                "zanri": kategorije if kategorije else ["Film"],
+                "zanri": zanri,
                 "opis": opis
             })
 
@@ -145,11 +255,13 @@ def zajemi():
         "filmi": filmi
     }
 
-    os.makedirs(os.path.dirname(IZHODNA_DATOTEKA), exist_ok=True)
+    d = os.path.dirname(IZHODNA_DATOTEKA)
+    if d:
+        os.makedirs(d, exist_ok=True)
     with open(IZHODNA_DATOTEKA, "w", encoding="utf-8") as f:
         json.dump(izhod, f, ensure_ascii=False, indent=2)
 
-    print(f"Končano! Shranjenih {len(filmi)} filmov za tvojih {len(KANALI_ZEMLJEVID)} kanalov.")
+    print(f"Končano! Shranjenih {len(filmi)} filmov.")
 
 if __name__ == "__main__":
     zajemi()
