@@ -2,155 +2,186 @@
 <html lang="sl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>T-2 Filmski Spored</title>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   body {
-    background-color: #0a0a0c;
-    color: #f0f0f5;
+    background-color: #09090b;
+    color: #f4f4f6;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    padding: 24px 36px;
-    font-size: 20px;
+    padding: 12px 14px 40px 14px;
+    font-size: 16px;
+    max-width: 800px;
+    margin: 0 auto;
   }
+
   header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    border-bottom: 2px solid #222;
-    padding-bottom: 16px;
-    margin-bottom: 24px;
+    align-items: baseline;
+    border-bottom: 1px solid #222228;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
   }
-  h1 { font-size: 32px; color: #ff6600; letter-spacing: 0.5px; }
-  .meta { font-size: 16px; color: #888; }
+  h1 { font-size: 21px; color: #ff6600; font-weight: 700; letter-spacing: -0.3px; }
+  .meta { font-size: 12px; color: #71717a; }
 
-  .filter-skupina {
-    margin-bottom: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-  }
+  .filter-blok { margin-bottom: 12px; }
   .filter-oznaka {
-    font-weight: bold;
-    color: #aaa;
-    min-width: 110px;
-    font-size: 18px;
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #888894;
     text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
   }
+  .filter-vrstica {
+    display: flex;
+    overflow-x: auto;
+    gap: 7px;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .filter-vrstica::-webkit-scrollbar { display: none; }
+
   button.chip {
-    background-color: #1c1c22;
-    color: #ddd;
-    border: 2px solid #333;
-    border-radius: 8px;
-    padding: 10px 18px;
-    font-size: 19px;
+    flex: 0 0 auto;
+    background-color: #18181d;
+    color: #d4d4d8;
+    border: 1px solid #2c2c35;
+    border-radius: 20px;
+    padding: 7px 14px;
+    font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
-    transition: all 0.15s;
-  }
-  button.chip:hover, button.chip:focus {
-    border-color: #ff6600;
-    outline: none;
+    transition: background-color 0.12s, border-color 0.12s;
   }
   button.chip.aktiven {
     background-color: #ff6600;
-    color: #000;
+    color: #000000;
     border-color: #ff6600;
-    font-weight: bold;
+    font-weight: 700;
   }
 
   #rezultati-stevec {
-    margin: 20px 0 14px 0;
-    font-size: 18px;
-    color: #999;
+    margin: 14px 0 10px 0;
+    font-size: 13px;
+    color: #888894;
+    display: flex;
+    justify-content: space-between;
   }
 
   .film-kartica {
-    background-color: #141418;
-    border: 1px solid #26262e;
-    border-left: 5px solid #ff6600;
-    border-radius: 8px;
-    padding: 18px 22px;
-    margin-bottom: 14px;
-    display: flex;
-    gap: 24px;
-    align-items: flex-start;
+    background-color: #131317;
+    border: 1px solid #22222a;
+    border-left: 4px solid #ff6600;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    cursor: pointer;
   }
-  .film-cas {
-    min-width: 150px;
-    text-align: left;
+  .film-glava {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
   }
   .ura {
-    font-size: 28px;
-    font-weight: bold;
-    color: #fff;
+    font-size: 17px;
+    font-weight: 800;
+    color: #ffffff;
+    background-color: #202028;
+    padding: 2px 8px;
+    border-radius: 6px;
   }
   .kanal {
-    font-size: 18px;
-    color: #ff8833;
-    font-weight: bold;
-    margin-top: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #ff8533;
   }
   .trajanje {
-    font-size: 15px;
-    color: #777;
-    margin-top: 2px;
+    font-size: 12px;
+    color: #71717a;
+    margin-left: auto;
   }
-  .film-vsebina { flex: 1; }
+
   .naslov {
-    font-size: 24px;
-    font-weight: bold;
+    font-size: 17px;
+    font-weight: 700;
     color: #ffffff;
+    line-height: 1.3;
     margin-bottom: 6px;
   }
+
   .zanri-oznake {
-    margin-bottom: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 6px;
   }
   .zanr-tag {
-    display: inline-block;
-    background-color: #252530;
-    color: #bbb;
-    font-size: 14px;
-    padding: 3px 10px;
+    background-color: #1f1f27;
+    color: #a1a1aa;
+    font-size: 11px;
+    padding: 2px 8px;
     border-radius: 4px;
-    margin-right: 6px;
   }
+
   .opis {
-    font-size: 18px;
-    color: #b5b5c0;
+    font-size: 14px;
+    color: #a1a1aa;
     line-height: 1.45;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
+  .film-kartica.razsirjeno .opis {
+    -webkit-line-clamp: unset;
+    display: block;
+    color: #d4d4d8;
+  }
+
   .prazno {
     text-align: center;
-    padding: 50px;
-    color: #777;
-    font-size: 24px;
+    padding: 40px 16px;
+    color: #71717a;
+    font-size: 15px;
   }
 </style>
 </head>
 <body>
 
 <header>
-  <h1>T-2 Filmski Spored</h1>
-  <div class="meta" id="zadnja-posodobitev">Nalagam spored ...</div>
+  <h1>T-2 Filmi</h1>
+  <div class="meta" id="zadnja-posodobitev">Nalagam ...</div>
 </header>
 
-<div class="filter-skupina" id="filter-dnevi">
-  <span class="filter-oznaka">Dan:</span>
+<div class="filter-blok">
+  <span class="filter-oznaka">Dan</span>
+  <div class="filter-vrstica" id="filter-dnevi"></div>
 </div>
 
-<div class="filter-skupina" id="filter-ure">
-  <span class="filter-oznaka">Od ure:</span>
-  <button class="chip aktiven" data-ura="00:00">Vse ure</button>
-  <button class="chip" data-ura="18:00">18:00+</button>
-  <button class="chip" data-ura="20:00">20:00+</button>
-  <button class="chip" data-ura="21:00">21:00+</button>
-  <button class="chip" data-ura="22:00">22:00+</button>
+<div class="filter-blok">
+  <span class="filter-oznaka">Od ure dalje</span>
+  <div class="filter-vrstica" id="filter-ure">
+    <button class="chip aktiven" data-ura="00:00">Vse ure</button>
+    <button class="chip" data-ura="16:00">16:00+</button>
+    <button class="chip" data-ura="18:00">18:00+</button>
+    <button class="chip" data-ura="20:00">20:00+</button>
+    <button class="chip" data-ura="21:00">21:00+</button>
+    <button class="chip" data-ura="22:00">22:00+</button>
+  </div>
 </div>
 
-<div class="filter-skupina" id="filter-zanri">
-  <span class="filter-oznaka">Zvrst:</span>
-  <button class="chip aktiven" data-zanr="VSE">Vse zvrsti</button>
+<div class="filter-blok">
+  <span class="filter-oznaka">Zvrst</span>
+  <div class="filter-vrstica" id="filter-zanri">
+    <button class="chip aktiven" data-zanr="VSE">Vse zvrsti</button>
+  </div>
 </div>
 
 <div id="rezultati-stevec"></div>
@@ -160,7 +191,7 @@
   var vsiFilmi = [];
   var izbranDatum = "";
   var izbranaUra = "00:00";
-  var izbraniZanri = []; // prazen seznam = vse zvrsti
+  var izbraniZanri = [];
 
   function formatirajDatumOznako(datumStr) {
     var deli = datumStr.split("-");
@@ -169,7 +200,7 @@
     danes.setHours(0, 0, 0, 0);
     var razlikaDni = Math.round((d - danes) / (1000 * 60 * 60 * 24));
 
-    var dneviTedna = ["Nedelja", "Ponedeljek", "Torek", "Sreda", "Četrtek", "Petek", "Sobota"];
+    var dneviTedna = ["Ned", "Pon", "Tor", "Sre", "Čet", "Pet", "Sob"];
     var imeDneva = dneviTedna[d.getDay()];
     var datumIzpis = deli[2] + "." + deli[1] + ".";
 
@@ -185,13 +216,13 @@
       if (xhr.readyState === 4) {
         if (xhr.status === 200) {
           var podatki = JSON.parse(xhr.responseText);
-          document.getElementById("zadnja-posodobitev").innerText = "Posodobljeno: " + podatki.posodobljeno;
+          document.getElementById("zadnja-posodobitev").innerText = podatki.posodobljeno || "";
           vsiFilmi = podatki.filmi || [];
           inicializirajFiltre();
           osveziPrikaz();
         } else {
           document.getElementById("seznam-filmov").innerHTML =
-            '<div class="prazno">Datoteka filmi.json še ni ustvarjena. Na NAS-u zaženi skripto zajemi_spored.py.</div>';
+            '<div class="prazno">Podatki še niso naloženi (manjka filmi.json).</div>';
         }
       }
     };
@@ -213,7 +244,6 @@
       }
     }
 
-    // Gumbi za dneve
     var datumi = Object.keys(datumiSet).sort();
     var dneviKontejner = document.getElementById("filter-dnevi");
     for (var k = 0; k < datumi.length; k++) {
@@ -232,7 +262,6 @@
     }
     if (datumi.length > 0) izbranDatum = datumi[0];
 
-    // Gumbi za ure
     var ureKontejner = document.getElementById("filter-ure");
     var ureGumbi = ureKontejner.querySelectorAll(".chip");
     for (var u = 0; u < ureGumbi.length; u++) {
@@ -244,7 +273,6 @@
       };
     }
 
-    // Gumbi za žanre (večizbirni - lahko obkljukaš več zvrsti hkrati)
     var zanri = Object.keys(zanriSet).sort();
     var zanriKontejner = document.getElementById("filter-zanri");
     var gumbVse = zanriKontejner.querySelector('[data-zanr="VSE"]');
@@ -304,7 +332,9 @@
       filtrirani.push(f);
     }
 
-    document.getElementById("rezultati-stevec").innerText = "Najdenih filmov: " + filtrirani.length;
+    document.getElementById("rezultati-stevec").innerHTML =
+      "<span>Najdenih filmov: <strong>" + filtrirani.length + "</strong></span><span>Tapni film za celoten opis</span>";
+
     var kontejner = document.getElementById("seznam-filmov");
 
     if (filtrirani.length === 0) {
@@ -320,17 +350,15 @@
         zanriHtml += '<span class="zanr-tag">' + film.zanri[z] + '</span>';
       }
 
-      html += '<div class="film-kartica">' +
-                '<div class="film-cas">' +
-                  '<div class="ura">' + film.ura + '</div>' +
-                  '<div class="kanal">' + film.kanal + '</div>' +
-                  '<div class="trajanje">' + film.trajanje + ' min</div>' +
+      html += '<div class="film-kartica" onclick="this.classList.toggle(\'razsirjeno\')">' +
+                '<div class="film-glava">' +
+                  '<span class="ura">' + film.ura + '</span>' +
+                  '<span class="kanal">' + film.kanal + '</span>' +
+                  '<span class="trajanje">' + film.trajanje + ' min</span>' +
                 '</div>' +
-                '<div class="film-vsebina">' +
-                  '<div class="naslov">' + film.naslov + '</div>' +
-                  '<div class="zanri-oznake">' + zanriHtml + '</div>' +
-                  '<div class="opis">' + film.opis + '</div>' +
-                '</div>' +
+                '<div class="naslov">' + film.naslov + '</div>' +
+                '<div class="zanri-oznake">' + zanriHtml + '</div>' +
+                '<div class="opis">' + film.opis + '</div>' +
               '</div>';
     }
     kontejner.innerHTML = html;
