@@ -1,43 +1,44 @@
 {
-  "posodobljeno": "01.12.2026 ob 11:16",
+  "posodobljeno": "01.12.2026 ob 11:25",
   "stevilo_filmov": 221,
   "filmi": [
     {
       "kanal": "STAR Movies",
-      "naslov": "Što Je Novo S Morganima",
+      "naslov": "Kaj je z Morganovimi?",
       "datum": "2026-12-01",
       "ura": "09:40",
       "trajanje": 130,
       "zanri": [
-        "Akcija"
+        "Kriminalka"
       ],
-      "opis": "Što je novo s Morganima?. Par iz New Yorka koji je izgubio bliskost svjedoči ubojstvu i mora se preseliti u gradić u Wyomingu u sklopu programa zaštite svjedoka."
+      "opis": "Par iz New Yorka, ki se je otujil, je priča umoru, zato se morata v okviru programa za zaščito prič preseliti v majhno mestece v Wyomingu."
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Sjećanja Jedne Gejše",
+      "naslov": "Spomini gejše",
       "datum": "2026-12-01",
       "ura": "10:10",
       "trajanje": 175,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Žena otkriva kako je nadvladala svoje korijene iz ribarskog sela i postala jedna od najslavnijih gejši u Japanu."
+      "opis": "Ženska odkrije, kako je premagala svoje korenine v ribiški vasici in postala ena najbolj znanih gejš na Japonskem."
     },
     {
       "kanal": "Diva",
-      "naslov": "Božić Na Ranču",
+      "naslov": "Božič na ranču",
       "datum": "2026-12-01",
       "ura": "10:15",
       "trajanje": 105,
       "zanri": [
-        "Drama"
+        "Drama",
+        "Družinski"
       ],
-      "opis": "Christina, TV stručnjakinja za veze s vlastitim problemima, nađe se zaglavljena na ranču u božićno vrijeme. Tu je zgodni rančer Corey da joj pomogne."
+      "opis": "Christina, televizijska strokovnjakinja za odnose z lastnimi težavami, se v božičnem času znajde ujeta na ranču. Tam ji na pomoč priskoči postaven rančer Corey."
     },
     {
       "kanal": "Cinemax 2",
-      "naslov": "Dok Nas Jackpot Ne Rastavi",
+      "naslov": "Dokler ju jackpot ne loči",
       "datum": "2026-12-01",
       "ura": "10:25",
       "trajanje": 100,
@@ -45,40 +46,40 @@
         "Komedija",
         "Romantika"
       ],
-      "opis": "Luda noć u Vegasu dovodi do nesretnog braka za dvoje njujorških samaca koji trebaju rastavu na brzinu u ovoj razuzdanoj romantičnoj komediji."
+      "opis": "Nora noč v Vegasu vodi v nesrečen zakon dveh newyorških samskih oseb, ki v tej divji romantični komediji potrebujeta hitro ločitev."
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Vidjet Ćemo",
+      "naslov": "Videli bomo",
       "datum": "2026-12-01",
       "ura": "10:25",
       "trajanje": 96,
       "zanri": [
         "Drama"
       ],
-      "opis": "Trojica mladića natječu se za posao u odvjetničkom uredu u gradskoj vijećnici. Samo jedan može pobijediti – sve dok se ne dogodi nešto neočekivano."
+      "opis": "Tretje mladenič se poteguje za službo v odvetniški pisarni v mestni hiši. Zmaga lahko samo eden – dokler se ne zgodi nekaj nepričakovanega."
     },
     {
       "kanal": "HBO 3",
-      "naslov": "Zlato Za Gotovinu",
+      "naslov": "Zlato za gotovino",
       "datum": "2026-12-01",
       "ura": "10:36",
       "trajanje": 91,
       "zanri": [
         "Drama"
       ],
-      "opis": "Boreći se da spasi svoj dom i ostane trijezna nakon suprugove smrti, Grace prihvaća posao u jedinoj muslimanskoj obitelji u svom gradu."
+      "opis": "Ko se bori, da bi rešila svoj dom in ostala trezna po smrti moža, Grace sprejme službo v edini muslimanski družini v svojem mestu."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Veselo Čišćenje",
+      "naslov": "Veselo čiščenje",
       "datum": "2026-12-01",
       "ura": "10:45",
       "trajanje": 105,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Rose je samohrana majka koja mora poslati sedmogodišnjeg sina u privatnu školu."
+      "opis": "Rose je samohrana mati, ki mora sedemletnega sina poslati v zasebno šolo."
     },
     {
       "kanal": "Cinemax",
@@ -87,54 +88,56 @@
       "ura": "11:05",
       "trajanje": 100,
       "zanri": [
-        "Drama"
+        "Pustolovščina"
       ],
-      "opis": "Nakon što napravi ozbiljnu pogrešku, agorafobična 20-godišnjakinja Corina mora prevladati svoje strahove kako bi sačuvala svoj posao."
+      "opis": "Po tem, ko zagreši resno napako, mora agorafobična 20-letna Corina premagati svoje strahove, da bi ohranila službo."
     },
     {
       "kanal": "STAR Life",
-      "naslov": "Krađa Identiteta",
+      "naslov": "Tata pod losjim kolesom",
       "datum": "2026-12-01",
       "ura": "11:05",
       "trajanje": 110,
       "zanri": [
-        "Drama"
+        "Pustolovščina"
       ],
-      "opis": "Povučeni poslovni čovjek Sandy Patterson kreće iz Denvera na Floridu kako bi pronašao ženu koja mu je ukrala identitet i godinama se predstavljala kao on."
+      "opis": "Zasidrani poslovnež Sandy Patterson se odpravi iz Denverja na Florido, da bi našel žensko, ki mu je ukradla identiteto in se več let izdajala zanj."
     },
     {
       "kanal": "HBO",
-      "naslov": "Put Kući Jednog Psa",
+      "naslov": "Pot domov",
       "datum": "2026-12-01",
       "ura": "11:10",
       "trajanje": 95,
       "zanri": [
+        "Drama",
         "Pustolovščina"
       ],
-      "opis": "Dirljiva priča o kuji Belli koja se upušta u pustolovinu svog života da bi pronašla svog voljenog vlasnika Lucasa."
+      "opis": "Ganjljiva zgodba o psički Belli, ki se poda na življenjsko pustolovščino, da bi našla svojega ljubljenega lastnika Lucasa."
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Božić Po Mjeri",
+      "naslov": "Božič po meri",
       "datum": "2026-12-01",
       "ura": "11:50",
       "trajanje": 110,
       "zanri": [
         "Akcija",
-        "Romantika"
+        "Romantika",
+        "Družinski"
       ],
-      "opis": "Modna dizajnerica mora kreirati smoking za poželjnog neženju, za božićnu dobrotvornu gala večer. Dok radi na njemu, otkriva pravi razlog njegove dobrotvorne akcije i na koncu se zaljubljuje."
+      "opis": "Modna oblikovalka mora za boično dobrodelno gala prireditev ustvariti smoking za privlačnegaženarja. Medtem ko delata skupaj, odkrije pravi razlog za njegovo dobrodelno akcijo in se sčasoma zaljubi."
     },
     {
       "kanal": "Diva",
-      "naslov": "Božić Na Farmi Alpaka",
+      "naslov": "Božič na farmi alpak",
       "datum": "2026-12-01",
       "ura": "12:00",
       "trajanje": 120,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Jess je božićna kraljica džempera, koja želi pobijediti na natjecanju s linijom luksuznog pletiva. Udružuje se s vlasnikom farme alpaka u nevolji."
+      "opis": "Jess je božična kraljica puloverjev, ki želi zmagati na tekmovanju z linijo luksuznih pletenin. Združi moči z lastnikom posestva alpak v težavah."
     },
     {
       "kanal": "Cinemax 2",
@@ -1368,14 +1371,15 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Put Kući Jednog Psa",
+      "naslov": "Pot domov",
       "datum": "2026-12-02",
       "ura": "13:50",
       "trajanje": 120,
       "zanri": [
+        "Drama",
         "Pustolovščina"
       ],
-      "opis": "Dirljiva priča o kuji Belli koja se upušta u pustolovinu svog života da bi pronašla svog voljenog vlasnika Lucasa."
+      "opis": "Ganjljiva zgodba o psički Belli, ki se poda na življenjsko pustolovščino, da bi našla svojega ljubljenega lastnika Lucasa."
     },
     {
       "kanal": "Diva",
@@ -1843,14 +1847,15 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božić Na Ranču",
+      "naslov": "Božič na ranču",
       "datum": "2026-12-02",
       "ura": "23:55",
       "trajanje": 115,
       "zanri": [
-        "Drama"
+        "Drama",
+        "Družinski"
       ],
-      "opis": "Christina, TV stručnjakinja za veze s vlastitim problemima, nađe se zaglavljena na ranču u božićno vrijeme. Tu je zgodni rančer Corey da joj pomogne."
+      "opis": "Christina, televizijska strokovnjakinja za odnose z lastnimi težavami, se v božičnem času znajde ujeta na ranču. Tam ji na pomoč priskoči postaven rančer Corey."
     },
     {
       "kanal": "HRT 2",
