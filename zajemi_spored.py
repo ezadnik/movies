@@ -17,9 +17,10 @@ EPG_VIRI = [
 IZHODNA_DATOTEKA = "./filmi.json"
 CACHE_DATOTEKA = "./prevodi_cache.json"
 
-VELIKOST_PAKETA = 5
-PREMOR_MED_PAKETI = 6
-MAX_NOVIH_NA_ZAGON = 30
+VELIKOST_PAKETA = 3
+PREMOR_MED_PAKETI = 8
+MAX_NOVIH_NA_ZAGON = 24
+MAX_ZAPOREDNIH_NAPAK = 3
 
 KANALI_ZEMLJEVID = {
     "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1", "tv slovenija 1"],
@@ -132,7 +133,7 @@ def najdi_razpolozljivi_model(api_key):
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with urllib.request.urlopen(req, timeout=25) as resp:
             podatki = json.loads(resp.read().decode("utf-8"))
         imena = []
         for m in podatki.get("models", []):
@@ -157,7 +158,7 @@ def najdi_razpolozljivi_model(api_key):
 def poklici_gemini_model(model, data_bytes, api_key):
     for api_ver in ["v1beta", "v1"]:
         url = f"https://generativelanguage.googleapis.com/{api_ver}/models/{model}:generateContent?key={api_key}"
-        for poskus in range(3):
+        for poskus in range(2):
             req = urllib.request.Request(
                 url,
                 data=data_bytes,
@@ -165,7 +166,7 @@ def poklici_gemini_model(model, data_bytes, api_key):
                 method="POST"
             )
             try:
-                with urllib.request.urlopen(req, timeout=60) as resp:
+                with urllib.request.urlopen(req, timeout=25) as resp:
                     data = json.loads(resp.read().decode("utf-8"))
                 besedilo = data["candidates"][0]["content"]["parts"][0]["text"]
                 prevedeno_seznam = json.loads(besedilo)
@@ -180,8 +181,8 @@ def poklici_gemini_model(model, data_bytes, api_key):
             except urllib.error.HTTPError as e:
                 if e.code == 404 and api_ver == "v1beta":
                     break
-                if e.code in (429, 503) and poskus < 2:
-                    cakalni_cas = (poskus + 1) * 7
+                if e.code in (429, 503) and poskus < 1:
+                    cakalni_cas = 6
                     print(f"Čakam {cakalni_cas}s zaradi {e.code} pri {model}...")
                     time.sleep(cakalni_cas)
                     continue
@@ -289,6 +290,7 @@ def uporabi_prevode(filmi, cache):
         print(f"Neprevedenih filmov: {len(za_prevod)}. V tem zagonu prevajam največ {len(omejeni_seznam)}...")
         izbrani_model = None
         prevedenih_stevec = 0
+        zaporedne_napake = 0
 
         for i in range(0, len(omejeni_seznam), VELIKOST_PAKETA):
             paket = omejeni_seznam[i:i + VELIKOST_PAKETA]
@@ -298,18 +300,24 @@ def uporabi_prevode(filmi, cache):
             ]
             prevedeno, izbrani_model = prevedi_paket_z_gemini(vhod_za_model, api_key, izbrani_model)
 
-            for item in paket:
-                pid = item["id"]
-                if pid in prevedeno:
-                    vnos = {
-                        "naslov": prevedeno[pid]["naslov"] or item["naslov"],
-                        "opis": prevedeno[pid]["opis"] or item["opis"]
-                    }
-                    cache[pid] = vnos
-                    cache[item["naslov_kljuc"]] = vnos
-                    prevedenih_stevec += 1
-
-            shrani_cache(cache)
+            if prevedeno:
+                zaporedne_napake = 0
+                for item in paket:
+                    pid = item["id"]
+                    if pid in prevedeno:
+                        vnos = {
+                            "naslov": prevedeno[pid]["naslov"] or item["naslov"],
+                            "opis": prevedeno[pid]["opis"] or item["opis"]
+                        }
+                        cache[pid] = vnos
+                        cache[item["naslov_kljuc"]] = vnos
+                        prevedenih_stevec += 1
+                shrani_cache(cache)
+            else:
+                zaporedne_napake += 1
+                if zaporedne_napake >= MAX_ZAPOREDNIH_NAPAK:
+                    print(f"Prekinjam prevajanje po {zaporedne_napake} zaporednih napakah (omejitve/preobremenitev API-ja).")
+                    break
 
             if i + VELIKOST_PAKETA < len(omejeni_seznam):
                 time.sleep(PREMOR_MED_PAKETI)
