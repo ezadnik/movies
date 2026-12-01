@@ -21,13 +21,14 @@ jobs:
           python-version: '3.11'
 
       - name: Zaženi skripto za zajem sporeda
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python -c "p='zajemi_spored.py'; s=open(p,encoding='utf-8').read().replace('/volume1/web/filmi/filmi.json','./filmi.json').replace('os.makedirs(os.path.dirname(IZHODNA_DATOTEKA), exist_ok=True)','d=os.path.dirname(IZHODNA_DATOTEKA)\n    if d: os.makedirs(d, exist_ok=True)'); open(p,'w',encoding='utf-8').write(s)"
           python zajemi_spored.py
 
-      - name: Shrani posodobljen filmi.json na GitHub
+      - name: Shrani posodobljen filmi.json in predpomnilnik na GitHub
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add filmi.json
+          git add filmi.json prevodi_cache.json
           git diff --staged --quiet || (git commit -m "Posodobi filmi.json" && git push)
