@@ -88,6 +88,11 @@
       display: none;
     }
 
+    .filter-row.genres-row {
+      flex-wrap: wrap;
+      overflow-x: visible;
+    }
+
     .chip {
       background: var(--chip-bg);
       color: var(--muted);
@@ -279,7 +284,7 @@
 
       <div class="filter-row" id="dayFilters" aria-label="Dan"></div>
       <div class="filter-row" id="hourFilters" aria-label="Od ure dalje"></div>
-      <div class="filter-row" id="genreFilters" aria-label="Zvrst"></div>
+      <div class="filter-row genres-row" id="genreFilters" aria-label="Zvrst"></div>
     </header>
 
     <div class="meta-row">
