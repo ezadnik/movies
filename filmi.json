@@ -1,1266 +1,19 @@
 {
-  "posodobljeno": "03.12.2026 ob 04:31",
-  "stevilo_filmov": 335,
+  "posodobljeno": "04.12.2026 ob 05:42",
+  "stevilo_filmov": 282,
   "filmi": [
     {
-      "kanal": "HBO 2",
-      "naslov": "Vitez Tame",
-      "datum": "2026-12-03",
-      "ura": "03:32",
-      "trajanje": 148,
-      "zanri": [
-        "Triler"
-      ],
-      "opis": "Ko se nevarnost, znana kot Joker, pojavi iz njegove skrivnostne preteklosti, povzroči uničenje in kaos med prebivalci Gothama."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Dober Nemec",
-      "datum": "2026-12-03",
-      "ura": "03:35",
-      "trajanje": 105,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Med poročanjem o Potsdamski konferenci v Berlinu se ameriki vojni novinar zaplete v preiskavo umora, v katero sta vpletena njegova bivša ljubimka in njegov voznik."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Kolažni program",
-      "datum": "2026-12-03",
-      "ura": "03:37",
-      "trajanje": 318,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Programi CineStar TV predvajajo vrhunske filme ter prinašajo privlačne vsebine iz zakulisja snemanja najnovejših filmskih uspešnic, filmske novice in intervjuje z znanimi igralci ter režiserji."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Po lovu",
-      "datum": "2026-12-03",
-      "ura": "03:37",
-      "trajanje": 143,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Skrite resnice pridejo na dan, ko šokantno odkritje študenta prisili profesorico, da se sooči s svojo najtemnejšo skrivnostjo."
-    },
-    {
       "kanal": "HBO 3",
-      "naslov": "Računovođa 2",
-      "datum": "2026-12-03",
-      "ura": "03:51",
-      "trajanje": 129,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Ko je njegov stari znanec ubit, mora Christian Wolff rekrutirati svojega odtujenega in zelo smrtonosnega brata Braxa, da mu pomaga rešiti primer."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Nevidljiva borba",
-      "datum": "2026-12-03",
-      "ura": "04:02",
-      "trajanje": 119,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Otujen od konformistične sovjetske družbe, ljubitelj težkega metala Rafael naleti na podzemno bratovščino pravoslavnih menihov, ki vadijo kung fu."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Nemčija",
-      "datum": "2026-12-03",
-      "ura": "04:30",
-      "trajanje": 91,
-      "zanri": [
-        "Drama",
-        "Družinski"
-      ],
-      "opis": "16-letna Lola, ki se zaradi duševne motnje starejše sestre znajde sredi nestabilne družinske dinamike, načrtuje, da bo semester preživela v Nemčiji..."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Zgodba o miški po imenu Despero",
-      "datum": "2026-12-03",
-      "ura": "04:55",
-      "trajanje": 115,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Zgodba o treh nenavadnih junakih: osamljenem mišku, nesrečnem podganu in nerodni služkinji z ušesi, podobnimi cvetači."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Harry Potter in feniksov red",
-      "datum": "2026-12-03",
-      "ura": "06:00",
-      "trajanje": 136,
-      "zanri": [
-        "Drama",
-        "ZF & Fantazija"
-      ],
-      "opis": "Po srečanju s strašljivim Voldemortom je Harry zaskrbljen za prihodnost čarovniške skupnosti. Zaveznika najde v Dumbledoreu in njegovi tajni organizaciji."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Pirati, ki ne delajo ničesar: Zgodbe o zelenjavi",
-      "datum": "2026-12-03",
-      "ura": "06:00",
-      "trajanje": 82,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Zelo plašni Elliot (kumara Larry), leni Sedgewick (g. Lunt) in negotovi George (oče Grozd) sanjarijo o tem, da bi postali pravi pirati."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Dune: Peščeni planet - 2. del",
-      "datum": "2026-12-03",
-      "ura": "06:00",
-      "trajanje": 161,
-      "zanri": [
-        "Triler",
-        "Pustolovščina"
-      ],
-      "opis": "Potovanje Paula Atreidesa, ki se združi s Chani in ljudstvom Fremen na poti maščevanja proti zarotnikom, ki so uničili njegovo družino."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Pod sivim nebom",
-      "datum": "2026-12-03",
-      "ura": "06:01",
-      "trajanje": 84,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Novinarski par se bori, da bi ostal zvest sebi in drug drugemu kljub represiji, ki duši Belorusijo po protestih leta 2020."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Družinska zadeva",
-      "datum": "2026-12-03",
-      "ura": "06:01",
-      "trajanje": 104,
-      "zanri": [
-        "Drama",
-        "Družinski"
-      ],
-      "opis": "Po smrti njunega oziroma njihovega karizmatičnega, a problematičnega očeta se šestero polbratov in polsester prvič zbere v družinski hiši v Bordeauxu."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Wallace I Gromit: Velika Povrtna Zavjera",
-      "datum": "2026-12-03",
-      "ura": "06:50",
-      "trajanje": 105,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Wallace i njegov vjerni pas Gromit spremaju se razotkriti misterij u pozadini sabotiranja vrtova koje muči njihovo selo i ugrožava godišnje natjecanje u uzgoju divovskog povrća."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Blagdan U Alpama",
-      "datum": "2026-12-03",
-      "ura": "07:00",
-      "trajanje": 105,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Unatoč međusobnoj netrpeljivosti, sestre Faith i Kelly odlaze u francuske Alpe u čast pokojnih bake i djeda. Može li im putovanje pomoći da se zbliže?"
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Pomajka",
-      "datum": "2026-12-03",
-      "ura": "07:00",
-      "trajanje": 150,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Smrtno bolesna žena mora odabrati ljubavnicu njezina bivšeg muža koja će postati pomajka njihove djece."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Moviepass: Krah Kinopretplate",
-      "datum": "2026-12-03",
-      "ura": "07:22",
-      "trajanje": 88,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Pogled u strm uspon i nevjerojatnu propast MoviePassa, zloglasne pretplatničke usluge za prodaju kinokarata."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Grad Laži",
-      "datum": "2026-12-03",
-      "ura": "07:25",
-      "trajanje": 115,
-      "zanri": [
-        "Akcija",
-        "Kriminalka"
-      ],
-      "opis": "Osramoćeni detektiv losanđeleske policije Russell Poole (Johnny Depp) s novinarom Jackom Jacksonom (Forest Whitaker) otkriva istinu iza ubojstava glazbenih ikona Tupaca Shakura i Christophera..."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Vruće Mlijeko",
-      "datum": "2026-12-03",
-      "ura": "08:05",
-      "trajanje": 90,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Sofia i njezina majka Rose putuju u primorski grad Almeriju kako bi potražile pomoć iscjelitelja koji možda drži ključ Roseine misteriozne bolesti…."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Harry Potter I Princ Miješane Krvi",
-      "datum": "2026-12-03",
-      "ura": "08:16",
-      "trajanje": 150,
-      "zanri": [
-        "ZF & Fantazija"
-      ],
-      "opis": "Dok Harry Potter započinje šestu godinu u školi magije Hogwarts, otkriva staru knjigu označenu kao \"vlasništvo princa miješane krvi\" te počinje saznavati više o mračnoj prošlosti dječaka koji je..."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Sinbad: Legenda o sedmih morjih",
-      "datum": "2026-12-03",
-      "ura": "08:35",
-      "trajanje": 105,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Boginja Eris obtoži Sinbada kraje Knjige miru. Odpotovati mora v njeno kraljestvo na koncu sveta, da jo vrne in reši življenje svojega prijatelja iz otroštva, princa Proteja."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Loši Momci",
-      "datum": "2026-12-03",
-      "ura": "08:41",
-      "trajanje": 97,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Kako bi izbjegnula zatvor, banda ozloglašenih životinjskih kriminalaca mora izvesti svoju dosad najizazovniju prijevaru: postati dobri."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božić U Oblacima",
-      "datum": "2026-12-03",
-      "ura": "08:45",
-      "trajanje": 105,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Poslovna žena Ella Neezer kaže \"fuj\" blagdanskom veselju i odlazi u Australiju. No tri blagdanska duha na letu pomognu Elli da promijeni svoje navike."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Tata Je Glavni",
-      "datum": "2026-12-03",
-      "ura": "08:50",
-      "trajanje": 97,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Komičar Nate Bargatze glumi oca koji na urnebesan način pokušava spriječiti raspad svoje obitelji."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Moj Anđeo",
-      "datum": "2026-12-03",
-      "ura": "08:55",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Lizzie Manning je razvedena i emocionalno nestabilna žena koja se bori za skrbništvo nad svojim 11-g. sinom Thomasom. Teško joj se uskladiti posao i samohrano roditeljstvo."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Strvinari",
-      "datum": "2026-12-03",
-      "ura": "09:20",
-      "trajanje": 105,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Novinar Samuel i njegova kći, pripravnica Ava izvještavaju o brutalnom ubojstvu mlade djevojke i otkrivaju sličnosti s ubojstvom druge žene."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Jack Ryan: Poziv Iz Sjene",
-      "datum": "2026-12-03",
-      "ura": "09:30",
-      "trajanje": 135,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Mladog marinca Jacka Ryana nakon ozljede u nesreći s helikopterom u Afganistanu, pridobiva CIA."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Zajedljivi Susjed",
-      "datum": "2026-12-03",
-      "ura": "09:35",
-      "trajanje": 95,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Smješten usred gentrifikacije i društvenih nejednakosti u Berlinu, ZAJEDLJIVI SUSJED usredotočuje se na filmsku zvijezdu (Daniel Brühl) koju njegov susjed (Peter Kurth) suočava s otkrićima koja..."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Prevoditeljica",
-      "datum": "2026-12-03",
-      "ura": "10:20",
-      "trajanje": 150,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Političke spletke i obmane odvijaju se u Ujedinjenim narodima, gdje agent tajne službe istražuje prevoditeljicu koja tvrdi da je slučajno čula razgovor u kojem se planira atentat na predsjednika..."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Kaskader",
-      "datum": "2026-12-03",
-      "ura": "10:27",
-      "trajanje": 123,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Kaskader koji radi na filmskoj produkciji angažiran je da pronađe nestaloga glavnog glumca, no umjesto toga biva optužen za ubojstvo."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božićni Praznici S Kellerovima",
-      "datum": "2026-12-03",
-      "ura": "10:30",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Kad Anne i Ben Keller rezerviraju krstarenje Dunavom s troje odrasle djece, njihova djeca moraju naučiti prevladati rivalstvo među braćom i sestrama."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Čokolada",
-      "datum": "2026-12-03",
-      "ura": "10:45",
-      "trajanje": 130,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Nagrađivani glumac Omar Sy zvijezda je filma koji se temelji na životu Rafaela Padillae, kubanskog roba koji je postao prvi cirkuski izvođač u Francuskoj poslije Prvog svjetskog rata."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Spider Man: Novi Svijet",
-      "datum": "2026-12-03",
-      "ura": "10:46",
-      "trajanje": 114,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Spider-Man: Novi svijet. Miles Morales živi običnim tinejdžerskim životom u New Yorku sve dok ga ne ugrize pauk. Nakon toga, Miles postane Spider-Man."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Društvena Mreža",
-      "datum": "2026-12-03",
-      "ura": "11:01",
-      "trajanje": 116,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Jedne noći 2003. harvardski student i genij kompjuterskog programiranja Mark Zuckerberg sjeda za kompjuter i počinje raditi na novoj ideji."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Bile Smo Opasne",
-      "datum": "2026-12-03",
-      "ura": "11:05",
-      "trajanje": 85,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "U ustanovi za delikventice na izoliranom otoku, Nellie, Daisy i Lou bune se protiv sustava, pronalazeći snagu u svojem prijateljstvu."
-    },
-    {
-      "kanal": "STAR Life",
-      "naslov": "Previše Je Složeno",
-      "datum": "2026-12-03",
-      "ura": "11:05",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Na sinovoj promociji raspiruju se stare strasti između oca i majke, ali stvar komplicira to što su razvedeni, a on ima novu ženu."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Valmont",
-      "datum": "2026-12-03",
-      "ura": "11:10",
-      "trajanje": 135,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Jedan od najvećih redatelja današnjice Miloš Forman prihvatio se priče o plejboju Valmontu i markizi de Merteuil i njihovoj đavolskoj okladi."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Zoeyin Čarobni Božić",
-      "datum": "2026-12-03",
-      "ura": "11:45",
-      "trajanje": 130,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Na svom prvom blagdanu bez oca Zoey želi napraviti čarobni Božić za svoju obitelj, onako kako je to znao činiti Mitch..."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Priznanja Iz Božićnog Pisma",
-      "datum": "2026-12-03",
-      "ura": "12:20",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Ekscentrična Settie Rose angažira Juana da joj pomogne osvojiti natječaj za najbolje pismo. Može li mu njezina kći pomoći prevladati autorsku blokadu?"
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Tenet",
-      "datum": "2026-12-03",
-      "ura": "12:30",
-      "trajanje": 150,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Naoružan samo jednom riječju, \"Tenet\", i boreći se za opstanak čitavog svijeta, Protagonist putuje kroz sumračni svijet međunarodne špijunaže u misiji koja će se odvijati u nečemu izvan stvarnog..."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Igre Gladi",
-      "datum": "2026-12-03",
-      "ura": "12:40",
-      "trajanje": 140,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Televizijski prenošena borba do smrti u kojoj se dvoje tinejdžera iz svakog od dvanaest okruga Panema nasumično bira da se natječu."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Dečki Mog Života",
-      "datum": "2026-12-03",
-      "ura": "12:50",
-      "trajanje": 170,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Snovi Drew Barrymore o tome da postane spisateljica nikad se nisu ostvarili zbog neplanirane trudnoće. No, dok podiže sina, smogne hrabrosti da se iznova posveti svojim snovima."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Exmas",
-      "datum": "2026-12-03",
-      "ura": "12:55",
-      "trajanje": 105,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Graham se osjeća užasno dok svojoj obitelji govori da zbog poslovnih rokova neće moći doći kući za Božić."
-    },
-    {
-      "kanal": "HRT 2",
-      "naslov": "Vera",
-      "datum": "2026-12-03",
-      "ura": "13:17",
-      "trajanje": 93,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Blue. Joel Kingston je dobar i omiljen policajac iz ugledne policijske obitelji. Otac mu je legendarni Phil Kingston, ugledni policijski narednik."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Crni Član Kkklana",
-      "datum": "2026-12-03",
-      "ura": "13:22",
-      "trajanje": 133,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Colorado Springs, 1970. godine. Afroamerički policajac i njegov židovski kolega vode tajnu operaciju infiltracije u Ku Klux Klan."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Prije Zaborava",
-      "datum": "2026-12-03",
-      "ura": "13:25",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Argentinski redatelj koji se muči da završi film o svojoj neuzvraćenoj prvoj ljubavi dobiva neočekivani poziv da rekonstruira svoja sjećanja."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Stvarna Bol",
-      "datum": "2026-12-03",
-      "ura": "13:31",
-      "trajanje": 89,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Neusklađeni rođaci David (Jesse Eisenberg) i Benji (Kieran Culkin) ponovno se okupljaju na turneji po Poljskoj kako bi odali počast svojoj baki."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Put U El Dorado",
-      "datum": "2026-12-03",
-      "ura": "13:55",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Tulio, Miguel i njihov urnebesni konj Altivo su potrazi za blagom u legendarnom Izgubljenom zlatnom gradu kad ih zamijene za bogove i obasipaju bogatstvima kakva nisu mogli ni zamisliti."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božić U Kući Na Prodaju",
-      "datum": "2026-12-03",
-      "ura": "14:20",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Melissa je trgovac nekretninama iz Atlante koja se udružuje sa starom školskom simpatijom Davidom kako bi obnovili i prodali kuću njezine majke."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Fukushima",
-      "datum": "2026-12-03",
-      "ura": "14:40",
-      "trajanje": 130,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "11. ožujka 2011. g. u 14:46 h. Tohoku, Japan. Uz jačinu 9 stupnjeva, najsnažniji potres u povijesti Japana, bio je okidač golemog cunamija i razaranja koje je odnijelo više od 19.000 ljudi."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Prave Strune",
-      "datum": "2026-12-03",
-      "ura": "15:00",
-      "trajanje": 80,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Mlada violistica snalazi se na njujorškoj sceni slobodnih klasičnih glazbenika svirajući koncerte koji je često uvlače u privatne živote neznanaca."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Posljednji Heroj",
-      "datum": "2026-12-03",
-      "ura": "15:00",
-      "trajanje": 82,
-      "zanri": [
-        "Komedija"
-      ],
-      "opis": "Slovenska crna komedija o obitelji koja se bori protiv njemačkog trgovačkog centra planiranog na mjestu partizanskog spomenika."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Čudesni Spider Man",
-      "datum": "2026-12-03",
-      "ura": "15:00",
-      "trajanje": 132,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Čudesni Spider-Man. Film \"Čudesni Spider-Man\" donosi priču o mladom Peteru Parkeru, mladiću kojeg su roditelji napustili. Međutim, on će ipak postati junak..."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Kyuka: Prije Kraja Ljeta",
-      "datum": "2026-12-03",
-      "ura": "15:15",
-      "trajanje": 105,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Samohrani otac organizira odmor na jedrilici za svoju skoro odraslu djecu blizance, potajno planirajući da upoznaju biološku majku."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Putnici",
-      "datum": "2026-12-03",
-      "ura": "15:35",
-      "trajanje": 116,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Probuđeni 90 godina prerano iz umjetnog sna, dvoje putnika na svemirskom brodu pokušavaju preživjeti nakon što se suoče s opasnošću."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Godzilla",
-      "datum": "2026-12-03",
-      "ura": "15:40",
-      "trajanje": 180,
-      "zanri": [
-        "ZF & Fantazija"
-      ],
-      "opis": "Pojavljuje se divovsko, reptilsko čudovište koje sve uništava. Da zaustave čudovište, znanstvenik koji proučava gliste, njegova bivša djevojka i drugi neočekivani junaci udružuju se da spase grad."
-    },
-    {
-      "kanal": "STAR Crime",
-      "naslov": "VIP: Visok intelektualni potencial",
-      "datum": "2026-12-03",
-      "ura": "15:45",
-      "trajanje": 85,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Umor sodnice. 38-letna gospodinja Morgane Alvaro se ponaša z visokim intelektualnim potencialom. Kljub svoji uporniški naravi se znajde v položaju, ko lahko pomaga pri policijskih preiskavah in sodeluje z detektivom Adamom Karadecom."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Potrebno Je Dvoje",
-      "datum": "2026-12-03",
-      "ura": "15:50",
-      "trajanje": 125,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Alyssa (bogatašica) i Amanda (siroče) dvije su identične djevojčice koje se jednog dana slučajno sretnu."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Grad Laži",
-      "datum": "2026-12-03",
-      "ura": "16:20",
-      "trajanje": 110,
-      "zanri": [
-        "Akcija",
-        "Kriminalka"
-      ],
-      "opis": "Osramoćeni detektiv losanđeleske policije Russell Poole (Johnny Depp) s novinarom Jackom Jacksonom (Forest Whitaker) otkriva istinu iza ubojstava glazbenih ikona Tupaca Shakura i Christophera..."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Cilj U Finskoj",
-      "datum": "2026-12-03",
-      "ura": "16:20",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Anya slijedi primjer pokojnog oca sudjelujući u utrci psećih saonica u Finskoj. Nakon ozljede glavnog psa, udružuje se s bivšim natjecateljem Coleom."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Ana Karenjina",
-      "datum": "2026-12-03",
-      "ura": "16:22",
-      "trajanje": 128,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Joe Wright donosi ovu zapanjujuću verziju Tolstojeve epske ljubavne priče u kojoj glume Aaron Taylor-Johnson, Keira Knightley i Jude Law."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Uglydolls: Savršeno Nesavršene",
-      "datum": "2026-12-03",
-      "ura": "16:50",
-      "trajanje": 100,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Animirana muzička pustolovina inspirirana globalnim fenomenom plišanih igračaka iz 2001.godine. U neodoljivom gradiću Uglyville slavi se čudno i drugačije, ljepota je u oku promatrača."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Vruće Mlijeko",
-      "datum": "2026-12-03",
-      "ura": "17:00",
-      "trajanje": 91,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Sofia i njezina majka Rose putuju u primorski grad Almeriju kako bi potražile pomoć iscjelitelja koji možda drži ključ Roseine misteriozne bolesti…."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Čudesni Spider Man 2",
-      "datum": "2026-12-03",
-      "ura": "17:12",
-      "trajanje": 139,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Čudesni Spider-Man 2. Sjajno je biti Spider-Man. Ali to ima svoju cijenu: samo Spider-Man može zaštititi svoje sugrađane New Yorka od strašnih zlikovaca koji prijete gradu."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Prijestupna Godina",
-      "datum": "2026-12-03",
-      "ura": "17:55",
-      "trajanje": 125,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Anna Brady putuje u Dublin kako bi zaprosila svog dečka Jeremyja. Prema staroj irskoj tradiciji, dečko kojeg isprose 29. veljače mora reći da."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Pregovarač",
-      "datum": "2026-12-03",
-      "ura": "18:10",
-      "trajanje": 110,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Agent talijanske tajne službe Nicola Calipari riskira život kako bi spasio novinarku Giulianu Sgrenu koju je u Iraku otela skupina terorista."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božićna Nekretnina",
-      "datum": "2026-12-03",
-      "ura": "18:10",
-      "trajanje": 110,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Neposredno prije Božića, agentica za nekretnine Abigail pristaje pomoći sestri da proda kuću koju je naslijedila, ali stvari ne idu po planu."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Ništa Od Božića Ove Godine",
-      "datum": "2026-12-03",
-      "ura": "18:30",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Priča prati 29-godišnju Emmu, čiji 54-godišnji otac (Mulroney) počinje izlaziti s njezinom vršnjakinjom i opakom suparnicom iz srednje škole, ubrzo nakon što mu je supruga preminula."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Kraljevski Božić",
-      "datum": "2026-12-03",
-      "ura": "18:30",
-      "trajanje": 90,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Princ na zadatku u New Yorku susreće ambicioznu novinarku i pronalazi ljubav tijekom Božića."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Ulica Beale",
-      "datum": "2026-12-03",
-      "ura": "18:31",
-      "trajanje": 119,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Afroamerički mladi bračni par Fonny i Tish razdvojeni su kada Fonnyja uhite za zločin koji nije počinio zbog makinacija rasističkog policajca."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Putnici",
-      "datum": "2026-12-03",
-      "ura": "18:40",
-      "trajanje": 140,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Kvar u kapsuli za spavanje na svemirskom brodu koji putuje na udaljeni planet kolonija, probudi jednog putnika 90 godina prije."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Tate U Akciji",
-      "datum": "2026-12-03",
-      "ura": "19:31",
-      "trajanje": 90,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Kad se nezaposleni računovođa Brian pridruži tati Jeffu, koji je kod kuće s djecom, na druženju njihovih sinova, očekuje opušteno poslijepodne."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Raj Na Zemlji",
-      "datum": "2026-12-03",
-      "ura": "20:00",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Četvero ljudi zapelo je u restoranu na Badnjak zbog oluje. Očajnički tražeći čudo koje bi ih vratilo kući, počinju se svađati, ali i zbližavati."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Brunch Za Početnike",
-      "datum": "2026-12-03",
-      "ura": "20:00",
-      "trajanje": 96,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Par izumitelja pametnih satova u poslovnim poteškoćama organizira brunch kako bi zadivili svog jedinog potencijalnog investitora."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Nemoguća Misija Iii",
-      "datum": "2026-12-03",
-      "ura": "20:00",
-      "trajanje": 150,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Umirovljeni specijalni agent Ethan Hunt u ovom se nastavku suočava s Owenom Davianom, međunarodnim preprodavačem oružja koji ga ucjenjuje životom zaručnice."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Sila Iz Sjene",
-      "datum": "2026-12-03",
-      "ura": "20:20",
-      "trajanje": 110,
-      "zanri": [
-        "Romantika"
-      ],
-      "opis": "Kada su se Kyrah (Washington) i Isaac (Sy), nekoć vrhunski zapovjednici multinacionalne postrojbe Shadow Force, zaljubili jedno u drugo, prekršili su najstrože pravilo svoje organizacije."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Unutarnje Boje",
-      "datum": "2026-12-03",
-      "ura": "20:30",
-      "trajanje": 100,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Totsuko, koja ljudske emocije vidi kao boje, osniva bend s Kimi i Ruijem. Dok vježbaju, glazba jača njihovu vezu i donosi im slobodu."
-    },
-    {
-      "kanal": "Discovery",
-      "naslov": "Spašavanje Imanja: Vrijeme Za Pomoć",
-      "datum": "2026-12-03",
-      "ura": "21:00",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Wylde Mountain Reckoning. Stručnjaci za život u divljini pomažu obiteljima čija su imanja i način života dovedeni na rub opstanka."
-    },
-    {
-      "kanal": "National Geographic",
-      "naslov": "Đavolji Uspon",
-      "datum": "2026-12-03",
-      "ura": "21:00",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Dvojica najvećih penjača svih vremena, Alex Honnold i Tommy Caldwell, krenuli su u uspon na The Devil's Thumb, legendarni vrh visok 9000 stopa okružen divljinom Aljaske."
-    },
-    {
-      "kanal": "STAR Life",
-      "naslov": "Krive Su Zvijezde",
-      "datum": "2026-12-03",
-      "ura": "21:00",
-      "trajanje": 145,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Hazel i Gus dvoje su izvanrednih tinejdžera koji dijele oštroumnost, prezir prema konvencionalnom i ljubav koja njih – i nas – vodi na nezaboravno putovanje."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Svjetionik",
-      "datum": "2026-12-03",
-      "ura": "21:00",
-      "trajanje": 140,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Dva svjetioničara nastoje očuvati zdrav razum živeći na zabačenom i tajanstvenom otoku u Novoj Engleskoj 1890-ih godina."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Sedam Velova",
-      "datum": "2026-12-03",
-      "ura": "21:01",
-      "trajanje": 107,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Predana kazališna redateljica dobiva zadatak ponovno postaviti najpoznatije djelo svog bivšeg mentora – operu \"Saloma\"."
-    },
-    {
-      "kanal": "HRT 2",
-      "naslov": "Osmi Povjerenik",
-      "datum": "2026-12-03",
-      "ura": "21:14",
-      "trajanje": 137,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Arogantni, ambiciozni političar Siniša Mesjak pred izbore se nađe u središtu namještenog skandala."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Požuda",
-      "datum": "2026-12-03",
-      "ura": "21:33",
-      "trajanje": 113,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Moćna izvršna direktorica stavlja svoju karijeru i obitelj na kocku kada započne burnu aferu sa svojim mnogo mlađim pripravnikom."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Najmanji Dodir",
-      "datum": "2026-12-03",
-      "ura": "21:36",
-      "trajanje": 100,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Emma Fogarty, koja živi s EB-om, proslavila je svoj 40. rođendan sudjelovanjem na Dublinskom maratonu uz prijatelja Colina Farrella."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Osvetnik",
-      "datum": "2026-12-03",
-      "ura": "21:55",
-      "trajanje": 105,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Čikaški kirurg dr. Paul Kersey (Bruce Willis) shrvan je kada tijekom provale u kuću njegova supruga pogine, a kći mu je brutalno napadnuta."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božić Za Pamćenje",
-      "datum": "2026-12-03",
-      "ura": "21:55",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Za božićne blagdane skupina bliskih prijatelja nakon mnogo se godina vraća kući kako bi proslavila život omiljenog srednjoškolskog profesora."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Prije Svega Miles",
-      "datum": "2026-12-03",
-      "ura": "22:10",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Život i glazba neponovljivog Milesa Davisa, slavnog jazz glazbenika koji danas ima status klasika u svom žanru – jazz glazbi."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Love Me Tender",
-      "datum": "2026-12-03",
-      "ura": "22:10",
-      "trajanje": 130,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Nakon što Clémence kaže bivšem mužu da je imala veze sa ženama, on podnese zahtjev za oduzimanje skrbništva nad njihovim sinom."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Pompeji",
-      "datum": "2026-12-03",
-      "ura": "22:30",
-      "trajanje": 130,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Film se zbiva 79. godine."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Nevjesta",
-      "datum": "2026-12-03",
-      "ura": "23:16",
-      "trajanje": 122,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Nevjesta!. Monstruozna izvedba dobitnice Oscara Jessie Buckley, u uvrnutoj priči o ženskom bijesu i revoluciji."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "S Njim I Na Kraj Svijeta",
-      "datum": "2026-12-03",
-      "ura": "23:20",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Potresen iznenadnom nezaposlenošću, par s Manhattana istražuje alternativne mogućnosti života. Na kraju odluči eksperimentirati sa životom u ruralnoj komuni gdje vlada slobodna ljubav."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Rođenje / Ponovno Rođenje",
-      "datum": "2026-12-03",
-      "ura": "23:26",
-      "trajanje": 101,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Nakon kćerine smrti majka shrvana tugom obraća se patologinji opsjednutoj reanimacijom. Kreću na mračan put bez povratka..."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Neobična Božićna Potraga",
-      "datum": "2026-12-03",
-      "ura": "23:50",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Organizatorica događanja Lottie i Tristan, nasljednik imanja Warby, tragaju za vrijednim starinskim orašarom koji je nestao uoči humanitarne aukcije."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Dijete 44",
-      "datum": "2026-12-04",
-      "ura": "00:00",
-      "trajanje": 140,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Tijekom pedesetih godina Staljinovu Rusiju potresaju slučajevi ubojstava djece. Državni agent Leo Demidov pokušava ući u trag okrutnom ubojici."
-    },
-    {
-      "kanal": "HRT 2",
-      "naslov": "Vera",
-      "datum": "2026-12-04",
-      "ura": "00:15",
-      "trajanje": 90,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Blue. Joel Kingston je dobar i omiljen policajac iz ugledne policijske obitelji. Otac mu je legendarni Phil Kingston, ugledni policijski narednik."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Ludo Proljeće",
-      "datum": "2026-12-04",
-      "ura": "00:20",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Trudna 17-godišnja Poljakinja Kasia kreće u potragu za roditeljima. Kad stigne u Hamburg, njezina obitelj uopće nije onakva kakvu je očekivala."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Svemirski Kauboji",
-      "datum": "2026-12-04",
-      "ura": "00:40",
-      "trajanje": 160,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Umirovljenog inženjera Franka Corvina pozovu da spasi satelit koji pada, a on traži da ga u svemir prate njegovi jednako stari kolege."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Trepni Dvaput",
-      "datum": "2026-12-04",
-      "ura": "01:01",
-      "trajanje": 100,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Tehnološki milijarder Slater King poziva Fridu da se pridruži njemu i njegovim prijateljima na odmoru iz snova na njegovu privatnom otoku."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Tajni Agent",
-      "datum": "2026-12-04",
-      "ura": "01:07",
-      "trajanje": 156,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Brazil, 1977. Našavši se u bijegu, Marcelo stiže u Recife kako bi se susreo sa svojim sinom, ali zatječe grad koji je daleko od utočišta koje traži."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Kraj Svijeta",
-      "datum": "2026-12-04",
-      "ura": "01:15",
-      "trajanje": 140,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Petero prijatelja koji se ponovno okupljaju da nadmaše svoj epski pohod po pubovima od prije dvadeset godina, nehotice postaje jedina nada čovječanstva za opstanak."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Ovo Je Kraj",
-      "datum": "2026-12-04",
-      "ura": "01:18",
-      "trajanje": 104,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "OVO JE KRAJ prati šestoricu prijatelja koji zaglave u kući nakon što niz čudnih i katastrofalnih događaja razori Los Angeles."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Put Do Božića",
-      "datum": "2026-12-04",
-      "ura": "01:45",
-      "trajanje": 105,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Restauratorka Desi, opterećena dugovima, pronalazi snimljenu poruku svog pokojnog oca u njegovom kamionetu i kreće na putovanje prema pravoj romansi."
-    },
-    {
-      "kanal": "Discovery",
-      "naslov": "Spašavanje Imanja: Vrijeme Za Pomoć",
-      "datum": "2026-12-04",
-      "ura": "02:00",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Wylde Mountain Reckoning. Stručnjaci za život u divljini pomažu obiteljima čija su imanja i način života dovedeni na rub opstanka."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Mladi Karl Marx",
-      "datum": "2026-12-04",
-      "ura": "02:20",
-      "trajanje": 118,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "1884, mladi novinar i filozof Karl Marx odlazi sa ženom u Pariz. Tamo upoznaje Friedricha Engelsa, sina njemačkog poduzetnika koji istražuje nestabilne životne uvjete britanskih radnika."
-    },
-    {
-      "kanal": "HRT 2",
-      "naslov": "Noćni Glazbeni Program – Spotovi",
-      "datum": "2026-12-04",
-      "ura": "02:20",
-      "trajanje": 170,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "U noćnim satima prikazujemo nove spotove, snimke koncerata i festivala te glazbene emisije iz arhive HTV-a."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Solo Mama",
-      "datum": "2026-12-04",
-      "ura": "02:40",
-      "trajanje": 100,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Vođena znatiželjom, samohrana majka zapetlja se u mrežu laži kada neočekivano sazna identitet donora sperme njezina sina."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Blizanci Bez Blizanca",
-      "datum": "2026-12-04",
-      "ura": "02:51",
-      "trajanje": 100,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Film prati neočekivano prijateljstvo između Romana i Dennisa, dvojice mladića koje je okupila grupa potpore za blizance bez blizanaca."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Znam Što Si Radila Prošlog Ljeta",
-      "datum": "2026-12-04",
-      "ura": "03:02",
-      "trajanje": 99,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Kada smrtonosna tajna ponovno izbije na površinu, petero prijatelja progoni osvetoljubivi ubojica."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Vitez Tame: Povratak",
-      "datum": "2026-12-04",
-      "ura": "03:20",
-      "trajanje": 160,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Unatoč okaljanoj reputaciji nakon događaja u \"Vitezu tame\" u kojem je preuzeo krivnju za Dentove zločine, Batman se osjeća pozvanim pomoći policiji koja muku muči s Baneovim planovima da uništi grad."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Syriana",
-      "datum": "2026-12-04",
-      "ura": "03:20",
-      "trajanje": 130,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Politički nabijena epska priča o stanju naftne industrije iz perspektive onih koji su njome osobno pogođeni i uključeni u njezino funkcioniranje."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Južnjački Božić",
-      "datum": "2026-12-04",
-      "ura": "03:30",
-      "trajanje": 95,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Kada Campbell upozna svog otuđenog biološkog oca, koji za nju ne zna, odlučuje hoće li riskirati ponovno odbijanje i otkriti mu njihovo srodstvo."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Vječni Sjaj Nepobjedivog Uma",
-      "datum": "2026-12-04",
-      "ura": "03:35",
-      "trajanje": 130,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Mladić slomljenog srca dozna da se njegova bivša djevojka podvrgla eksperimentalnom postupku brisanja memorije te i on odluči učiniti isto. U glavnim ulogama Jim Carrey i Kate Winslet."
-    },
-    {
-      "kanal": "HBO 3",
-      "naslov": "Vozač",
+      "naslov": "Vozeč",
       "datum": "2026-12-04",
       "ura": "04:11",
       "trajanje": 109,
       "zanri": [
-        "Kriminalka"
+        "Kriminalka",
+        "Drama",
+        "Romantika"
       ],
-      "opis": "Mladi vozač prisiljen je raditi kao mafijaški šef i mora se suočiti s posljedicama kada mu neuspješna pljačka zaprijeti životu, ljubavi i slobodi..."
+      "opis": "Mladi voznik je prisiljen delati za mafijskega šefa in se mora soočiti s posledicami, ko mu ponesrečen rop ogrozi življenje, ljubezen in svobodo..."
     },
     {
       "kanal": "CineStar 2",
@@ -1280,20 +33,20 @@
       "ura": "04:20",
       "trajanje": 101,
       "zanri": [
-        "Pustolovščina"
+        "Drama"
       ],
-      "opis": "Akamov miran život u Oslu preokrene se kada ga nenajavljeno posjeti njegov stric iz Irana."
+      "opis": "Akamovo mirno življenje v Oslu se postavijo na glavo, ko ga nenapovedano obišče stric iz Irana."
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Čovjek Koji Je Vidio Medvjeda",
+      "naslov": "Mož, ki je videl medveda",
       "datum": "2026-12-04",
       "ura": "04:31",
-      "trajanje": 89,
+      "trajanje": 90,
       "zanri": [
-        "Drama"
+        "Romantika"
       ],
-      "opis": "Grégoire i Michel nisu iz iste generacije, ali ujedinjuje ih ljubav prema prirodi i duboka naklonost prema cirkuskom medvjedu koji je pobjegao."
+      "opis": "Grégoire in Michel nista iz iste generacije, vendar ju združujeta ljubezen do narave in globoka naklonjenost do cirkuskega medveda, ki je pobegnil."
     },
     {
       "kanal": "Viasat Kino",
@@ -1307,92 +60,93 @@
       "opis": "Boginja Eris obtoži Sinbada kraje Knjige miru. Odpotovati mora v njeno kraljestvo na koncu sveta, da jo vrne in reši življenje svojega prijatelja iz otroštva, princa Proteja."
     },
     {
-      "kanal": "Cinemax",
-      "naslov": "Prave Strune",
-      "datum": "2026-12-04",
-      "ura": "06:00",
-      "trajanje": 80,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Mlada violistica snalazi se na njujorškoj sceni slobodnih klasičnih glazbenika svirajući koncerte koji je često uvlače u privatne živote neznanaca."
-    },
-    {
       "kanal": "HBO",
-      "naslov": "Harry Potter I Darovi Smrti. Dio",
+      "naslov": "Harry Potter in svetinje smrti: 1. del",
       "datum": "2026-12-04",
       "ura": "06:00",
       "trajanje": 145,
       "zanri": [
         "Drama"
       ],
-      "opis": "Harry Potter i darovi smrti, 1. dio. Dok se Harry, Ron i Hermiona utrkuju s vremenom i zlom kako bi pronašli i uništili horkrukse – dijelove Voldemortove duše, otkrivaju postojanje triju najmoćnija predmeta u čarobnjačkom svijetu:..."
+      "opis": "Medtem ko se Harry, Ron in Hermiona v tekmi s časom trudita najti in uničiti preostale horkrukse – dele Voldemortove duše –, odkrijeta obstoj treh najmočnejših predmetov v čarovniškem svetu:..."
     },
     {
       "kanal": "HBO 3",
-      "naslov": "Crni Član Kkklana",
+      "naslov": "Črni član KKK",
       "datum": "2026-12-04",
       "ura": "06:00",
       "trajanje": 135,
       "zanri": [
         "Drama"
       ],
-      "opis": "Colorado Springs, 1970. godine. Afroamerički policajac i njegov židovski kolega vode tajnu operaciju infiltracije u Ku Klux Klan."
+      "opis": "V Colorado Springsu v 70. letih prejšnjega stoletja afroameriški policist in njegov judovski kolega izvedeta tajno operacijo in se infiltrirata v Ku Klux Klan."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Prave strune",
+      "datum": "2026-12-04",
+      "ura": "06:01",
+      "trajanje": 80,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Mlada violistka se znajde na newyorški sceni samostojnih klasičnih glasbenikov z igranjem na koncertih, ki jo pogosto potegnejo v zasebna življenja neznancev."
     },
     {
       "kanal": "Cinemax 2",
-      "naslov": "Kyuka: Prije Kraja Ljeta",
+      "naslov": "Kyuka: Pred koncem poletja",
       "datum": "2026-12-04",
       "ura": "06:01",
       "trajanje": 104,
       "zanri": [
         "Drama"
       ],
-      "opis": "Samohrani otac organizira odmor na jedrilici za svoju skoro odraslu djecu blizance, potajno planirajući da upoznaju biološku majku."
+      "opis": "Samohrani oče svojim skoraj polnoletnim dvojčkom organizira počitnice na jadrnici, pri čemer skrivaj načrtuje, da bi spoznala svojo biološko mrežo."
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Samo Nebo Zna",
+      "naslov": "Samo nebo zna",
       "datum": "2026-12-04",
       "ura": "06:40",
       "trajanje": 125,
       "zanri": [
         "Romantika"
       ],
-      "opis": "Usamljeni dizajner vrtova zaljubljuje se u duh prekrasne žene koja je nekad živjela u njegovom novom stanu."
+      "opis": "Osamljeni krajinski oblikovalec se zaljubi v duh čudovite ženske, ki je nekoč živela v njegovem novem stanovanju."
     },
     {
       "kanal": "Diva",
-      "naslov": "Božić U Kući Na Prodaju",
+      "naslov": "Božič v hiši za prodajo",
       "datum": "2026-12-04",
       "ura": "07:00",
       "trajanje": 110,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Melissa je trgovac nekretninama iz Atlante koja se udružuje sa starom školskom simpatijom Davidom kako bi obnovili i prodali kuću njezine majke."
+      "opis": "Melissa je nepremičninska posrednica iz Atlante, ki se združi s šolsko ljubeznijo Davidom, da bi prenovila in prodala hišo njene mame."
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Čudesni Spider Man",
+      "naslov": "Neverjetni Spider-Man",
       "datum": "2026-12-04",
       "ura": "07:11",
       "trajanje": 134,
       "zanri": [
         "Drama"
       ],
-      "opis": "Čudesni Spider-Man. Film \"Čudesni Spider-Man\" donosi priču o mladom Peteru Parkeru, mladiću kojeg su roditelji napustili. Međutim, on će ipak postati junak..."
+      "opis": "Film \"Neverjetni Spider-Man\" prinaša zgodbo o mladem Petru Parkerju, ki sta ga starša zapustila. Vendar pa bo kljub temu postal junak ..."
     },
     {
       "kanal": "Cinemax",
       "naslov": "Hepiend",
       "datum": "2026-12-04",
-      "ura": "07:20",
-      "trajanje": 115,
+      "ura": "07:21",
+      "trajanje": 114,
       "zanri": [
-        "Drama"
+        "Drama",
+        "ZF & Fantazija"
       ],
-      "opis": "U bliskoj budućnosti Tokio se priprema za razoran potres, a učenici prosvjeduju protiv drakonskog novog sustava nadzora u svojoj srednjoj školi."
+      "opis": "V bližnji prihodnosti se Tokio pripravlja na uničujoč potres, medtem ko dijaki protestirajo proti drakonskemu novemu sistemu nadzora na svoji srednji šoli."
     },
     {
       "kanal": "Viasat Kino",
@@ -1414,7 +168,7 @@
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Afroamerički mladi bračni par Fonny i Tish razdvojeni su kada Fonnyja uhite za zločin koji nije počinio zbog makinacija rasističkog policajca."
+      "opis": "Mlada afroameriška zakonca Fonny in Tish sta ločena, ko Fonnyja zaradi zarote rasističnega policista aretirajo za zločin, ki ga ni storil."
     },
     {
       "kanal": "HBO 3",
@@ -1429,14 +183,14 @@
     },
     {
       "kanal": "HBO",
-      "naslov": "Harry Potter I Darovi Smrti. Dio",
+      "naslov": "Harry Potter in svetinje smrti: 1. del",
       "datum": "2026-12-04",
       "ura": "08:25",
       "trajanje": 126,
       "zanri": [
         "Drama"
       ],
-      "opis": "Harry Potter i darovi smrti, 2. dio. Harry, Ron i Hermiona nastavljaju potragu kako bi uništili tri preostala horkruksa Gospodara Tame, magične predmete odgovorne za njegovu besmrtnost."
+      "opis": "Medtem ko se Harry, Ron in Hermiona v tekmi s časom trudita najti in uničiti preostale horkrukse – dele Voldemortove duše –, odkrijeta obstoj treh najmočnejših predmetov v čarovniškem svetu:..."
     },
     {
       "kanal": "CineStar 2",
@@ -1522,9 +276,9 @@
       "ura": "10:05",
       "trajanje": 100,
       "zanri": [
-        "Pustolovščina"
+        "Drama"
       ],
-      "opis": "Akamov miran život u Oslu preokrene se kada ga nenajavljeno posjeti njegov stric iz Irana."
+      "opis": "Akamovo mirno življenje v Oslu se postavijo na glavo, ko ga nenapovedano obišče stric iz Irana."
     },
     {
       "kanal": "CineStar 2",
@@ -1853,9 +607,10 @@
       "ura": "16:25",
       "trajanje": 115,
       "zanri": [
-        "Drama"
+        "Drama",
+        "ZF & Fantazija"
       ],
-      "opis": "U bliskoj budućnosti Tokio se priprema za razoran potres, a učenici prosvjeduju protiv drakonskog novog sustava nadzora u svojoj srednjoj školi."
+      "opis": "V bližnji prihodnosti se Tokio pripravlja na uničujoč potres, medtem ko dijaki protestirajo proti drakonskemu novemu sistemu nadzora na svoji srednji šoli."
     },
     {
       "kanal": "Viasat Kino",
@@ -2516,7 +1271,7 @@
       "naslov": "Mikado",
       "datum": "2026-12-05",
       "ura": "04:25",
-      "trajanje": 95,
+      "trajanje": 96,
       "zanri": [
         "Drama"
       ],
@@ -2543,17 +1298,6 @@
         "Akcija"
       ],
       "opis": "Agent FBI Ernie Rodriguez za tajno nalogo najame nekdanjega profesionalnega mojstra namiznega tenisa."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Noć I Dan",
-      "datum": "2026-12-05",
-      "ura": "06:00",
-      "trajanje": 110,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Kada June, djevojka iz maloga grada, upozna tajanstvenog stranca, misli da je našla čovjeka iz snova."
     },
     {
       "kanal": "HBO",
@@ -2587,6 +1331,17 @@
         "Pustolovščina"
       ],
       "opis": "Najglasniji i najtočniji engleski bend ponovno se okuplja nakon 15-godišnje pauze za posljednji koncert."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Noć I Dan",
+      "datum": "2026-12-05",
+      "ura": "06:01",
+      "trajanje": 109,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Kada June, djevojka iz maloga grada, upozna tajanstvenog stranca, misli da je našla čovjeka iz snova."
     },
     {
       "kanal": "Cinemax 2",
@@ -3124,7 +1879,7 @@
       "naslov": "Lopov S Krova",
       "datum": "2026-12-05",
       "ura": "16:15",
-      "trajanje": 125,
+      "trajanje": 126,
       "zanri": [
         "Drama"
       ],
@@ -3246,7 +2001,7 @@
       "naslov": "Noć I Dan",
       "datum": "2026-12-05",
       "ura": "18:15",
-      "trajanje": 105,
+      "trajanje": 107,
       "zanri": [
         "Pustolovščina"
       ],
@@ -3256,8 +2011,8 @@
       "kanal": "HBO",
       "naslov": "Čuvarica Zmaja",
       "datum": "2026-12-05",
-      "ura": "18:20",
-      "trajanje": 100,
+      "ura": "18:21",
+      "trajanje": 99,
       "zanri": [
         "Drama"
       ],
@@ -3308,23 +2063,11 @@
       "opis": "Angeli. U postaji Pizzofalcone u Napulju počinju iznova. Otpustili su sve istražitelje nakon što su proglašeni krivima za korupciju."
     },
     {
-      "kanal": "Cinemax",
-      "naslov": "Specijalni Izvještaj",
-      "datum": "2026-12-05",
-      "ura": "20:00",
-      "trajanje": 140,
-      "zanri": [
-        "Akcija",
-        "Kriminalka"
-      ],
-      "opis": "U budućnosti u kojoj posebna policijska postrojba može uhititi ubojice prije nego što počine zločin vodeći pripadnik te jedinice, načelnik John Anderton (Tom Cruise), optužen je za ubojstvo u..."
-    },
-    {
       "kanal": "HBO",
       "naslov": "Rođendan",
       "datum": "2026-12-05",
       "ura": "20:00",
-      "trajanje": 100,
+      "trajanje": 102,
       "zanri": [
         "Drama"
       ],
@@ -3351,6 +2094,18 @@
         "Akcija"
       ],
       "opis": "On je visok, taman, zgodan i pomalo tajnovit. Što još Jen mora znati o Spenceru, čovjeku koji ju je oborio s nogu na francuskoj rivijeri?"
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Specijalni Izvještaj",
+      "datum": "2026-12-05",
+      "ura": "20:02",
+      "trajanje": 142,
+      "zanri": [
+        "Akcija",
+        "Kriminalka"
+      ],
+      "opis": "U budućnosti u kojoj posebna policijska postrojba može uhititi ubojice prije nego što počine zločin vodeći pripadnik te jedinice, načelnik John Anderton (Tom Cruise), optužen je za ubojstvo u..."
     },
     {
       "kanal": "Viasat Kino",
@@ -3411,7 +2166,7 @@
       "kanal": "HBO",
       "naslov": "Po lovu",
       "datum": "2026-12-05",
-      "ura": "21:40",
+      "ura": "21:42",
       "trajanje": 135,
       "zanri": [
         "Drama"
@@ -3466,8 +2221,8 @@
       "kanal": "Cinemax",
       "naslov": "Tornado",
       "datum": "2026-12-05",
-      "ura": "22:20",
-      "trajanje": 90,
+      "ura": "22:24",
+      "trajanje": 89,
       "zanri": [
         "Drama"
       ],
@@ -3510,8 +2265,8 @@
       "kanal": "Cinemax",
       "naslov": "Klub Boraca",
       "datum": "2026-12-05",
-      "ura": "23:50",
-      "trajanje": 140,
+      "ura": "23:53",
+      "trajanje": 138,
       "zanri": [
         "Drama"
       ],
@@ -3532,8 +2287,8 @@
       "kanal": "HBO",
       "naslov": "Holland",
       "datum": "2026-12-05",
-      "ura": "23:55",
-      "trajanje": 105,
+      "ura": "23:57",
+      "trajanje": 106,
       "zanri": [
         "Pustolovščina"
       ],
@@ -3598,7 +2353,7 @@
       "kanal": "HBO",
       "naslov": "Sentimentalna Vrijednost",
       "datum": "2026-12-06",
-      "ura": "01:40",
+      "ura": "01:43",
       "trajanje": 130,
       "zanri": [
         "Pustolovščina"
@@ -3654,7 +2409,7 @@
       "kanal": "Cinemax",
       "naslov": "Čovjek Od Gline",
       "datum": "2026-12-06",
-      "ura": "02:10",
+      "ura": "02:11",
       "trajanje": 95,
       "zanri": [
         "Drama"
@@ -3699,12 +2454,674 @@
       "kanal": "Cinemax",
       "naslov": "Čudna Riba",
       "datum": "2026-12-06",
-      "ura": "03:45",
-      "trajanje": 110,
+      "ura": "03:46",
+      "trajanje": 109,
       "zanri": [
         "Drama"
       ],
       "opis": "Hjalti i Björn, prijatelji iz djetinjstva koji zajedno vode restoran, stavljaju prijateljstvo na kušnju kada Björn otkrije da je transrodna žena."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Četvrti Zid",
+      "datum": "2026-12-06",
+      "ura": "04:05",
+      "trajanje": 115,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Kako bi održao obećanje dano starom prijatelju, idealistični kazališni redatelj Georges putuje u Bejrut zbog projekta jednako utopističkog i rizičnog."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Padobran",
+      "datum": "2026-12-06",
+      "ura": "04:11",
+      "trajanje": 109,
+      "zanri": [
+        "Romantika"
+      ],
+      "opis": "Tek izašla s rehabilitacije, Riley je odlučna prevladati svoje probleme s hranom, slikom tijela i ljubavlju, no zaljubi se u drugu ovisnost: Ethana."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Nebo U Listopadu",
+      "datum": "2026-12-06",
+      "ura": "04:15",
+      "trajanje": 106,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Nakon lansiranja satelita Sputnik 1957. godine, tinejdžer Homer postaje odlučan naučiti sve što može o raketama."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Rođendan",
+      "datum": "2026-12-06",
+      "ura": "04:18",
+      "trajanje": 102,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Na raskošnoj proslavi 25. rođendana kćeri grčkog milijardera, iza privida glamura i obilja počinju izbijati na površinu obiteljske tajne i sukobi."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Čudesne Zvijeri: Grindelwaldova Zlodjela",
+      "datum": "2026-12-06",
+      "ura": "06:00",
+      "trajanje": 130,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "U nastojanju da spriječi Grindelwaldove planove uzdizanja čistokrvnih čarobnjaka na vlast nad svim nemagičnim bićima, Albus Dumbledore traži pomoć svog bivšeg učenika Newta Scamandera koji..."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Pingvini Gospodina Poppera",
+      "datum": "2026-12-06",
+      "ura": "06:00",
+      "trajanje": 91,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "G. Popper uspješan je poslovni čovjek koji nema pojma o stvarima koje su uistinu važne u životu… Sve dok ne naslijedi šest pingvina."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Jane Eyre",
+      "datum": "2026-12-06",
+      "ura": "06:00",
+      "trajanje": 115,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "U 19. stoljeću Jane Eyre iznenada bježi iz Thornfield Halla, imanja gdje radi kao guvernanta djeteta pod skrbništvom mrzovoljnog Edwarda Rochestera."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Pikseli",
+      "datum": "2026-12-06",
+      "ura": "06:01",
+      "trajanje": 104,
+      "zanri": [
+        "Akcija"
+      ],
+      "opis": "Kad izvanzemaljci pogrešno protumače sadržaje klasičnih arkadnih igara kao objavu rata, napadnu Zemlju modelirajući svoje napade prema igrama."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Osmi Razred",
+      "datum": "2026-12-06",
+      "ura": "06:01",
+      "trajanje": 94,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Introvertirana 13-godišnja Kayla pokušava preživjeti posljednji tjedan svojeg katastrofalnog osmog razreda prije nego što krene u srednju školu."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Priprema, Pozor, Polijetanje: Svemirski Kamp",
+      "datum": "2026-12-06",
+      "ura": "07:31",
+      "trajanje": 82,
+      "zanri": [
+        "Akcija"
+      ],
+      "opis": "Jetov ljubimac Sunspot razvije alergijsku reakciju zbog koje se smanjuje. Hoće li Jet i prijatelji smisliti plan prije nego što vrijeme istekne?"
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Gore Je Nebo, U Dolini Sam Ja",
+      "datum": "2026-12-06",
+      "ura": "07:35",
+      "trajanje": 91,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Bezbrižno ljeto u slovačkoj dolini zauvijek se mijenja za 15-godišnjeg Enriquea kada otkrije neugodne vijesti o svojoj majci.w."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Slučajni Milijunaš",
+      "datum": "2026-12-06",
+      "ura": "07:45",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Longfellow Deeds ima pizzeriju u malom gradu. Živi sjajno sve dok ne dobije vijest: izgubljeni rođak ostavio mu je nasljedstvo od 40 milijardi dolara."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Žena Koja Je Voljela Brojeve",
+      "datum": "2026-12-06",
+      "ura": "07:55",
+      "trajanje": 90,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Kada slučajan susret sa Seamusom okrene njezin svijet naglavačke, Gracein pomno uređen život počinje se raspadati."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Pot domov",
+      "datum": "2026-12-06",
+      "ura": "08:10",
+      "trajanje": 95,
+      "zanri": [
+        "Drama",
+        "Pustolovščina"
+      ],
+      "opis": "Ganjljiva zgodba o psički Belli, ki se poda na življenjsko pustolovščino, da bi našla svojega ljubljenega lastnika Lucasa."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Loši Momci",
+      "datum": "2026-12-06",
+      "ura": "08:53",
+      "trajanje": 97,
+      "zanri": [
+        "Kriminalka"
+      ],
+      "opis": "Kako bi izbjegnula zatvor, banda ozloglašenih životinjskih kriminalaca mora izvesti svoju dosad najizazovniju prijevaru: postati dobri."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Specijalni Izvještaj",
+      "datum": "2026-12-06",
+      "ura": "09:20",
+      "trajanje": 145,
+      "zanri": [
+        "Akcija",
+        "Kriminalka"
+      ],
+      "opis": "U budućnosti u kojoj posebna policijska postrojba može uhititi ubojice prije nego što počine zločin vodeći pripadnik te jedinice, načelnik John Anderton (Tom Cruise), optužen je za ubojstvo u..."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Sve Dok Smo Zajedno",
+      "datum": "2026-12-06",
+      "ura": "09:30",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Kad se Camille razboli, prisiljena je živjeti s Philibertom i Franckom koji dijele veliki pariški stan. Dirljiva priča o troje ljudi."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Lopov S Krova",
+      "datum": "2026-12-06",
+      "ura": "09:45",
+      "trajanje": 125,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Nakon bijega iz zatvora bivši vojnik i vrhunski lopov Jeffrey Manchester skriva se u trgovini Toys R Us, živeći neotkriven mjesecima."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Gospodar Prstenova: Povratak Kralja",
+      "datum": "2026-12-06",
+      "ura": "10:25",
+      "trajanje": 195,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "U završnici epskog remek-djela J. R. R.-a Tolkiena hobiti Frodo i Sam stižu u Mordor u potrazi za uništenjem Prstena moći, dok Aragorn predvodi snage dobra protiv Sauronove zle vojske u kamenom..."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Oblačno S Ćuftama",
+      "datum": "2026-12-06",
+      "ura": "10:30",
+      "trajanje": 91,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Ekscentrični mladi izumitelj Flint Lockwood živi u gradiću Affenfels, gdje se sve vrti oko sardina, ali on je odlučan u svojoj namjeri da to promijeni."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Bolje Ne Može",
+      "datum": "2026-12-06",
+      "ura": "11:05",
+      "trajanje": 140,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Život Melvina (Jack Nicholson), ćudljivog, opsesivno-kompulzivnog pisca, okrene se naopačke kad jedina konobarica u njegovu omiljenom kafiću koja ga podnosi, Carol (Helen Hunt), mora napustiti..."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Strvinari",
+      "datum": "2026-12-06",
+      "ura": "11:45",
+      "trajanje": 101,
+      "zanri": [
+        "Akcija"
+      ],
+      "opis": "Novinar Samuel i njegova kći, pripravnica Ava izvještavaju o brutalnom ubojstvu mlade djevojke i otkrivaju sličnosti s ubojstvom druge žene."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Klokan",
+      "datum": "2026-12-06",
+      "ura": "11:50",
+      "trajanje": 105,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Bivša TV zvijezda udružuje se s 12-godišnjom domorodačkom djevojčicom kako bi spasili i rehabilitirali klokane u australskoj divljini."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Oblačno S Ćuftama 2",
+      "datum": "2026-12-06",
+      "ura": "12:01",
+      "trajanje": 94,
+      "zanri": [
+        "ZF & Fantazija"
+      ],
+      "opis": "Film donosi novu priču o mladom znanstveniku Flintu koji misli da je uništenjem stroja spasio svijet."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Erin Brockovich",
+      "datum": "2026-12-06",
+      "ura": "13:25",
+      "trajanje": 130,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Erin Brockovich ima problema nakon nesreće koju nije skrivila. Odvjetnik Ed Masry ne uspijeva se nagoditi, a ona traži da je zaposli."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Na Rubu",
+      "datum": "2026-12-06",
+      "ura": "13:26",
+      "trajanje": 100,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Kada veza za jednu noć ostavi svoju 11-godišnju kćer na Cassovoj brizi, one se neočekivani zbliže – a Cass se mora suočiti s bolnom prošlošću."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Spiderman 3",
+      "datum": "2026-12-06",
+      "ura": "13:35",
+      "trajanje": 135,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Kada Čovjek-pauk (Tobey Maguire) obuče tajanstveni crni kostim, njegova mračnija, osvetoljubivija strana počinje preuzimati kontrolu nad njegovim dvostrukim životom i izaziva unutarnji nemir dok..."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Imaginarni Prijatelji",
+      "datum": "2026-12-06",
+      "ura": "13:35",
+      "trajanje": 101,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Djevojčica otkriva da može vidjeti svačije imaginarne prijatelje i kreće na čarobno putovanje kako bi ih ponovno povezala s njihovom djecom."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Najveći Showman",
+      "datum": "2026-12-06",
+      "ura": "13:40",
+      "trajanje": 105,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Hugh Jackman predvodi zvjezdanu postavu u ovom smjelom i originalnom mjuziklu koji slavi rođenje šoubiznisa."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Rujanska Djeca",
+      "datum": "2026-12-06",
+      "ura": "15:06",
+      "trajanje": 94,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "U svijetu kojim upravlja sjenovita organizacija, koliko duboko morate ući u vlastitu tamu da biste uspostavili ravnotežu?"
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Emoji Film",
+      "datum": "2026-12-06",
+      "ura": "15:16",
+      "trajanje": 84,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Emotikon Gene živi u mobitelu svog korisnika Alexa. Kad Alex pokuša upotrijebiti Genea u poruci, izgleda zbunjeno jer Gene, koji se rodio bez filtera, može poprimiti različite izraze lica."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Kraljica Ringa",
+      "datum": "2026-12-06",
+      "ura": "15:25",
+      "trajanje": 125,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Istinita priča o Mildred Burke, pionirskoj hrvačici i samohranoj majci koja je prevladala goleme zapreke i postala najdugovječnija prvakinja."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Odakle Dolazi Vjetar",
+      "datum": "2026-12-06",
+      "ura": "15:35",
+      "trajanje": 105,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Alyssa i Mehdi, dvoje prijatelja iz Tunisa, otputuju na Djerbu na umjetničko natjecanje koje bi im moglo pomoći da započnu novi život."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Creed: Legenda Je Rođena",
+      "datum": "2026-12-06",
+      "ura": "15:50",
+      "trajanje": 130,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Adonis \"Donnie\" Creed zatraži pomoć legendarnog boksačkog prvaka Rockyja Balboe. Nekadašnji rival Apolla Creeda, Donniejevog oca, vraća se u boksački ring kao trener."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Slučajni Milijunaš",
+      "datum": "2026-12-06",
+      "ura": "16:40",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Longfellow Deeds ima pizzeriju u malom gradu. Živi sjajno sve dok ne dobije vijest: izgubljeni rođak ostavio mu je nasljedstvo od 40 milijardi dolara."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Pirati, ki ne delajo ničesar: Zgodbe o zelenjavi",
+      "datum": "2026-12-06",
+      "ura": "16:40",
+      "trajanje": 83,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Zelo plašni Elliot (kumara Larry), leni Sedgewick (g. Lunt) in negotovi George (oče Grozd) sanjarijo o tem, da bi postali pravi pirati."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Gore Je Nebo, U Dolini Sam Ja",
+      "datum": "2026-12-06",
+      "ura": "17:20",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Bezbrižno ljeto u slovačkoj dolini zauvijek se mijenja za 15-godišnjeg Enriquea kada otkrije neugodne vijesti o svojoj majci.w."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Slatka Mala Tajna 2",
+      "datum": "2026-12-06",
+      "ura": "18:00",
+      "trajanje": 120,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Stephanie Smothers i Emily Nelson ponovno se susreću na prekrasnom otoku Capriju, na Emilynu ekstravagantnom vjenčanju."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Fantastični Gospodin Lisac",
+      "datum": "2026-12-06",
+      "ura": "18:03",
+      "trajanje": 88,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Gospodin i gospođa Lisac žive idiličnim životom, no nakon dvanaest godina mirnoga kućnog života pastoralan život pokaže se preteškim za gospodina Lisca i njegove divlje životinjske instinkte."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Pikseli",
+      "datum": "2026-12-06",
+      "ura": "18:15",
+      "trajanje": 106,
+      "zanri": [
+        "Akcija"
+      ],
+      "opis": "Kad izvanzemaljci pogrešno protumače sadržaje klasičnih arkadnih igara kao objavu rata, napadnu Zemlju modelirajući svoje napade prema igrama."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Osmi Razred",
+      "datum": "2026-12-06",
+      "ura": "18:55",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Introvertirana 13-godišnja Kayla pokušava preživjeti posljednji tjedan svojeg katastrofalnog osmog razreda prije nego što krene u srednju školu."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Badnjak U Zemlji Čudesa",
+      "datum": "2026-12-06",
+      "ura": "19:31",
+      "trajanje": 81,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Kad Sveti Nick na Badnjak primi zakašnjelo pismo od Princeze Srca, kreće u Zemlju Čudesa kako bi joj dostavio dar."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Kad Bih Imala Noge, Nabila Bih Te",
+      "datum": "2026-12-06",
+      "ura": "20:00",
+      "trajanje": 110,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Dok joj se život raspada, Linda (Rose Byrne) pokušava se nositi s nizom izazova: tajanstvenom bolešću svog djeteta, odsutnim suprugom, nestankom jedne osobe te sve neprijateljskijim odnosom sa..."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Rocky Balboa",
+      "datum": "2026-12-06",
+      "ura": "20:01",
+      "trajanje": 100,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Pred umirovljenom boksačkom legendom novi je izazov. Usprkos tome što je u odmakloj dobi, Rocky zdušno prihvaća egzibicijski meč s aktualnim svjetskim prvakom Masonom Dixonom."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Val",
+      "datum": "2026-12-06",
+      "ura": "20:30",
+      "trajanje": 125,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Čileanska studentica uključuje se u feministički pokret na svom sveučilištu. Ubrzo postaje ključna figura tog pokreta."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Tata Je Glavni",
+      "datum": "2026-12-06",
+      "ura": "20:52",
+      "trajanje": 97,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Komičar Nate Bargatze glumi oca koji na urnebesan način pokušava spriječiti raspad svoje obitelji."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Terminator",
+      "datum": "2026-12-06",
+      "ura": "21:41",
+      "trajanje": 109,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Kiborg je poslan iz budućnosti kako bi ubio mladu ženu kojoj je suđeno roditi sina – ključnu osobu za spas čovječanstva."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Ledena Cesta: Osveta",
+      "datum": "2026-12-06",
+      "ura": "21:50",
+      "trajanje": 110,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Vozač kamiona na ledenoj cesti ispoštuje posljednju želju svog pokojnog brata te otputuje u Nepal kako bi rasuo njegov pepeo na Mt. Everestu."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Back To Black",
+      "datum": "2026-12-06",
+      "ura": "22:29",
+      "trajanje": 118,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Svjedočite dosad neviđenom uvidu u uspon šesterostruke dobitnice nagrade Grammy Amy Winehouse."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Ritam Ludila",
+      "datum": "2026-12-06",
+      "ura": "22:35",
+      "trajanje": 105,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Jazz bubnjar Andrew sanja o svjetskoj karijeri. U poznatoj njujorškoj glazbenoj školi postaje učenik jednako genijalnog i opsjednutog profesora i vođe benda, Terencea Fletchera."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Christy",
+      "datum": "2026-12-06",
+      "ura": "23:40",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Nakon djetinjstva u sustavu skrbi, otuđena braća nađu se pod istim krovom. Moraju se pomiriti sa svojom prošlošću i donijeti odluke o budućnosti."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Drugo Mjesto",
+      "datum": "2026-12-07",
+      "ura": "00:20",
+      "trajanje": 110,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Rock-bend iz 90-ih probija se uskim putem između blistavog uspjeha i potpune katastrofe, stvarajući album koji mijenja španjolsku glazbenu scenu."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Predsjednički Kandidat",
+      "datum": "2026-12-07",
+      "ura": "00:27",
+      "trajanje": 111,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Politička zvijezda u usponu suočava se s medijskim skandalom koji prijeti uništiti njegovu predsjedničku kampanju i promijeniti tijek američke politike."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Sisu: Put Do Osvete",
+      "datum": "2026-12-07",
+      "ura": "00:50",
+      "trajanje": 85,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Odlučan preživjeli hita kroz ratom razorenu zemlju kako bi odao počast svojoj obitelji i pobjegao od nemilosrdnog neprijatelja."
+    },
+    {
+      "kanal": "HBO",
+      "naslov": "Bježi",
+      "datum": "2026-12-07",
+      "ura": "01:15",
+      "trajanje": 105,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Afroamerikanac posjećuje roditelje svoje bijele djevojke tijekom vikenda. Iako se isprva čine normalnima, nije spreman na strahote koje ga očekuju."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Naši Korijeni",
+      "datum": "2026-12-07",
+      "ura": "01:25",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Kada mu majka umre, Christian se nađe uhvaćen između tete Juli koja mu želi najbolje i nasilnog oca, od kojeg se ne može odvojiti."
+    },
+    {
+      "kanal": "Cinemax 2",
+      "naslov": "Westhampton",
+      "datum": "2026-12-07",
+      "ura": "02:10",
+      "trajanje": 95,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Progonjen nesrećom koju je izazvao u srednjoj školi, nesretni filmaš prisiljen je suočiti se sa starim prijateljima kojima je uništio živote."
+    },
+    {
+      "kanal": "HBO 3",
+      "naslov": "Ne Govori Zlo",
+      "datum": "2026-12-07",
+      "ura": "02:15",
+      "trajanje": 110,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Američka obitelj posjećuje britansku obitelj koju su upoznali na odmoru. Idiličan se vikend raspada dok gosti pokušavaju ostati uljudni."
+    },
+    {
+      "kanal": "HBO 2",
+      "naslov": "Arene",
+      "datum": "2026-12-07",
+      "ura": "02:18",
+      "trajanje": 95,
+      "zanri": [
+        "Pustolovščina"
+      ],
+      "opis": "Brahim je nogometna zvijezda u usponu koja će uskoro potpisati svoj prvi ugovor u prestižnom rodnom klubu."
+    },
+    {
+      "kanal": "Cinemax",
+      "naslov": "Drugi Život",
+      "datum": "2026-12-07",
+      "ura": "03:00",
+      "trajanje": 80,
+      "zanri": [
+        "Drama"
+      ],
+      "opis": "Tijekom Olimpijskih igara u Parizu neočekivana veza stvara se između mlade žene oštećena sluha Elisabeth i slobodoumnog putnika Elije."
     }
   ]
 }
