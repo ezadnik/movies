@@ -129,6 +129,29 @@ def shrani_cache(cache):
     with open(CACHE_DATOTEKA, "w", encoding="utf-8") as f:
         json.dump(cache, f, ensure_ascii=False, indent=2)
 
+def nalozi_obstojece_filme():
+    if os.path.exists(IZHODNA_DATOTEKA):
+        try:
+            with open(IZHODNA_DATOTEKA, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                if isinstance(data, dict) and isinstance(data.get("filmi"), list):
+                    return data
+        except Exception:
+            pass
+    return None
+
+def shrani_filme(filmi, posodobljeno_niz):
+    izhod = {
+        "posodobljeno": posodobljeno_niz,
+        "stevilo_filmov": len(filmi),
+        "filmi": filmi
+    }
+    d = os.path.dirname(IZHODNA_DATOTEKA)
+    if d:
+        os.makedirs(d, exist_ok=True)
+    with open(IZHODNA_DATOTEKA, "w", encoding="utf-8") as f:
+        json.dump(izhod, f, ensure_ascii=False, indent=2)
+
 def najdi_razpolozljivi_model(api_key):
     url = f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}"
     try:
@@ -284,11 +307,12 @@ def uporabi_prevode(filmi, cache):
                 "opis": f["opis"]
             })
 
+    prevedenih_stevec = 0
+
     if api_key and za_prevod:
         omejeni_seznam = za_prevod[:MAX_NOVIH_NA_ZAGON]
         print(f"Neprevedenih filmov: {len(za_prevod)}. V tem zagonu prevajam največ {len(omejeni_seznam)}...")
         izbrani_model = None
-        prevedenih_stevec = 0
         zaporedne_napake = 0
 
         for i in range(0, len(omejeni_seznam), VELIKOST_PAKETA):
@@ -336,7 +360,9 @@ def uporabi_prevode(filmi, cache):
                 f["opis"] = prevod["opis"]
         f["zanri"] = doloci_zvrsti([], f["naslov"], f["opis"])
 
-def zajemi():
+    return prevedenih_stevec
+
+def zajemi_epg():
     filmi = []
     videni_kljuci = set()
     zdaj = datetime.now() - timedelta(hours=2)
@@ -411,22 +437,31 @@ def zajemi():
             })
 
     filmi.sort(key=lambda x: (x["datum"], x["ura"], x["kanal"]))
+    return filmi
 
+def zajemi():
+    cron_urnik = os.environ.get("CRON_URNIK", "").strip()
+    samo_prevodi = cron_urnik == "*/30 * * * *"
     cache = nalozi_cache()
+
+    if samo_prevodi:
+        print("Polurni način: preverjam samo še neprevedene filme...")
+        obstojece = nalozi_obstojece_filme()
+        if not obstojece:
+            print("Ni obstoječega filmi.json – prekinjam polurni zagon.")
+            return
+        filmi = obstojece["filmi"]
+        prevedenih = uporabi_prevode(filmi, cache)
+        if prevedenih > 0:
+            shrani_filme(filmi, obstojece.get("posodobljeno") or datetime.now().strftime("%d.%m.%Y ob %H:%M"))
+            print(f"Končano! Posodobljenih {prevedenih} novih prevodov.")
+        else:
+            print("Ni novih prevodov za shranjevanje.")
+        return
+
+    filmi = zajemi_epg()
     uporabi_prevode(filmi, cache)
-
-    izhod = {
-        "posodobljeno": datetime.now().strftime("%d.%m.%Y ob %H:%M"),
-        "stevilo_filmov": len(filmi),
-        "filmi": filmi
-    }
-
-    d = os.path.dirname(IZHODNA_DATOTEKA)
-    if d:
-        os.makedirs(d, exist_ok=True)
-    with open(IZHODNA_DATOTEKA, "w", encoding="utf-8") as f:
-        json.dump(izhod, f, ensure_ascii=False, indent=2)
-
+    shrani_filme(filmi, datetime.now().strftime("%d.%m.%Y ob %H:%M"))
     print(f"Končano! Shranjenih {len(filmi)} filmov.")
 
 if __name__ == "__main__":
