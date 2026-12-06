@@ -2,7 +2,8 @@ name: Posodobi T-2 filme
 
 on:
   schedule:
-    - cron: '0 5 * * *'
+    - cron: '0 6 * * *'     # 1x zjutraj ob 07:00 CET: polni zajem sporeda + prevajanje
+    - cron: '*/30 * * * *'  # vsakih 30 minut: samo dopolnjevanje prevodov
   workflow_dispatch:
 
 permissions:
@@ -23,12 +24,13 @@ jobs:
       - name: Zaženi skripto za zajem sporeda
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CRON_URNIK: ${{ github.event.schedule }}
         run: |
           python zajemi_spored.py
 
       - name: Shrani posodobljen filmi.json in predpomnilnik na GitHub
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add filmi.json prevodi_cache.json
           git diff --staged --quiet || (git commit -m "Posodobi filmi.json" && git pull --rebase --autostash origin main && git push)
