@@ -2,8 +2,8 @@ name: Posodobi T-2 filme
 
 on:
   schedule:
-    - cron: '0 6 * * *'     # 1x zjutraj ob 07:00 CET: polni zajem sporeda + prevajanje
-    - cron: '*/30 * * * *'  # vsakih 30 minut: samo dopolnjevanje prevodov
+    - cron: '0 6 * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
