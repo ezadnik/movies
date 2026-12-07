@@ -11,7 +11,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Longfellow Deeds ima picerijo v majhnem mestu. Živi čudovito življenje, dokler ne izve novice: daljni sorodnik mu je zapustil dediščino v višku 40 milijard dolarjev."
+      "opis": "Longfellow Deeds ima picerijo v majhnem mestu. Živi čudovito življenje, dokler ne izve novice: daljni sorodnik mu je zapustil dediščino v višini 40 milijard dolarjev."
     },
     {
       "kanal": "HBO 2",
@@ -149,25 +149,26 @@
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Badnjak U Zemlji Čudesa",
+      "naslov": "Božič v deželi čudes",
       "datum": "2026-12-06",
       "ura": "19:31",
       "trajanje": 81,
       "zanri": [
-        "Pustolovščina"
+        "Pustolovščina",
+        "Družinski"
       ],
-      "opis": "Kad Sveti Nick na Badnjak primi zakašnjelo pismo od Princeze Srca, kreće u Zemlju Čudesa kako bi joj dostavio dar."
+      "opis": "Ko Božiček na božični večer prejme zapoznelo pismo princese Srca, se odpravi v deželo čudes, da bi ji dostavil darilo."
     },
     {
       "kanal": "Diva",
-      "naslov": "Sama Na Božić",
+      "naslov": "Sama za božič",
       "datum": "2026-12-06",
       "ura": "20:00",
       "trajanje": 115,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Nell je odlučna uživati u božićnom tjednu bez obzira na sve. Njezin susjed Cooper odlučuje je uzeti pod svoje, no sažaljenje nije dobrodošao dar!"
+      "opis": "Nell je odločena, da bo uživala v božičnem tednu ne glede na vse. Njen sosed Cooper se jo odloči vzeti pod svoje okrilje, vendar usmiljenje ni dobrodošlo darilo!"
     },
     {
       "kanal": "STAR Life",
@@ -176,20 +177,21 @@
       "ura": "20:00",
       "trajanje": 105,
       "zanri": [
-        "ZF & Fantazija"
+        "ZF & Fantazija",
+        "Pustolovščina"
       ],
-      "opis": "U svijetu robota mladi i idealistički izumitelj putuje u veliki grad da se pridruži tvrtci koja ga nadahnjuje. Međutim, ubrzo će shvatiti da se suprotstavlja zlokobnom rukovodstvu tvrtke."
+      "opis": "V svetu robotov se mlad in idealističen izumitelj odpravi v veliko mesto, da bi se pridružil podjetju, ki ga navdihuje. Vendar pa kmalu ugotovi, da se bori proti zloveočemu vodstvu podjetja."
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Lovac Na Glave",
+      "naslov": "Lov na glave",
       "datum": "2026-12-06",
       "ura": "20:00",
       "trajanje": 140,
       "zanri": [
-        "Drama"
+        "Akcija"
       ],
-      "opis": "Lovac na glave Milo Boyd dobije nimalo lak zadatak. Mora pronaći svoju bivšu suprugu Nicole te ju privesti pred lice pravde."
+      "opis": "Lovilec glav Milo Boyd dobi precej težko nalogo. Najti mora svojo bivšo ženo Nicole in jo privesti pred roko pravice."
     },
     {
       "kanal": "Cinemax",
@@ -892,14 +894,15 @@
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Badnjak U Zemlji Čudesa",
+      "naslov": "Božič v deželi čudes",
       "datum": "2026-12-07",
       "ura": "09:50",
       "trajanje": 81,
       "zanri": [
-        "Pustolovščina"
+        "Pustolovščina",
+        "Družinski"
       ],
-      "opis": "Kad Sveti Nick na Badnjak primi zakašnjelo pismo od Princeze Srca, kreće u Zemlju Čudesa kako bi joj dostavio dar."
+      "opis": "Ko Božiček na božični večer prejme zapoznelo pismo princese Srca, se odpravi v deželo čudes, da bi ji dostavil darilo."
     },
     {
       "kanal": "HBO 3",
@@ -3004,14 +3007,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Sama Na Božić",
+      "naslov": "Sama za božič",
       "datum": "2026-12-09",
       "ura": "02:00",
       "trajanje": 85,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Nell je odlučna uživati u božićnom tjednu bez obzira na sve. Njezin susjed Cooper odlučuje je uzeti pod svoje, no sažaljenje nije dobrodošao dar!"
+      "opis": "Nell je odločena, da bo uživala v božičnem tednu ne glede na vse. Njen sosed Cooper se jo odloči vzeti pod svoje okrilje, vendar usmiljenje ni dobrodošlo darilo!"
     },
     {
       "kanal": "HBO 2",
