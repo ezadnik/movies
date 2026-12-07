@@ -17,10 +17,9 @@ EPG_VIRI = [
 IZHODNA_DATOTEKA = "./filmi.json"
 CACHE_DATOTEKA = "./prevodi_cache.json"
 
-VELIKOST_PAKETA = 1
-PREMOR_MED_PAKETI = 8
-MAX_NOVIH_NA_ZAGON = 12
-MAX_ZAPOREDNIH_NAPAK = 2
+VELIKOST_PAKETA = 5
+PREMOR_MED_PAKETI = 2
+MAX_ZAPOREDNIH_NAPAK = 4
 
 KANALI_ZEMLJEVID = {
     "TV SLO 1": ["tv slo 1", "slo 1", "slovenija 1", "tv slovenija 1"],
@@ -310,8 +309,8 @@ def uporabi_prevode(filmi, cache):
     prevedenih_stevec = 0
 
     if api_key and za_prevod:
-        omejeni_seznam = za_prevod[:MAX_NOVIH_NA_ZAGON]
-        print(f"Neprevedenih filmov: {len(za_prevod)}. V tem zagonu prevajam največ {len(omejeni_seznam)}...")
+        omejeni_seznam = za_prevod
+        print(f"Neprevedenih filmov: {len(za_prevod)}. Prevajam vse v paketih po največ {VELIKOST_PAKETA}...")
         izbrani_model = None
         zaporedne_napake = 0
 
