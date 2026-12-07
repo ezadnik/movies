@@ -2418,5 +2418,305 @@
   "26e563d7193a0fee53fa37ae1968f9f501d88416137ec1a1bba0a8ad74658fbb": {
     "naslov": "Vrabec v kaminu",
     "opis": "Velike značajske razlike med sestrama Karen in Jule postanejo očitne, ko se njune družine zberejo na rojstnodnevni zabavi."
+  },
+  "930232cc09f90abe78ac6e1ee20344ddd308131beb587639ee3fad6b16ee6603": {
+    "naslov": "Za Adamovo dobro",
+    "opis": "Po sodnem nalogu so štiriletnega Adama hospitalizirali zaradi podhranjenosti. Kljub omejitvi obiskov Adamova mati ne želi oditi od njega..."
+  },
+  "87c5ec2f076e54690f3884b75bf7418eac0138614940a4e6f8a45cc629462da2": {
+    "naslov": "Za Adamovo dobro",
+    "opis": "Po sodnem nalogu so štiriletnega Adama hospitalizirali zaradi podhranjenosti. Kljub omejitvi obiskov Adamova mati ne želi oditi od njega..."
+  },
+  "1a02a6f8677922d25261dc2ad6198e2f4e822c58fc2b1daa770e38987cd6e37d": {
+    "naslov": "Angry Birds Film 2",
+    "opis": "Največja sovražnika, jezne ptice in zeleni prašički, se vračajo v nadaljevanju kultne animirane uspešnice."
+  },
+  "edc621d0a55eaf743c700ec789cc0eda38faf19ff6eaba52572936e600ddb46d": {
+    "naslov": "Angry Birds Film 2",
+    "opis": "Največja sovražnika, jezne ptice in zeleni prašički, se vračajo v nadaljevanju kultne animirane uspešnice."
+  },
+  "cf2e86679d91ed08bff9ae99dee16729680afbf36f1dc13adbcde377bc4758e4": {
+    "naslov": "Slutnja",
+    "opis": "Življenje Linde Hanson se iz temeljev zamaje, ko prejme novico o smrti svojega moža Jima. Naslednji dan se Linda zbudi in ugotovi, da je kljub vsemu živ."
+  },
+  "dc90e83b05dffcf6b0c817cd52af55feda685e05a4143c28dbf74042944f2e6b": {
+    "naslov": "Slutnja",
+    "opis": "Življenje Linde Hanson se iz temeljev zamaje, ko prejme novico o smrti svojega moža Jima. Naslednji dan se Linda zbudi in ugotovi, da je kljub vsemu živ."
+  },
+  "1b502fc714b6cb6410675418cf21231d74014aec461ce125220f79c8e5c4c43b": {
+    "naslov": "Omrežje",
+    "opis": "Neke noči leta 2003 se harvardski študent in računalniški genij Mark Zuckerberg vsede za računalnik in začne delati na novi ideji."
+  },
+  "547e7f393666a71ad7d9d5e2bd88d239303836a7023bf06b5f6c00e973e264c7": {
+    "naslov": "Omrežje",
+    "opis": "Neke noči leta 2003 se harvardski študent in računalniški genij Mark Zuckerberg vsede za računalnik in začne delati na novi ideji."
+  },
+  "4793caeb0b5929c1e5191b2d35fd518e9a061e701716185f0a98839b0a95a191": {
+    "naslov": "Reševalno posestvo",
+    "opis": "Zlata priložnost. Družina Raney preureja star hlev v komercialno ribiško kuhinjo. A ko mora Marty v karanteno, Matt in Misty odkrijeta zlato."
+  },
+  "f57133704dcc3c2e34eebde0a8fc34655e902665591ccc0b86e95e354e259fe1": {
+    "naslov": "Reševalna kmetija",
+    "opis": "Ujeta v blatu. Misty in Matt se sama znajdeta v odločilni reševalni akciji za lastnike kmetije na Aljaski, ki so zboleli zaradi umazane vode in so ujeti v razpadajoči koči."
+  },
+  "cd863c070b23850aafd820457da6c0498dd4b06955b2a53d3725eb48e7b8960e": {
+    "naslov": "Luči slora",
+    "opis": "Film temelji na resnični zgodbi o revnem teksaškem mestu Odessa, ameriškem nogometu in srednješolski ekipi, ki se junaško bori za zmago."
+  },
+  "975dba04a976f052ff14d490c7d37e4dbd3f145ba58415d636d0f5cca2429781": {
+    "naslov": "Luči slora",
+    "opis": "Film temelji na resnični zgodbi o revnem teksaškem mestu Odessa, ameriškem nogometu in srednješolski ekipi, ki se junaško bori za zmago."
+  },
+  "9a3c56bd8300d379273964ddb2848962f40c1ef98d13abb9b0875ab7e97f7e51": {
+    "naslov": "Za prste polizati",
+    "opis": "Najboljša prijatelja Ona in Saulė, ki delata v pusti menzi, se pridružita kulinaričnemu tekmovanju, ko jima nova ljubezenska zveza grozi, da ju bo ločila."
+  },
+  "2090ba9c03dace9360b6e973d2ade42f902d07ef11a054dfd8ea1c6679a9c533": {
+    "naslov": "Za prste polizati",
+    "opis": "Najboljša prijatelja Ona in Saulė, ki delata v pusti menzi, se pridružita kulinaričnemu tekmovanju, ko jima nova ljubezenska zveza grozi, da ju bo ločila."
+  },
+  "c3ff8854be9ffd141e6b7ac9d2bcbaffec0e542957675373aeca38c009cf57c7": {
+    "naslov": "Glavca in dolgajc",
+    "opis": "Nezdružljiva newyorška detektiva dobita priložnost, da se izkažeta kot najboljša mestna policista, ki ju idolizirata – vendar stvari ne potekajo povsem po načrtu."
+  },
+  "8d3f5daa5d5ff7dedfc6f0b1a7cd3875031ef132b33d6e2e3cace9877a3eb843": {
+    "naslov": "Glavca in dolgajc",
+    "opis": "Nezdružljiva newyorška detektiva dobita priložnost, da se izkažeta kot najboljša mestna policista, ki ju idolizirata – vendar stvari ne potekajo povsem po načrtu."
+  },
+  "6417fe75d7d52e3888ab464a1d28c3950f9b95fe8d091c4aa1796692cfc36867": {
+    "naslov": "Jumanji: Dobrodošli v džungli",
+    "opis": "Štirje najstniki odkrijejo skrivnostno videoigro iz 90. let prejšnjega stoletja in ko jo poskusijo igrati, jih posrka v virtualno džunglo."
+  },
+  "ffbce6c8c1476b8db9fe027bed7881cda47c59c95fa01f95aa7b98cd36f86252": {
+    "naslov": "Jumanji: Dobrodošli v džungli",
+    "opis": "Štirje najstniki odkrijejo skrivnostno videoigro iz 90. let prejšnjega stoletja in ko jo poskusijo igrati, jih posrka v virtualno džunglo."
+  },
+  "a7bab15af73ced00fc73e9317a4072fd343418ae38d9da05f7f2549857f20c7e": {
+    "naslov": "Normalno",
+    "opis": "Po neuspešnem ropu banke začasni šerif v majhnem mestu v Minnesoti odkrije zaroto, v katero je vpleten mednarodni kriminalni sindikat."
+  },
+  "317b32c143692b9939c197f6a5df54f9698df9a4882fe8bf19608968662be4fa": {
+    "naslov": "Normalno",
+    "opis": "Po neuspešnem ropu banke začasni šerif v majhnem mestu v Minnesoti odkrije zaroto, v katero je vpleten mednarodni kriminalni sindikat."
+  },
+  "b8ed9b279e363fafe88f43c09c39747717640362707584a0bdeb099e917f7aea": {
+    "naslov": "Troje",
+    "opis": "Ko se osamljeni homoseksualni glasbenik zaplete v romantično razmerje s poročenim parom, se življenja trojice spremenijo na mnogo nepričakovanih načinov."
+  },
+  "bf339f67933150fb9acb7f38260c5ba55eb9c2a8d2f54c9bee4c8d4d5fcc6a91": {
+    "naslov": "Troje",
+    "opis": "Ko se osamljeni homoseksualni glasbenik zaplete v romantično razmerje s poročenim parom, se življenja trojice spremenijo na mnogo nepričakovanih načinov."
+  },
+  "5f411af226038a2cb58873aa5c7dfc710b7d43fbd2b380fd3154f0938f7b88cf": {
+    "naslov": "Lahko te poljubim, Larry",
+    "opis": "Brooklynčana, ki sta gasilca, se pretvarjata, da sta istospolno usmerjena, da bi se poročila in s tem pridobila vse ugodnosti, ki jih imajo heteroseksualni pari."
+  },
+  "38415fa0744694f384d7ceb0c6f390d7709a3b530a2087116d05bd706ab9fa3e": {
+    "naslov": "Lahko te poljubim, Larry",
+    "opis": "Brooklynčana, ki sta gasilca, se pretvarjata, da sta istospolno usmerjena, da bi se poročila in s tem pridobila vse ugodnosti, ki jih imajo heteroseksualni pari."
+  },
+  "87e8aa59813d467c3624e7b6d6fc27550d94c5328375c9ab6622ef325762c81b": {
+    "naslov": "Božič v Londonu",
+    "opis": "Ameriški arhitekt v Londonu najame strokovnjakinjo za nakup popolnega božičnega darila za svoje dekle, s čimer ustvarita prijateljsko in praznično čarovnijo."
+  },
+  "2611c1764731d95b285914a8d23413399f90a19685539c00c8deae1a0ec09776": {
+    "naslov": "Božič v Londonu",
+    "opis": "Ameriški arhitekt v Londonu najame strokovnjakinjo za nakup popolnega božičnega darila za svoje dekle, s čimer ustvarita prijateljsko in praznično čarovnijo."
+  },
+  "ecca4b0200862197f4ebc5d1eb27f1689d074b1b22294f33619341873a7ef4ab": {
+    "naslov": "Severnjak",
+    "opis": "Epski triler Roberta Eggersa o maščevanju, ki raziskuje, kako daleč je vikinški princ pripravljen iti v iskanju pravice za svojega umorjenega očeta."
+  },
+  "11d8e8034b4f4556b4774b2525ae71906ce49b2c67b6b60ed2d23371023a0854": {
+    "naslov": "Severnjak",
+    "opis": "Epski triler Roberta Eggersa o maščevanju, ki raziskuje, kako daleč je vikinški princ pripravljen iti v iskanju pravice za svojega umorjenega očeta."
+  },
+  "fbf4242b9a050231ae8ac23757b9493be4aa7ff4181607dcb404b79ddcf89924": {
+    "naslov": "Srce je mišica",
+    "opis": "Ryanov mlajši sin izgine na družabnem žaru. Ryanov nasilen odziv na ta grozljiv dogodek sproži verižni odziv in razkrije skrivnosti iz preteklosti."
+  },
+  "41edf72582f91e9044032314cb4c1fa9f1c2b77608a64222e3b462a1ee60a6c9": {
+    "naslov": "Srce je mišica",
+    "opis": "Ryanov mlajši sin izgine na družabnem žaru. Ryanov nasilen odziv na ta grozljiv dogodek sproži verižni odziv in razkrije skrivnosti iz preteklosti."
+  },
+  "80450085b5a49c874874ef628619671b3f5c24e069cb7da4d489bb8f9e3f8b88": {
+    "naslov": "Kdo je Eva?",
+    "opis": "Kdo je Eva? Evo so kot dojenček zapustili na božični dan. Ko zaradi skrivnosti ne more nadaljevati svojega življenja, njen fant najame zasebnega detektiva, da bi našel njene starše."
+  },
+  "253970c25937f7d1618cc2c59b1d0f9e32aaf4cf410ed7f9f3f3a04d142ebab6": {
+    "naslov": "Kdo je Eva?",
+    "opis": "Kdo je Eva? Evo so kot dojenček zapustili na božični dan. Ko zaradi skrivnosti ne more nadaljevati svojega življenja, njen fant najame zasebnega detektiva, da bi našel njene starše."
+  },
+  "28be9c52ee4ac2deef662938e4676863495b6b69342aac9c76f34595a0e0de10": {
+    "naslov": "Požari",
+    "opis": "Življenje vulkanologinje Anne Arnardóttir se začne podirati, ko potresi napovedujejo novo vulkansko dobo, ki ogroža Reykjavik."
+  },
+  "ccbbda499a6b04b8f30bced68d52f45838386c5bb2fd18cf00259daed9048ca4": {
+    "naslov": "Požari",
+    "opis": "Življenje vulkanologinje Anne Arnardóttir se začne podirati, ko potresi napovedujejo novo vulkansko dobo, ki ogroža Reykjavik."
+  },
+  "2bb84fa6e558d4b2e0d515e7c3e6cc9422db851600a5ff1c21c21af489043a4c": {
+    "naslov": "Predbožični rop",
+    "opis": "Ko dvanajstletni Mikey in njegov sanavi brat najdeta dva zelo različna Božička, se morata odločiti, kateri božični duh bosta sprejela."
+  },
+  "fdf7d3473c28c8f598872cbb3253b95a4ef65740f408c36cdb36d16e361774b0": {
+    "naslov": "Predbožični rop",
+    "opis": "Ko dvanajstletni Mikey in njegov sanavi brat najdeta dva zelo različna Božička, se morata odločiti, kateri božični duh bosta sprejela."
+  },
+  "e4882f702f09842eca0591b9e34cdbff70003f69c1392e5cfb5026e9b1c72147": {
+    "naslov": "Božanska Sarah Bernhardt",
+    "opis": "Biografski film o Sari Bernhardt, katere dramatične predstave in drzen značaj sta podrla družbene norme ter ji prinesla vzdevek \"Božanska\"."
+  },
+  "db50e5eaeb182d1cbfbe309bb6870dcdf3fd3251dd7acd918bf4d09aa8ebfdbe": {
+    "naslov": "Božanska Sarah Bernhardt",
+    "opis": "Biografski film o Sari Bernhardt, katere dramatične predstave in drzen značaj sta podrla družbene norme ter ji prinesla vzdevek \"Božanska\"."
+  },
+  "e4ec465b2b5dbec84736008e3aa18b0b9b33453bbb752197bee89ac61da8faab": {
+    "naslov": "Bohemian Rhapsody",
+    "opis": "Z izjemnimi vokalnimi sposobnostmi Freddie Mercury in njegova skupina Queen dosežeta izjemno slavo. A sredi uspeha se mora Freddie spopasti z lastnim egom, spolnostjo in smrtonosno boleznijo."
+  },
+  "a10b62f0e70729c1aa831ffe53d84a0a66164c175ba8ec2636b1020b84b77c7b": {
+    "naslov": "Bohemian Rhapsody",
+    "opis": "Z izjemnimi vokalnimi sposobnostmi Freddie Mercury in njegova skupina Queen dosežeta izjemno slavo. A sredi uspeha se mora Freddie spopasti z lastnim egom, spolnostjo in smrtonosno boleznijo."
+  },
+  "612825019c7d4714496c246581fb29d66512d907bc88863b5734b9739b1455ae": {
+    "naslov": "Reševalna kmetija",
+    "opis": "Ujeta v blatu. Misty in Matt se sama znajdeta v odločilni reševalni akciji za lastnike kmetije na Aljaski, ki so zboleli zaradi umazane vode in so ujeti v razpadajoči koči."
+  },
+  "98052c1831a17c9d854e07f5bc99f90d43ef6b069af54f658a78bc7cceb916de": {
+    "naslov": "Slana pot",
+    "opis": "Zgodba, navdihnjena z resničnimi dogodki, o zreli ljubezni, ki prestane največje življenjske preizkušnje in nas opominja, da mir najdemo, če hodimo skupaj."
+  },
+  "c80d3926d0ce1e3b804c5420c38655ed886f49d8dc97ad995228bb6c6bb7f744": {
+    "naslov": "Slana pot",
+    "opis": "Zgodba, navdihnjena z resničnimi dogodki, o zreli ljubezni, ki prestane največje življenjske preizkušnje in nas opominja, da mir najdemo, če hodimo skupaj."
+  },
+  "1097da71a62043fd0153ab4a92590153c1d46a4e9f49eba6b1ec2c9cb387d9c7": {
+    "naslov": "Hotel Transilvanija",
+    "opis": "Drakula, ki vodi razkošno letovišče daleč od človeškega sveta, postane preveč zaščitniški, potem ko mladenič odkrije letovišče in se zaljubi v njegovo najstniško hčer."
+  },
+  "ac3d2e2f5e18c6aa06066373b5f1439df30e4bfea029de8591404c314b2c9dbe": {
+    "naslov": "Hotel Transilvanija",
+    "opis": "Drakula, ki vodi razkošno letovišče daleč od človeškega sveta, postane preveč zaščitniški, potem ko mladenič odkrije letovišče in se zaljubi v njegovo najstniško hčer."
+  },
+  "442f132fb63cc4c636b99737dfb7b4b4f344a429915d702b97492ba11d670694": {
+    "naslov": "Sve o fantu",
+    "opis": "Deček uči ciničnega, nezrelega mladeniča, kako se vede odrasel človek."
+  },
+  "40f9346bba3342085a69d757ad995b0d4f6d1a6c0b9e8e93b1acc49420bc0a21": {
+    "naslov": "Sve o fantu",
+    "opis": "Deček uči ciničnega, nezrelega mladeniča, kako se vede odrasel človek."
+  },
+  "6a829ea771a2ae8a6bfead819c334861410fc1b0ac8e4a9d4142fb859981ecd3": {
+    "naslov": "Tovarna sanj",
+    "opis": "Minjino življenje se postaviti na glavo, ko se v njen dom preselita očetova zaročenka Helena in njena hči Jenny. Njena nova polsestra je neznosna, zato je Minna zelo nesrečna."
+  },
+  "9531c88d1260eb0efa50d22c0199a96e7b4e1926033e8bc2f861146076d4f0f8": {
+    "naslov": "Tovarna sanj",
+    "opis": "Minjino življenje se postaviti na glavo, ko se v njen dom preselita očetova zaročenka Helena in njena hči Jenny. Njena nova polsestra je neznosna, zato je Minna zelo nesrečna."
+  },
+  "846dbb76b127074e3a29ae9cd5563f6c97c9d3a4caf28aaa3243c8f0675b7188": {
+    "naslov": "Božič s tesarjem",
+    "opis": "Andrea, avtorica romantičnih fantazijskih romanov, odide med prazniki v družinsko podeželsko hišo, deloma tudi zato, da bi ušla besnim oboževalcem."
+  },
+  "0c02b326c4e149da8460457c1977dc6ac52d6db3f9c48747549950b588905535": {
+    "naslov": "Božič s tesarjem",
+    "opis": "Andrea, avtorica romantičnih fantazijskih romanov, odide med prazniki v družinsko podeželsko hišo, deloma tudi zato, da bi ušla besnim oboževalcem."
+  },
+  "c65a43a2fe0ad1b72871c1c1481dc53c29b683d1b703a5abcb710b4958e00497": {
+    "naslov": "Oblačno z mesnimi kroglicami 2",
+    "opis": "Film prinaša novo zgodbo o mladem znanstveniku Flintu, ki meni, da je z uničenjem stroja rešil svet."
+  },
+  "f53ab7060e54c78ae4cc7624c53cf844fd7fbed433ce847a76b7c34d5bbbdc46": {
+    "naslov": "Oblačno z mesnimi kroglicami 2",
+    "opis": "Film prinaša novo zgodbo o mladem znanstveniku Flintu, ki meni, da je z uničenjem stroja rešil svet."
+  },
+  "99a0a9e34e3550bcede362bd62428dc555b64a0dc1cbe09ba4ef18f64d2b42d9": {
+    "naslov": "Svetloba med oceanoma",
+    "opis": "Po več spontanih splavih Isabel in njen mož Tom, ki dela kot svetilničar, v čolnu najta dojenčka. Odločita se, da najdbe ne bosta prijavila in bosta otroka vzgojila kot svoja."
+  },
+  "dd53f66fbf91d3addfee733740fe05efb2ca8948e3e4fc64c6b4f5854bb0548b": {
+    "naslov": "Svetloba med oceanoma",
+    "opis": "Po več spontanih splavih Isabel in njen mož Tom, ki dela kot svetilničar, v čolnu najta dojenčka. Odločita se, da najdbe ne bosta prijavila in bosta otroka vzgojila kot svoja."
+  },
+  "e217b8d26c81bdad972ac40b35caa565a9c9025b4562aded884ffb081bcdc673": {
+    "naslov": "Mirno življenje",
+    "opis": "Ruska begunska družina na Švedskem se spoprijema s traumo, potem ko njihova najmlajša hči pade v nepojasnjeno komo, ko jim zavrnejo prošnjo za azil."
+  },
+  "45a19eb0aeaafc2ef52768b26e87c514a520cbfa8f206581152e3c9955a25702": {
+    "naslov": "Mirno življenje",
+    "opis": "Ruska begunska družina na Švedskem se spoprijema s traumo, potem ko njihova najmlajša hči pade v nepojasnjeno komo, ko jim zavrnejo prošnjo za azil."
+  },
+  "e42428cf5d7a5926dca4afba863df8025323b9ff592d3f2f6fd11b00a55c40cb": {
+    "naslov": "V oblakih",
+    "opis": "Ryan Bingham uživa v gibanju. Njegovo delo je potovanje po državi in deljenje odpovedi zaposlenim, vendar bi ta življenjski slog lahko ogrozila prisotnost potencialne ljubezni in nova sodelavka."
+  },
+  "02e40452412fbe884f7e9a13d730645b4330348b754da3eb5035c928ac46d933": {
+    "naslov": "V oblakih",
+    "opis": "Ryan Bingham uživa v gibanju. Njegovo delo je potovanje po državi in deljenje odpovedi zaposlenim, vendar bi ta življenjski slog lahko ogrozila prisotnost potencialne ljubezni in nova sodelavka."
+  },
+  "34ed7c0e79f538de46d1c71d6035f719dd2b6995616b783a0a855b445ccaa2c1": {
+    "naslov": "Zalomilo se",
+    "opis": "Pravijo, da se nasprotja privlačijo, kar se je za Bena in Alison izkazalo za resnično, vsaj za eno večer."
+  },
+  "556927180cc1c589433ada0aea3b747e4e119e5d7250a64b2514848e8aa6a483": {
+    "naslov": "Zalomilo se",
+    "opis": "Pravijo, da se nasprotja privlačijo, kar se je za Bena in Alison izkazalo za resnično, vsaj za eno večer."
+  },
+  "3a084bd54fb31b266e9e60a1109d3fa8e2ea2a527da3c1cbd52a54269fea5ca0": {
+    "naslov": "Ne govori zlo",
+    "opis": "Ameriška družina obišče britansko družino, ki jo je spoznala na počitnicah. Idiličen vikend se podre, medtem ko gostje poskušajo ostati vljudni."
+  },
+  "be6c59447a3a5f97949c806d3e273cf78fe33e4a97b513c1210895d11c438258": {
+    "naslov": "Ne govori zlo",
+    "opis": "Ameriška družina obišče britansko družino, ki jo je spoznala na počitnicah. Idiličen vikend se podre, medtem ko gostje poskušajo ostati vljudni."
+  },
+  "2a780921bbf32c87d77b79e15bef4c88336fb497a1e7970f106414dee60a7e79": {
+    "naslov": "Pesnik",
+    "opis": "Zastareli in nepredvidljivi pesnik najde smisel v mentorstvu nadarjene najstnice. Vendar njen vstop v pesniški svet morda ni prava pot."
+  },
+  "5e74790bda8de5774e6ce7bc995ff2b3293a421aba32714ff8348c5da1db7f5d": {
+    "naslov": "Pesnik",
+    "opis": "Zastareli in nepredvidljivi pesnik najde smisel v mentorstvu nadarjene najstnice. Vendar njen vstop v pesniški svet morda ni prava pot."
+  },
+  "fabf7dde87dbd8be4faee0494b47cade80873f330b535f08dc05911307e61d89": {
+    "naslov": "Veza brez obveznosti",
+    "opis": "Jake (Jason Sudeikis) in Lainey (Alison Brie) sta drug z drugim izgubila nedolžnost na kolidžu. Ko ju usoda po 20 letih ponovno združi v New Yorku, ugotovita, da sta oba postala serijska prešuštnika."
+  },
+  "0a0052065f6a93b9b715fffe0e48e1aa7f790f2e3ea3fed5557e0b9b164b921a": {
+    "naslov": "Veza brez obveznosti",
+    "opis": "Jake (Jason Sudeikis) in Lainey (Alison Brie) sta drug z drugim izgubila nedolžnost na kolidžu. Ko ju usoda po 20 letih ponovno združi v New Yorku, ugotovita, da sta oba postala serijska prešuštnika."
+  },
+  "9677f411be5aaed36da0b468ce86be131d854f85e67046c80ff02eec6bff848b": {
+    "naslov": "Nihče me ne mara",
+    "opis": "Ko Sara (29) spozna galantnega in šarmantnega Martina, končno doživi ljubezen, o kateri je le sanjarila. Toda Martin skriva globoko skrivnost."
+  },
+  "43d6b833de5fc34c19987acc45b71927f14cf089e9f909d25e861bf6631c1aa2": {
+    "naslov": "Nihče me ne mara",
+    "opis": "Ko Sara (29) spozna galantnega in šarmantnega Martina, končno doživi ljubezen, o kateri je le sanjarila. Toda Martin skriva globoko skrivnost."
+  },
+  "219fcca7d3de3372eb97ac64d76b711d17df58c0cd5f4952164351e11f1098ee": {
+    "naslov": "Boter",
+    "opis": "Starejši vodja mafijske družine predaja nadzor nad svojim tajnim imperijem nevoljnemu sinu."
+  },
+  "38bc74489a73692697db20ee50431557d2829c8a615db97866bf2ea0f48693b0": {
+    "naslov": "Boter",
+    "opis": "Starejši vodja mafijske družine predaja nadzor nad svojim tajnim imperijem nevoljnemu sinu."
+  },
+  "f85e6b47c27622a404006d31ed1b230c70130c0277387c4d242736e8898531da": {
+    "naslov": "28 tednov pozneje",
+    "opis": "Grozljivka – Dogajanje v nadaljevanju izjemno uspešnega filma \"28 dni pozneje\" je postavljeno šest mesecev po tem, ko je virus stekline uničil Veliko Britanijo."
+  },
+  "424e6d97c27c8b2512d4714dce463577822a09623a2a9b71a8ca566848ff590f": {
+    "naslov": "28 tednov pozneje",
+    "opis": "Grozljivka – Dogajanje v nadaljevanju izjemno uspešnega filma \"28 dni pozneje\" je postavljeno šest mesecev po tem, ko je virus stekline uničil Veliko Britanijo."
+  },
+  "e2dc33ed4e374f11cfc072bb1ca1d06d4b52440c2334d9c7f10a8feeba33bd99": {
+    "naslov": "Assassin's Creed",
+    "opis": "Zgodba o moškem, ki se znajde sredi starodavnega boja med dvema mogočnima bratovščinama."
+  },
+  "c60cfbb611e9737e0f60ca7bf894a8ac70dec216a59b41514eeca9baf7bf59bd": {
+    "naslov": "Assassin's Creed",
+    "opis": "Zgodba o moškem, ki se znajde sredi starodavnega boja med dvema mogočnima bratovščinama."
   }
 }
