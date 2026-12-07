@@ -200,42 +200,42 @@
       "ura": "20:01",
       "trajanje": 100,
       "zanri": [
-        "Drama"
+        "Akcija"
       ],
-      "opis": "Pred umirovljenom boksačkom legendom novi je izazov. Usprkos tome što je u odmakloj dobi, Rocky zdušno prihvaća egzibicijski meč s aktualnim svjetskim prvakom Masonom Dixonom."
+      "opis": "Pred upokojeno boksarsko legendo je nov izziv. Kljub zrelim letom se Rocky z navdušenjem poda v ekshibicijski dvoboj z aktualnim svetovnim prvakom Masonom Dixonom."
     },
     {
       "kanal": "HBO",
-      "naslov": "Kad Bih Imala Noge, Nabila Bih Te",
+      "naslov": "Če bi imela noge, bi te brcnila",
       "datum": "2026-12-06",
       "ura": "20:01",
       "trajanje": 112,
       "zanri": [
         "Drama"
       ],
-      "opis": "Dok joj se život raspada, Linda (Rose Byrne) pokušava se nositi s nizom izazova: tajanstvenom bolešću svog djeteta, odsutnim suprugom, nestankom jedne osobe te sve neprijateljskijim odnosom sa..."
+      "opis": "Medtem ko se ji življenje podira, se Linda (Rose Byrne) poskuša spopasti s številnimi izzivi: skrivnostno boleznijo svojega otroka, odsotnim možem, izginotjem neke osebe in vse bolj sovražnim odnosom z..."
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Zohan Je Zakon",
+      "naslov": "Zohan je zakon",
       "datum": "2026-12-06",
       "ura": "20:05",
       "trajanje": 115,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Zohan je zakon!. Izraelski vojnik specijalnih snaga lažira svoju smrt da bi se mogao pojaviti kao frizer u New Yorku."
+      "opis": "Izraelski vojak specialnih enot zaigra svojo smrt, da bi lahko postal frizer v New Yorku."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Leptir",
+      "naslov": "Metulj",
       "datum": "2026-12-06",
       "ura": "20:20",
       "trajanje": 140,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Hey you bastards I'm still here – legendarna je rečenica iz filma Papillon iz 1973. godine."
+      "opis": "\"Hej, prasci, še vedno sem tukaj\" – to je legendarni stavek iz filma Metulj iz leta 1973."
     },
     {
       "kanal": "Cinemax 2",
@@ -246,30 +246,30 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Čileanska studentica uključuje se u feministički pokret na svom sveučilištu. Ubrzo postaje ključna figura tog pokreta."
+      "opis": "Čilenska študentka se vključi v feministično gibanje na svoji univerzi. Kmalu postane ključna osebnost tega gibanja."
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Tata Je Glavni",
+      "naslov": "Oče je glavni",
       "datum": "2026-12-06",
       "ura": "20:52",
       "trajanje": 97,
       "zanri": [
-        "Pustolovščina"
+        "Komedija",
+        "Kriminalka"
       ],
-      "opis": "Komičar Nate Bargatze glumi oca koji na urnebesan način pokušava spriječiti raspad svoje obitelji."
+      "opis": "Komedijant Nate Bargatze upodablja očeta, ki na zabaven način poskuša preprečiti propad svoje družine."
     },
     {
       "kanal": "STAR Channel",
-      "naslov": "Zločesti Dečki",
+      "naslov": "Zločesti dečki",
       "datum": "2026-12-06",
       "ura": "21:00",
       "trajanje": 140,
       "zanri": [
-        "Akcija",
         "Kriminalka"
       ],
-      "opis": "Dvojica modernih detektiva štite svjedokinju ubojstva dok istražuju slučaj nestalog heroina."
+      "opis": "Dva sodobna detektiva varujeta pričo umora, med preiskavo primera izginulega heroina."
     },
     {
       "kanal": "Cinemax",
@@ -278,20 +278,21 @@
       "ura": "21:41",
       "trajanje": 109,
       "zanri": [
-        "Pustolovščina"
+        "Drama",
+        "ZF & Fantazija"
       ],
-      "opis": "Kiborg je poslan iz budućnosti kako bi ubio mladu ženu kojoj je suđeno roditi sina – ključnu osobu za spas čovječanstva."
+      "opis": "Kiborg je poslan iz prihodnosti, da bi ubil mlado žensko, ki je namenjena roditi sina – ključno osebo za rešitev človeštva."
     },
     {
       "kanal": "HBO",
-      "naslov": "Ledena Cesta: Osveta",
+      "naslov": "Ledena cesta: Osveta",
       "datum": "2026-12-06",
       "ura": "21:53",
       "trajanje": 110,
       "zanri": [
         "Drama"
       ],
-      "opis": "Vozač kamiona na ledenoj cesti ispoštuje posljednju želju svog pokojnog brata te otputuje u Nepal kako bi rasuo njegov pepeo na Mt. Everestu."
+      "opis": "Voznik tovornika na ledeni cesti izpolni zadnjo željo svojega pokojnega brata in odpotuje v Nepal, da bi raztresel njegov pepel na Mount Everestu."
     },
     {
       "kanal": "Diva",
@@ -855,9 +856,9 @@
       "ura": "09:15",
       "trajanje": 105,
       "zanri": [
-        "Drama"
+        "Akcija"
       ],
-      "opis": "Pred umirovljenom boksačkom legendom novi je izazov. Usprkos tome što je u odmakloj dobi, Rocky zdušno prihvaća egzibicijski meč s aktualnim svjetskim prvakom Masonom Dixonom."
+      "opis": "Pred upokojeno boksarsko legendo je nov izziv. Kljub zrelim letom se Rocky z navdušenjem poda v ekshibicijski dvoboj z aktualnim svetovnim prvakom Masonom Dixonom."
     },
     {
       "kanal": "Cinemax 2",
@@ -957,7 +958,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Čileanska studentica uključuje se u feministički pokret na svom sveučilištu. Ubrzo postaje ključna figura tog pokreta."
+      "opis": "Čilenska študentka se vključi v feministično gibanje na svoji univerzi. Kmalu postane ključna osebnost tega gibanja."
     },
     {
       "kanal": "STAR Life",
@@ -972,14 +973,15 @@
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Tata Je Glavni",
+      "naslov": "Oče je glavni",
       "datum": "2026-12-07",
       "ura": "11:11",
       "trajanje": 99,
       "zanri": [
-        "Pustolovščina"
+        "Komedija",
+        "Kriminalka"
       ],
-      "opis": "Komičar Nate Bargatze glumi oca koji na urnebesan način pokušava spriječiti raspad svoje obitelji."
+      "opis": "Komedijant Nate Bargatze upodablja očeta, ki na zabaven način poskuša preprečiti propad svoje družine."
     },
     {
       "kanal": "HBO",
@@ -2714,9 +2716,9 @@
       "ura": "20:00",
       "trajanje": 100,
       "zanri": [
-        "Drama"
+        "Akcija"
       ],
-      "opis": "Pred umirovljenom boksačkom legendom novi je izazov. Usprkos tome što je u odmakloj dobi, Rocky zdušno prihvaća egzibicijski meč s aktualnim svjetskim prvakom Masonom Dixonom."
+      "opis": "Pred upokojeno boksarsko legendo je nov izziv. Kljub zrelim letom se Rocky z navdušenjem poda v ekshibicijski dvoboj z aktualnim svetovnim prvakom Masonom Dixonom."
     },
     {
       "kanal": "Diva",
