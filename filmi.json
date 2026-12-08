@@ -360,7 +360,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Sramežljiva najstnica Lucia je vzorna katoliškim vzgojeta, katere nedolžnost je na preizkušnji, ko njen cerkveni zbor odpotuje v osamljen samostan v severni Italiji."
+      "opis": "Sramežljiva najstnica Lucia je strogo katoliško vzgojena, njena nedolžnost pa je postavljena na preizkušnjo, ko njen cerkveni zbor odpotuje v osamljen samostan v severni Italiji."
     },
     {
       "kanal": "Diva",
@@ -371,7 +371,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Zdravnica in rezervna častnica spozna očarljivega majorja, medtem ko se sooča z zapuščino dedka, ki je padel v Italiji med drugo svetovno vojno."
+      "opis": "Zdravnica in rezervna častnica spozna očarljivega majorja, medtem ko raziskuje zapuščino svojega dedka, ki je padel v Italiji med drugo svetovno vojno."
     },
     {
       "kanal": "HBO 3",
@@ -382,7 +382,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Film kronološko spremlja zgodbo o Vandalih, namišljenem motoristovskem klubu, ki se skozi desetletja spremeni v bolj zloveščo tolpo."
+      "opis": "Film spremlja vzpon Vandals, izmišljenega motoristovskega kluba iz Srednjega zahoda, ki se skozi desetletje prelevi v nevarno in nasilno tolpo."
     },
     {
       "kanal": "HRT 2",
@@ -397,14 +397,16 @@
     },
     {
       "kanal": "HBO",
-      "naslov": "Kotiček tišine: Dan prvi",
+      "naslov": "Tiho mesto: Dan prvi",
       "datum": "2026-12-08",
       "ura": "00:27",
       "trajanje": 98,
       "zanri": [
+        "Akcija",
+        "Grozljivka",
         "Pustolovščina"
       ],
-      "opis": "Mlada ženska mora ostati tiho, če želi preživeti, ko se poda na nevarno potovanje skozi nenadoma utihnuli New York."
+      "opis": "Mlada ženska mora ostati popolnoma tiho, če želi preživeti, medtem ko se poda na grozljivo potovanje skozi ulice New Yorka, ki so jih napadli bitja z izjemnim sluhom."
     },
     {
       "kanal": "Cinemax",
@@ -929,7 +931,7 @@
       "zanri": [
         "Grozljivka"
       ],
-      "opis": "Nato ko jo zapusti fant, Laura Franco naveže stik s strašljivo, a očarljivo pošastjo, ki živi v hiši njene matere."
+      "opis": "Nato ko jo zapusti fant, mlada igralka Laura Franco nepričakovano naveže stik s strašljivo, a čudaško očarljivo pošastjo, ki živi v omari v njeni novi hiši."
     },
     {
       "kanal": "HBO 2",
@@ -3036,7 +3038,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Zdravnica in rezervna častnica spozna očarljivega majorja, medtem ko se sooča z zapuščino dedka, ki je padel v Italiji med drugo svetovno vojno."
+      "opis": "Zdravnica in rezervna častnica spozna očarljivega majorja, medtem ko raziskuje zapuščino svojega dedka, ki je padel v Italiji med drugo svetovno vojno."
     },
     {
       "kanal": "Cinemax",
