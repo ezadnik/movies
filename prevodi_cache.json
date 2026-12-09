@@ -4990,5 +4990,389 @@
   "f5501a5697ec814239bd4d28ab705a613ea8212acff81554e0e9ec10653435a5": {
     "naslov": "Devet kraljic",
     "opis": "Dva drobna goljufa poskušata oškodovati zbiralca znamk tako, da mu prodata komplet ponarejenih redkih znamk, znanih kot Devet kraljic."
+  },
+  "8ee149d17431967dc3f73aecf56954dbad8ce30dc8e63f317459cc94be1e7217": {
+    "naslov": "Jerry Maguire",
+    "opis": "Z najmanj pomembnim strankam in eno osebo iz bivšega podjetja, ki verjame vanj, mora Jerry začeti znova in ponovno zgraditi svoje življenje."
+  },
+  "386e05cb4edc64f66417e57aa7839b78042d0dced8628c31e7d93045742be3b1": {
+    "naslov": "Jerry Maguire",
+    "opis": "Z najmanj pomembnim strankam in eno osebo iz bivšega podjetja, ki verjame vanj, mora Jerry začeti znova in ponovno zgraditi svoje življenje."
+  },
+  "735721a5dcc970fb1e6d5871b9bfc332c2c3cb704c788d06752b2fbc3f21634f": {
+    "naslov": "Od marca do maja",
+    "opis": "Ritem družinskega življenja na podeželski hiši se poruši, ko starša v poznih štiridesetih letih nepričakovano izvesta, da pričakujeta še enega otroka."
+  },
+  "4f0c79d920e13362b821326a98c73a515d86fa1aef55cd0292e7d2ff2e5d1d76": {
+    "naslov": "Od marca do maja",
+    "opis": "Ritem družinskega življenja na podeželski hiši se poruši, ko starša v poznih štiridesetih letih nepričakovano izvesta, da pričakujeta še enega otroka."
+  },
+  "cedcfa45f013feb7742e6244b590ce79adee57efc64a104cb89210070f5f8bc9": {
+    "naslov": "Scott Pilgrim vs. svet",
+    "opis": "Nova ljubezen Scotta Pilgrima ima vrsto neprijetnih bivših fantov, ki nadzorujejo njegovo ljubezensko življenje in bodo storili vse, da ga uničijo. Če želi osvojiti svojo pravo ljubezen, jih mora premagati vse..."
+  },
+  "2c846789a1e43bf49298937c8a434c025c8aebe0de10748615f6c55d1edeecf3": {
+    "naslov": "Scott Pilgrim vs. svet",
+    "opis": "Nova ljubezen Scotta Pilgrima ima vrsto neprijetnih bivših fantov, ki nadzorujejo njegovo ljubezensko življenje in bodo storili vse, da ga uničijo. Če želi osvojiti svojo pravo ljubezen, jih mora premagati vse..."
+  },
+  "5826fca1e940d42f78f9da51cf6370f0e8c3e0e33fbd817c4c6ff3c401e1926d": {
+    "naslov": "Nulti teorem",
+    "opis": "Prihodnji London. Qohen Leth, ekscentrični in vase zaprti računalniški genij, živi sam v opustošeni kapeli ter čaka na telefonski klic, za katerega je prepričan, da mu bo prinesel dolgo pričakovane odgovore."
+  },
+  "7a0efe5fe24b1230c6f9bfdd3dad4a6d1f52fb77ad6dc76514dec17d7731cd5b": {
+    "naslov": "Nulti teorem",
+    "opis": "Prihodnji London. Qohen Leth, ekscentrični in vase zaprti računalniški genij, živi sam v opustošeni kapeli ter čaka na telefonski klic, za katerega je prepričan, da mu bo prinesel dolgo pričakovane odgovore."
+  },
+  "40b2d32e6b44a1e27cbc4b3948771e1d1cbab6679da5da1ac98c717efe019861": {
+    "naslov": "Fanfare",
+    "opis": "Po diagnozi levkemije znani dirigent izve, da je posvojen, najde svojega dolgo izgubljenega brata in se pridruži njegovi pihalni godbi."
+  },
+  "da6d18dca256de7f64f3aa1d6dc206f5614ca911b7eb012d539b88f31842b666": {
+    "naslov": "Fanfare",
+    "opis": "Po diagnozi levkemije znani dirigent izve, da je posvojen, najde svojega dolgo izgubljenega brata in se pridruži njegovi pihalni godbi."
+  },
+  "258e41aa2f3b8bb3553463057512f88624bff9aada0d2bf56c32e178ca4f9973": {
+    "naslov": "Jack in lovilec velikanov",
+    "opis": "Pradavna vojna med ljudmi in strašnimi velikani se ponovnoplamti, ko Jack, mladi kmetijski pomočnik, ki se bori za kraljestvo in ljubezen pogumne princese, po nesreči odpre prehod med svetovoma..."
+  },
+  "97fdc09e7be50547d0d866e31de76b1ec1349f67f7f4cd95e0a3368433cc1e8e": {
+    "naslov": "Jack in lovilec velikanov",
+    "opis": "Pradavna vojna med ljudmi in strašnimi velikani se ponovnoplamti, ko Jack, mladi kmetijski pomočnik, ki se bori za kraljestvo in ljubezen pogumne princese, po nesreči odpre prehod med svetovoma..."
+  },
+  "0978411a1a916b93e3119bf811ee540e7782413b474df1cc573368774defa3e8": {
+    "naslov": "Predsedniški kandidat",
+    "opis": "Vzhajajoča politična zvezda se spoprijema z medijskim škandalom, ki grozi, da bo uničil njegovo predsedniško kampanjo in spremenil tok ameriške politike."
+  },
+  "4ae57aa9f6f264d0cd0b31091cda667636400298b54929dd9a23b1f998b2065b": {
+    "naslov": "Predsedniški kandidat",
+    "opis": "Vzhajajoča politična zvezda se spoprijema z medijskim škandalom, ki grozi, da bo uničil njegovo predsedniško kampanjo in spremenil tok ameriške politike."
+  },
+  "19d5f1b0a1349afa835b08dba5c7ef229b6c03f6891d0b4dc9a90e5da987cada": {
+    "naslov": "Brez dlake na jeziku",
+    "opis": "Pat živi navidez popolno življenje. Ima službo, družino, prijatelje ... vendar jo v okolici moti marsikaj. Počuti se utesnjeno, a si ne upa izraziti svojih čustev."
+  },
+  "2860aa2e4d2cc3f0d2361ef889757234e86f1510ea68173ddfb55f72026c1a18": {
+    "naslov": "Brez dlake na jeziku",
+    "opis": "Pat živi navidez popolno življenje. Ima službo, družino, prijatelje ... vendar jo v okolici moti marsikaj. Počuti se utesnjeno, a si ne upa izraziti svojih čustev."
+  },
+  "ad04cf8e861482bacc1ad11629b4a33a6f95506d9e731ee158dfc5ccca7ccc34": {
+    "naslov": "Pripravnika",
+    "opis": "Brezposelna prodajalca se odločita dokazati s pripravništvom v Googlu, kjer se morata kosati z mlajšimi kolegi."
+  },
+  "c75d4078c62a105357ed2da71c6d90b8952e60387eca594f588b6bdde3eeeb47": {
+    "naslov": "Pripravnika",
+    "opis": "Brezposelna prodajalca se odločita dokazati s pripravništvom v Googlu, kjer se morata kosati z mlajšimi kolegi."
+  },
+  "a0003f1a8a9cd25ffd685aef9b904b086597b036ab4cc6a3db6ebfef610268d0": {
+    "naslov": "Božična melodija",
+    "opis": "Glasba ju popelje v drug čas in na drug kraj ter v njiju prebudi čustva, za katera sta mislila, da sta jih že pozabila."
+  },
+  "7145be6a8f0c9613be056095deb01ca83030d9c00237ed6093e62bf6b17d6177": {
+    "naslov": "Božična melodija",
+    "opis": "Glasba ju popelje v drug čas in na drug kraj ter v njiju prebudi čustva, za katera sta mislila, da sta jih že pozabila."
+  },
+  "e1747564a5d263fa08012a3a5f8da1cbe3b3c0d1280972b3f54045a2b2d168d8": {
+    "naslov": "Spider-Man: Across the Spider-Verse",
+    "opis": "V večnem vesolju pajkov mora Miles Morales na novo opredeliti, kaj pomeni biti junak."
+  },
+  "3ecf0a2278d4e8b353e0c8b9210baae1f95e84dcd9968c476a6d7c6144a22d11": {
+    "naslov": "Spider-Man: Across the Spider-Verse",
+    "opis": "V večnem vesolju pajkov mora Miles Morales na novo opredeliti, kaj pomeni biti junak."
+  },
+  "df2ccc6cdf9463ed72c84a116198bcfb883208fce9533a78db8375640e7f61b0": {
+    "naslov": "Ugani, kdo prihaja na večerjo",
+    "opis": "Sarkastičnemu očetu (Bernie Mac) zmanjka besed, ko njegova hči izrazi željo, da bi se poročila z belcem (Ashton Kutcher)."
+  },
+  "b6c68d8712efb4fb37257b2c606e33a96beab2e51ed076d7104e75fb6e107d51": {
+    "naslov": "Ugani, kdo prihaja na večerjo",
+    "opis": "Sarkastičnemu očetu (Bernie Mac) zmanjka besed, ko njegova hči izrazi željo, da bi se poročila z belcem (Ashton Kutcher)."
+  },
+  "dadf126df843f315b0016f96ab2dd12ea78056e1e66d1845011a1e9350641110": {
+    "naslov": "Hotel Transilvanija 3: Prazniki počasi",
+    "opis": "Grof Drakula in druščina se odpravijo na križarjenje, namenjeno pošasti, ne da bi vedeli, da njihovo ladjo vodi družina Van Helsing, ki sovraži pošasti."
+  },
+  "e03f458b2cce5dedcc5ee88589f20c38e92a1dbe1d75769d0d88ebcd1c749c9c": {
+    "naslov": "Hotel Transilvanija 3: Prazniki počasi",
+    "opis": "Grof Drakula in druščina se odpravijo na križarjenje, namenjeno pošasti, ne da bi vedeli, da njihovo ladjo vodi družina Van Helsing, ki sovraži pošasti."
+  },
+  "e615515044a2c414c21a63ceffc59e502e55e9ad0d55d2a1b98cebabb433fd1d": {
+    "naslov": "Maorska skrivnost",
+    "opis": "Nova Zelandija v tridesetih letih 19. stoletja je svet Maorov, v katerem prevladujejo medplemenske vojne. Laični pridigar Thomas Munro pride v novo ustanovljeno britansko naselje Epworth in išče odrešitev."
+  },
+  "f904d6520ed566a12f8e156270d7be1b060945775137ebf162af1ab5ec12ca39": {
+    "naslov": "Maorska skrivnost",
+    "opis": "Nova Zelandija v tridesetih letih 19. stoletja je svet Maorov, v katerem prevladujejo medplemenske vojne. Laični pridigar Thomas Munro pride v novo ustanovljeno britansko naselje Epworth in išče odrešitev."
+  },
+  "3829f0847a6af96da38c35f3f794d59ef815af7d31763d41ac5502cfa7e73941": {
+    "naslov": "Kšni človek",
+    "opis": "Življenje mladega preprodajalca se za vedno spremeni, ko odkrije, da ima odraslega brata, ki je vse življenje preživel v ustanovi za osebe s posebnimi potrebami."
+  },
+  "afc1039eee4c05c184eec94e8a24f3475cec19f5c1430daf21e8fa4f693f6f87": {
+    "naslov": "Kšni človek",
+    "opis": "Življenje mladega preprodajalca se za vedno spremeni, ko odkrije, da ima odraslega brata, ki je vse življenje preživel v ustanovi za osebe s posebnimi potrebami."
+  },
+  "d79f3f8b82e9a255ee1134073510b2d7758c125458b02fc66285263bb614de92": {
+    "naslov": "Božič s Foxy",
+    "opis": "Družina Fox se zbere na letnem prazničnem druženju. Udovec Thomas je gostitelj skupaj s hišno pomočnico Juliet, za katero njegova hči meni, da je sponzoruša."
+  },
+  "9d404cec55fb1c5f1455ae99669e961b94594e8b9a2d39fff8b9ad1b05ff1d07": {
+    "naslov": "Božič s Foxy",
+    "opis": "Družina Fox se zbere na letnem prazničnem druženju. Udovec Thomas je gostitelj skupaj s hišno pomočnico Juliet, za katero njegova hči meni, da je sponzoruša."
+  },
+  "c5b2ec7ffe1aa88092439af772cbc5255aca961056440e66f5c764e880920f9c": {
+    "naslov": "Tootsie",
+    "opis": "Osupel newyorški igralec se preobleče v žensko za avdicijo v žajfnici ... in začne živeti razburljivo dvojno življenje."
+  },
+  "fb47867120f4ab89d04d477c055233da203206d970709fb25c165309fd7696b1": {
+    "naslov": "Tootsie",
+    "opis": "Osupel newyorški igralec se preobleče v žensko za avdicijo v žajfnici ... in začne živeti razburljivo dvojno življenje."
+  },
+  "2bec4498b58b248014982c9b26cb1802e72269653c51f4b35702126d777b3a26": {
+    "naslov": "Nevaren ovinek",
+    "opis": "Predan družinski moški postane obseden z reševanjem življenj žrtev prometnih nesreč na ostrem ovinku pred svojo hišo – obsedenost, ki ga lahko stane vsega."
+  },
+  "b3a52b523646c55bcfdec6576c1295d742c34afbe2747b456e9649a239c62fca": {
+    "naslov": "Nevaren ovinek",
+    "opis": "Predan družinski moški postane obseden z reševanjem življenj žrtev prometnih nesreč na ostrem ovinku pred svojo hišo – obsedenost, ki ga lahko stane vsega."
+  },
+  "1401e73431bf3984adf0e632c59590e2587000e04561f945ecab646dd5f7d9e7": {
+    "naslov": "Ponos in predsodki",
+    "opis": "Življenja petih sester v Angliji 18. stoletja se postavijo na glavo, ko se v sosesko preselita bogat mladenič in njegov prijatelj. Film temelji na romanu Jane Austen."
+  },
+  "b90dccc17536b3d429d651262b871c2569fc3cd6731bdedd5d92a39fdd6e0d55": {
+    "naslov": "Ponos in predsodki",
+    "opis": "Življenja petih sester v Angliji 18. stoletja se postavijo na glavo, ko se v sosesko preselita bogat mladenič in njegov prijatelj. Film temelji na romanu Jane Austen."
+  },
+  "ef64adbc64698c7f95ebdb30dbac6439f853c303ad5d31c088484ad540e3fa6b": {
+    "naslov": "S pestmi proti svetu",
+    "opis": "Otroštvo bratov, ki odraščata v vzhodnonemški pokrajini, zaznamujeta razpad družine in pomanjkanje perspektive."
+  },
+  "afb27be626974b0b112fd52b1eae4f91ac6db7cf7ab7946540fca7c446e68427": {
+    "naslov": "S pestmi proti svetu",
+    "opis": "Otroštvo bratov, ki odraščata v vzhodnonemški pokrajini, zaznamujeta razpad družine in pomanjkanje perspektive."
+  },
+  "8f311a3772af126e4b518b7fcb061c92945e5cb2cf34d6381a7808d20f3487e8": {
+    "naslov": "Hobit: Smaugova pustoš",
+    "opis": "Bilbo Bagin nadaljuje potovanje s čarovnikom Gandalfom in trinajstimi palčki pod vodstvom Thorina Hrastonogega na epski misiji, da osvobodijo Samotno goro in izgubljeno kraljestvo palčkov..."
+  },
+  "53df581b133548ef928116ec2d30721675b70f039b862a591297ef84dcf7ff8a": {
+    "naslov": "Hobit: Smaugova pustoš",
+    "opis": "Bilbo Bagin nadaljuje potovanje s čarovnikom Gandalfom in trinajstimi palčki pod vodstvom Thorina Hrastonogega na epski misiji, da osvobodijo Samotno goro in izgubljeno kraljestvo palčkov..."
+  },
+  "b361fc9032b3e6939e7bbcf2692232af8c34de11c085520e4094f6eca130bb6c": {
+    "naslov": "Nezaustavljiv",
+    "opis": "Navdihujoča resnična zgodba o Anthonyju Roblesu, roparju, rojenem brez noge, ki je pozneje postal prvak zveze NCAA."
+  },
+  "ca7cbca017b35e41882923ba2c4be107cfeedfff695d2bbec5900def56cb209a": {
+    "naslov": "Nezaustavljiv",
+    "opis": "Navdihujoča resnična zgodba o Anthonyju Roblesu, roparju, rojenem brez noge, ki je pozneje postal prvak zveze NCAA."
+  },
+  "f3889b52501a7299546a7064732b2a2d1c10291146c6da451f091fa8ee247c60": {
+    "naslov": "Več je bolje",
+    "opis": "Zdravnica nujne pomoči Alice se tako kot vsako leto prostovoljno prijavi za nočno izmeno na božični večer. S kardiologom Brianom mora pomagati na svet kar trem dojenčkom!"
+  },
+  "02d06123114fadf95df161bcbd0be5ce363191f5bff56cccc787be3032915787": {
+    "naslov": "Več je bolje",
+    "opis": "Zdravnica nujne pomoči Alice se tako kot vsako leto prostovoljno prijavi za nočno izmeno na božični večer. S kardiologom Brianom mora pomagati na svet kar trem dojenčkom!"
+  },
+  "da35f829b9f7596cc899d09cc82289f53d73c60cb96385c413f75cda575dd52e": {
+    "naslov": "Somrak saga: Praskozorje – 2. del",
+    "opis": "Po rojstvu Renesmee se družina Cullen zbere z drugimi vampirskimi klani, da bi zaščitila otroka pred lažnimi obtožbami, ki družino postavljajo v spopad z Volturijem."
+  },
+  "06c4822d4ee067c6d698affa40cf3fea1f883cc561b11df7fd1b16cd10edb9e5": {
+    "naslov": "Somrak saga: Praskozorje – 2. del",
+    "opis": "Po rojstvu Renesmee se družina Cullen zbere z drugimi vampirskimi klani, da bi zaščitila otroka pred lažnimi obtožbami, ki družino postavljajo v spopad z Volturijem."
+  },
+  "1bf75bca6a8222efbcd6424d12991deea1a3daa5f986f8e47e2f85f4ceedf3e3": {
+    "naslov": "Constantine",
+    "opis": "Pod ulicami sodobnega Los Angelesa se skriva svet demonov ... in angelov."
+  },
+  "b6a03a04b878deca9c1913dbd960432f418780c69072e34e949c4a951fba93b5": {
+    "naslov": "Constantine",
+    "opis": "Pod ulicami sodobnega Los Angelesa se skriva svet demonov ... in angelov."
+  },
+  "4b0f8b75c2fcd2171c61c20308b9f4cfedb7d7b0b12b3366a377f4fe737c8b3b": {
+    "naslov": "Krimi petek: Umori v Brokenwoodu",
+    "opis": "Konec proge. Mir v gozdovih okoli Brokenwooda pretrga grozljiv prizor – truplo učiteljice Hannah Winton."
+  },
+  "7c074172a5c3cb7de03858893500366f0d77f12b06e34f39aa70041f0209d099": {
+    "naslov": "Krimi petek: Umori v Brokenwoodu",
+    "opis": "Konec proge. Mir v gozdovih okoli Brokenwooda pretrga grozljiv prizor – truplo učiteljice Hannah Winton."
+  },
+  "abff9aa2ff1d8ddf7aa041ab9355a64fd3ffcb9f5aa421ae9a37cce40dc2ddda": {
+    "naslov": "Greben rešenih",
+    "opis": "Spomladi leta 1945 so se ameriške vojaške sile soočile z najpomembnejšim in najnevarnejšim bojem na Tihem oceanu, vendar pa je eden izmed vojnikov izstopal."
+  },
+  "37e07f1f78383781b979c3c2c1ec6ae0dd772af89f633783a0bdecb80936d6b0": {
+    "naslov": "Greben rešenih",
+    "opis": "Spomladi leta 1945 so se ameriške vojaške sile soočile z najpomembnejšim in najnevarnejšim bojem na Tihem oceanu, vendar pa je eden izmed vojnikov izstopal."
+  },
+  "1cea56aa3fea54c0f65589674ae9fef55fc8a5c9361f5bab0c2eb352c56b1688": {
+    "naslov": "Nedelje",
+    "opis": "Medtem ko njeni prijatelji raziskujejo radosti in stiske odraščanja, Ainara začuti nepričakovano privlačnost do premišljevalnega življenja v samostanu…"
+  },
+  "8f65c770b923cbc5a1ac6e6c99cba8c605db182f4f9613373c970553a9563d8d": {
+    "naslov": "Nedelje",
+    "opis": "Medtem ko njeni prijatelji raziskujejo radosti in stiske odraščanja, Ainara začuti nepričakovano privlačnost do premišljevalnega življenja v samostanu…"
+  },
+  "2818399b2012787e861e4da97c6820c0581c928a1f156f52b0750a3e0b0b6da2": {
+    "naslov": "Voda za slone",
+    "opis": "V tridesetih letih prejšnjega stoletja nekdanji študent veterine dobi službo v potujočem cirkusu in se zaljubi v ženo vodje cirkusa."
+  },
+  "92c807ab8c32670001fc35539cf8c121051ca497556b335ecb2c099fbacba06a": {
+    "naslov": "Voda za slone",
+    "opis": "V tridesetih letih prejšnjega stoletja nekdanji študent veterine dobi službo v potujočem cirkusu in se zaljubi v ženo vodje cirkusa."
+  },
+  "21efbb57d93fba9a0bdb08a6dc40504ae92a65fa9b8a3615535890e7ec8675f7": {
+    "naslov": "Dnevnik Bridget Jones",
+    "opis": "Z enoletnim pisanjem dnevnika se Britanka odloči izboljšati svoje življenje in najti ljubezen."
+  },
+  "f319e24322b9a325934c8910dd376872e72414d9effd4b847d7bfb7eaf4dc035": {
+    "naslov": "Dnevnik Bridget Jones",
+    "opis": "Z enoletnim pisanjem dnevnika se Britanka odloči izboljšati svoje življenje in najti ljubezen."
+  },
+  "7bea1e021d95c34a2012b4bbe2358e16768291ef1342a9d2d86440bea199c323": {
+    "naslov": "Krimi petek: Pozabljeni",
+    "opis": "Ekipa odkrije povezavo med Asifom, Melom in Martyjem ter Gerryjem in privede Martyja na zaslišanje. Razkrijeta se Gerryjev preobrat v nacionalizem in njegova nasilna narav."
+  },
+  "0b312bfa64bb99145aaeccae2c7ef4a078c29d74bb2e146d4a6b644ef224d2fd": {
+    "naslov": "Krimi petek: Pozabljeni",
+    "opis": "Ekipa odkrije povezavo med Asifom, Melom in Martyjem ter Gerryjem in privede Martyja na zaslišanje. Razkrijeta se Gerryjev preobrat v nacionalizem in njegova nasilna narav."
+  },
+  "e0a8253f58733f895d1c08f14cd427d3ac4a83493b9a6d9cc59b54d5e6759dd5": {
+    "naslov": "Venom",
+    "opis": "Zgodba o Marvelovem najbolj zapletenem liku – Venomu! Eddie Brock (Tom Hardy) izgubi vse v življenju, nato pa ga kot gostitelj prevzame nezemeljsko bitje, ki mu podari neverjetne moči."
+  },
+  "6e48a35e9a36e1405dad7fb5311090f02680182bc8c323738542e4abfa8d5c20": {
+    "naslov": "Venom",
+    "opis": "Zgodba o Marvelovem najbolj zapletenem liku – Venomu! Eddie Brock (Tom Hardy) izgubi vse v življenju, nato pa ga kot gostitelj prevzame nezemeljsko bitje, ki mu podari neverjetne moči."
+  },
+  "a1016f271a022ff8fd8b4fac4b500275f2e20066ed47e8081ebe5b316b09757f": {
+    "naslov": "Jesse Stone: Nočni prehod",
+    "opis": "Tom Selleck se vrača v vlogi Jesseja Stonea, načelnika policije v majhnem mestu, v tem predzgodbi filma \"Jesse Stone: Hladnokrvni umor\"."
+  },
+  "b98106ed21f9a1bd6302370c82c02e6ba79ac1f6ca0bfda66f99d2b5eebd447f": {
+    "naslov": "Jesse Stone: Nočni prehod",
+    "opis": "Tom Selleck se vrača v vlogi Jesseja Stonea, načelnika policije v majhnem mestu, v tem predzgodbi filma \"Jesse Stone: Hladnokrvni umor\"."
+  },
+  "0a8d01b16fd41b4f42cf1bbf511e3ddc6879438189148fe6359e7a075b1fb886": {
+    "naslov": "Kako se obogatite",
+    "opis": "Ko par povzroči smrtno prometno nesrečo, v prtljažniku žrtev najde dva milijona evrov, kar sproži niz vedno bolj kaotičnih dogodkov."
+  },
+  "31e5ec6f80ffef409ae05eb781169013a41271be4d80721d62b39c89eb84f2dc": {
+    "naslov": "Kako se obogatite",
+    "opis": "Ko par povzroči smrtno prometno nesrečo, v prtljažniku žrtev najde dva milijona evrov, kar sproži niz vedno bolj kaotičnih dogodkov."
+  },
+  "8ee72fa7f9a974aa99fa1830a921daa6e501dd7d0dc1a189e6ef8317b6a3dc74": {
+    "naslov": "Boter 3",
+    "opis": "Med poskusom legalizacije svojih poslovnih podvigov v New Yorku in Italiji leta 1979 se starejši mafijski vodja don Michael Corleone skuša odkupiti za svoje grehe in si vzame mladega varovanca."
+  },
+  "8e0efac0763521e38fbc18bec749911119e2022d8d9930e630af16178f94de19": {
+    "naslov": "Boter 3",
+    "opis": "Med poskusom legalizacije svojih poslovnih podvigov v New Yorku in Italiji leta 1979 se starejši mafijski vodja don Michael Corleone skuša odkupiti za svoje grehe in si vzame mladega varovanca."
+  },
+  "84bf0c92a82e81065cdf230f064207a5cd49952404697f7ec1b19535e9f17d10": {
+    "naslov": "Kit",
+    "opis": "Po izgubi partnerja, zaradi katere je zapustil družino, je vase zaprti profesor angleščine tolažbo iskal v prenajedanju. Zaradi debelosti se zdaj spopada s hudimi zdravstvenimi težavami."
+  },
+  "cbc8a597a67c465497550c4a4a7eebdb138442c06be06a78cc1ee8715658ff44": {
+    "naslov": "Kit",
+    "opis": "Po izgubi partnerja, zaradi katere je zapustil družino, je vase zaprti profesor angleščine tolažbo iskal v prenajedanju. Zaradi debelosti se zdaj spopada s hudimi zdravstvenimi težavami."
+  },
+  "a986633072f37b1df01b923eabc75065438f11becce9e76d0af15533001c068f": {
+    "naslov": "Skrivnostni Jezus",
+    "opis": "Ta dokumentarec raziskuje številne uganke, ki obdajajo Jezusovo podobo, hkrati pa vprašuje o pomenu in namenu njegovega življenja."
+  },
+  "7d43c3fed5c306a4fc5fec789ad969d64506e0b198384d2890126114c811e3a8": {
+    "naslov": "Skrivnostni Jezus",
+    "opis": "Ta dokumentarec raziskuje številne uganke, ki obdajajo Jezusovo podobo, hkrati pa vprašuje o pomenu in namenu njegovega življenja."
+  },
+  "c69a1b4ba40e1992fa4dcf440bc283407c837e920d33a29e582b8b63f59f41d1": {
+    "naslov": "Štiridesetletni devičnik",
+    "opis": "Prijatelji želijo pomagati moškemu, »ki tega še ni storil«, a znajde se pod vse večjim pritiskom, ko spozna mater samohranilko."
+  },
+  "804d841274cf34556f4bb4b59f2668ea2e196ca176360c738fc108dc79ef387d": {
+    "naslov": "Štiridesetletni devičnik",
+    "opis": "Prijatelji želijo pomagati moškemu, »ki tega še ni storil«, a znajde se pod vse večjim pritiskom, ko spozna mater samohranilko."
+  },
+  "ca67534cabeaa2b0188cf762723cb37fea844dc07aec9f11ff2c6c9433bfdba9": {
+    "naslov": "Mesto laži",
+    "opis": "Ponesrečeni losangeleški policijski detektiv Russell Poole (Johnny Depp) z novinarjem Jackom Jacksonom (Forest Whitaker) odkriva resnico za umoroma glasbenih ikon Tupaca Shakura in Christopherja..."
+  },
+  "9ba1a2d6bc3179cb4d003c18714e57e82340b8550b211b85b5a68b3b50655432": {
+    "naslov": "Mesto laži",
+    "opis": "Ponesrečeni losangeleški policijski detektiv Russell Poole (Johnny Depp) z novinarjem Jackom Jacksonom (Forest Whitaker) odkriva resnico za umoroma glasbenih ikon Tupaca Shakura in Christopherja..."
+  },
+  "909cd35b3022124ca84cc9c0c4cc70cabd45a515149e0aca16d09d1ecd23ba78": {
+    "naslov": "28 let pozneje, 2. del: Hram lobanj",
+    "opis": "Okuženi niso več največja grožnja preživetju, to je nečlovečnost preživelih."
+  },
+  "c37eff383e73a56ff0bd43998a2ba6206f04a3fd3258fd808d6762f1ffcdfd14": {
+    "naslov": "28 let pozneje, 2. del: Hram lobanj",
+    "opis": "Okuženi niso več največja grožnja preživetju, to je nečlovečnost preživelih."
+  },
+  "57923a343451b0ad20df7d8a78bd04f9b4a9d8da079f17153f3abeaef685aa3d": {
+    "naslov": "Arcadian",
+    "opis": "Postapokaliptična grozljivka, v kateri eno glavnih vlog igra Nicolas Cage. Zgodba je postavljena v bližnjo prihodnost, v kateri je človeštvo skoraj uničeno."
+  },
+  "dd228c0e3104d3fe547be7981a31ebb2ada9757d3961d95e8597231ffcd60ff0": {
+    "naslov": "Arcadian",
+    "opis": "Postapokaliptična grozljivka, v kateri eno glavnih vlog igra Nicolas Cage. Zgodba je postavljena v bližnjo prihodnost, v kateri je človeštvo skoraj uničeno."
+  },
+  "0f55cf0fed77c8af1686a015a05b3c6027d999b409b21df8a1c272d95ac3de24": {
+    "naslov": "King's Man: Početak",
+    "opis": "Film, postavljen v čas prve svetovne vojne, pripoveduje razburljivo zgodbo o nastanku Kingsmana, prve neodvisne obveščevalne agencije na svetu."
+  },
+  "5d35ae703addcf00088a7ccc5b5d30359671a79298fe30e15ad1f7d7cc002bd9": {
+    "naslov": "King's Man: Početak",
+    "opis": "Film, postavljen v čas prve svetovne vojne, pripoveduje razburljivo zgodbo o nastanku Kingsmana, prve neodvisne obveščevalne agencije na svetu."
+  },
+  "169a51ea4e026b98277fc64a08ddf527afca8916552199ac506ebb681137772f": {
+    "naslov": "Do konca življenja",
+    "opis": "Film spremlja življenja odtujene štiričlanske družine: Toma, znanega dirigentja, njegove sestre Ellen, alkoholičarke, in njunih starejših staršev."
+  },
+  "13da0d4a132a5694697dfcd783362a2a60e698811bf29011ad1ac271d05cb996": {
+    "naslov": "Do konca življenja",
+    "opis": "Film spremlja življenja odtujene štiričlanske družine: Toma, znanega dirigentja, njegove sestre Ellen, alkoholičarke, in njunih starejših staršev."
+  },
+  "48a91058bc1c5d84dacb6bdecb9f60cf5d5cb8212f8780cac5eaaf74b862ff31": {
+    "naslov": "Rdeča raketa",
+    "opis": "Režiser Sean Baker (\"Projekt Florida\", \"Tangerine\") podpisuje hvaljeno komično dramo, v kateri Simon Rex igra propadlega pornoigralca, ki se vrača v domači kraj in k družini, kjer pa ni ravno dobrodošel..."
+  },
+  "f8598e6b3b42c7317c3e22eae87c20c88b4219fdaf78d53ccd3bec045324a617": {
+    "naslov": "Rdeča raketa",
+    "opis": "Režiser Sean Baker (\"Projekt Florida\", \"Tangerine\") podpisuje hvaljeno komično dramo, v kateri Simon Rex igra propadlega pornoigralca, ki se vrača v domači kraj in k družini, kjer pa ni ravno dobrodošel..."
+  },
+  "1395ad88e9146403f33680480e1ce1aefede714b16d4331140daaf5f06078a6e": {
+    "naslov": "Elitni morilci",
+    "opis": "Težavni morilec poišče pomoč ponarejevalca, da bi mu pomagal pridobiti dokumente za Kitajsko. Vendar pa je mamilarski šef najel zamenjavo, da dokončata delo in ubijeta morilca."
+  },
+  "b11f28dddd346013610bd21fe6d19705895bc9cdc2a349b97a4c3d2f483166d2": {
+    "naslov": "Elitni morilci",
+    "opis": "Težavni morilec poišče pomoč ponarejevalca, da bi mu pomagal pridobiti dokumente za Kitajsko. Vendar pa je mamilarski šef najel zamenjavo, da dokončata delo in ubijeta morilca."
+  },
+  "eb4533530b360912454d79abf3a286141d2008e21f2b2497c7e6eb7b4b819d25": {
+    "naslov": "21 Jump Street",
+    "opis": "Nerodna policijska dvojica dobi nalogo, da se infiltrira med srednješolce, da bi odkrila, kdo stoji za prodajo sintetične droge."
+  },
+  "ffc3df33ed4e6fed4eb2c1186ab5135cb146b3a209f77efae33aebd17394d380": {
+    "naslov": "21 Jump Street",
+    "opis": "Nerodna policijska dvojica dobi nalogo, da se infiltrira med srednješolce, da bi odkrila, kdo stoji za prodajo sintetične droge."
+  },
+  "c98a52bd10d721e5a8d576a4eb99207c2f9cfbbb684a213743a6a56ab02bc9a7": {
+    "naslov": "Mali Buda",
+    "opis": "Lama Norbu pride v Seattle v iskanju reinkarnacije svojega umrlega učitelja, lame Dorjeja. Iskanje ga privede do mladega Jesseeja Conrada, Raja, fanta iz Katmanduja, in mladega indijskega dekleta iz bogate družine."
+  },
+  "87a7ee68fd1afcc825bc33592f20ba01b8af877a66c16708efb73b4756a253e1": {
+    "naslov": "Mali Buda",
+    "opis": "Lama Norbu pride v Seattle v iskanju reinkarnacije svojega umrlega učitelja, lame Dorjeja. Iskanje ga privede do mladega Jesseeja Conrada, Raja, fanta iz Katmanduja, in mladega indijskega dekleta iz bogate družine."
+  },
+  "0f4aebc7ec0c34555466dfc0d63beeaa36fcbf94ea0d7e6c39dfe45baa8b5e87": {
+    "naslov": "Pred pozabo",
+    "opis": "Argentinski režiser, ki se muči dokončati film o svoji neuslišani prvi ljubezni, prejme nepričakovan klic, naj obnovi svoje spomine."
+  },
+  "c057708d3483c304a28d63597e516286a536a4fb0052100f1426d405808dba0f": {
+    "naslov": "Pred pozabo",
+    "opis": "Argentinski režiser, ki se muči dokončati film o svoji neuslišani prvi ljubezni, prejme nepričakovan klic, naj obnovi svoje spomine."
   }
 }
