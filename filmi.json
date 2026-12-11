@@ -148,7 +148,7 @@
       "zanri": [
         "Grozljivka"
       ],
-      "opis": "Z zgodbo, ki se iz gozda preseli v mesto, film \"Zla smrt: Bujenje\" prinaša iznateno pripoved o dveh otujenih sestrah, katerih ponovno snidenje prekinejo demoni, ki začnejo posjedati človeška telesa."
+      "opis": "Z zgodbo, ki se iz gozda preseli v mesto, film \"Zla smrt: Bujenje\" prinaša napeto pripoved o dveh otujenih sestrah, katerih ponovno snidenje prekinejo demoni, ki začnejo posjedati človeška telesa."
     },
     {
       "kanal": "Diva",
@@ -171,7 +171,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Charlie Countryman je pravkar izgubil mater in kmalu sledi njenemu zadnjemu nasvetu ter obišče Bukarešto v Romuniji, sploh ne ve pa, s čim se bo tam pravzaprav ukvarjal."
+      "opis": "Charlie Countryman je pravkar izgubil mater in kmalu sledi njenemu zadnjemu nasvetu ter obišče Bukarešto v Romuniji, sploh pa ne ve, s čim se bo tam pravzaprav ukvarjal."
     },
     {
       "kanal": "Discovery",
@@ -261,7 +261,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Dva drobnima goljufoma poskušata oškodovati zbiralca znamk tako, da mu prodata list ponarejenih redkih znamk, imenovanih Devet kraljic."
+      "opis": "Dva drobna goljufa poskušata oškodovati zbiralca znamk tako, da mu prodata komplet ponarejenih redkih znamk, znanih kot Devet kraljic."
     },
     {
       "kanal": "Viasat Kino",
@@ -277,14 +277,14 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Sve o fantu",
+      "naslov": "Fantovsko rečeno",
       "datum": "2026-12-11",
       "ura": "03:50",
       "trajanje": 100,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Deček uči ciničnega, nezrelega mladeniča, kako se vede odrasel človek."
+      "opis": "Deček uči ciničnega, nezrelega moškega, kako se vede odrasel človek."
     },
     {
       "kanal": "HBO 3",
@@ -332,14 +332,14 @@
     },
     {
       "kanal": "HBO 3",
-      "naslov": "Tvoje pošast",
+      "naslov": "Tvoja pošast",
       "datum": "2026-12-11",
       "ura": "06:00",
       "trajanje": 105,
       "zanri": [
         "Grozljivka"
       ],
-      "opis": "Po tem, ko jo je fant zapustil, Laura Franco naveže stik s strašljivim, a očarljivim pošastjo, ki živi v hiši njene matere."
+      "opis": "Nato ko jo zapusti fant, Laura Franco naveže stik s strašljivo, a očarljivo pošastjo, ki živi v hiši njene matere."
     },
     {
       "kanal": "Cinemax",
@@ -530,7 +530,7 @@
       "zanri": [
         "Romantika"
       ],
-      "opis": "Pradavna vojna med ljudmi in strašnimi velikani se ponovnoplamti, ko Jack, mladi kmetijski pomočnik, ki se bori za kraljestvo in ljubezen pogumne princese, po nesreči odpre prehod med svetovoma..."
+      "opis": "Pradavna vojna med ljudmi in strašnimi velikani se ponovno plamti, ko Jack, mladi kmetijski pomočnik, ki se bori za kraljestvo in ljubezen pogumne princese, po nesreči odpre prehod med svetovoma..."
     },
     {
       "kanal": "Diva",
@@ -541,7 +541,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Zdravnica in rezervna častnica spozna očarljivega majorja, medtem ko se sooča z zapuščino dedka, ki je padel v Italiji med drugo svetovno vojno."
+      "opis": "Zdravnica in rezervna častnica spozna očarljivega majorja, medtem ko raziskuje zapuščino svojega dedka, ki je padel v Italiji med drugo svetovno vojno."
     },
     {
       "kanal": "HBO 2",
@@ -1161,7 +1161,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Ekipa odkrije povezavo med Asifom, Melom in Martyjem ter Gerryjem in privede Martyja na zaslišanje. Razkrijeta se Gerryjev preobrat v nacionalizem in njegova nasilna narav."
+      "opis": "Ekipa odkrije povezavo med Asifom, Melom in Martyjem ter Gerryjem in privede Martyja na zaslišanje. Razkrijeta se Gerryjev preobrat v nacionalizem in njegova nasilna narava."
     },
     {
       "kanal": "Diva",
@@ -1195,7 +1195,7 @@
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Tom Selleck se vrača v vlogi Jesseja Stonea, načelnika policije v majhnem mestu, v tem predzgodbi filma \"Jesse Stone: Hladnokrvni umor\"."
+      "opis": "Tom Selleck se vrača v vlogi Jesseja Stonea, načelnika policije v majhnem mestu, v tej predzgodbi filma \"Jesse Stone: Hladnokrvni umor\"."
     },
     {
       "kanal": "Cinemax",
@@ -1316,7 +1316,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Film kronološko spremlja zgodbo o Vandalih, namišljenem motoristovskem klubu, ki se skozi desetletja spremeni v bolj zloveščo tolpo."
+      "opis": "Film spremlja vzpon Vandals, izmišljenega motoristovskega kluba iz Srednjega zahoda, ki se skozi desetletje prelevi v nevarno in nasilno tolpo."
     },
     {
       "kanal": "CineStar 2",
@@ -1434,14 +1434,16 @@
     },
     {
       "kanal": "HBO 3",
-      "naslov": "Kotiček tišine: Dan prvi",
+      "naslov": "Tiho mesto: Dan prvi",
       "datum": "2026-12-12",
       "ura": "02:37",
       "trajanje": 98,
       "zanri": [
+        "Akcija",
+        "Grozljivka",
         "Pustolovščina"
       ],
-      "opis": "Mlada ženska mora ostati tiho, če želi preživeti, ko se poda na nevarno potovanje skozi nenadoma utihnuli New York."
+      "opis": "Mlada ženska mora ostati popolnoma tiho, če želi preživeti, medtem ko se poda na grozljivo potovanje skozi ulice New Yorka, ki so jih napadli bitja z izjemnim sluhom."
     },
     {
       "kanal": "HRT 2",
@@ -1463,7 +1465,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Ko gradbeni poduzetnik Noah načrtuje rušenje stare pošte in njeno nadomestitev z moderno stavbo, ga se lokalna zgodovinarka Tessa odloči preprečiti."
+      "opis": "Ko gradbeni podjetnik Noah načrtuje rušenje stare pošte in postavitev sodobne zgradbe na njenem mestu, ga lokalna zgodovinarka Tessa poskuša v tem preprečiti."
     },
     {
       "kanal": "Cinemax 2",
@@ -1714,14 +1716,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Eric Clapton: Život v 12 taktih",
+      "naslov": "Eric Clapton: Življenje v 12 taktih",
       "datum": "2026-12-12",
       "ura": "08:55",
       "trajanje": 145,
       "zanri": [
         "Drama"
       ],
-      "opis": "Intimna, razkritja polna glasbena odiseja o življenju in karieri kitarskega virtuoza Erica Claptona, ki jo pripovedujejo tisti, ki ga najbolje poznajo, med njimi B. B. King, Jimi Hendrix in..."
+      "opis": "Intimna, razkritja polna glasbena odiseja o življenju in karieri kitarskega virtuoza Erica Claptona, ki jo pripovedujejo tisti, ki ga najbolje poznajo, med njimi B. B. King, Jimi Hendrix in drugi."
     },
     {
       "kanal": "Diva",
@@ -1821,9 +1823,9 @@
       "ura": "10:45",
       "trajanje": 145,
       "zanri": [
-        "Pustolovščina"
+        "Romantika"
       ],
-      "opis": "Uspešen voditelj pogovorne oddaje zapusti Los Angeles, da bi obiskal svojo družino na ameriškem jugu."
+      "opis": "Uspešen voditelj pogovorne oddaje zapusti Los Angeles, da bi obiskal svojo ekscentrično družino na ameriškem jugu ob zlati poroki svojih staršev."
     },
     {
       "kanal": "CineStar 2",
@@ -2059,7 +2061,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Didier in Bernard sta moška, ki na prvi pogled nimata ničesar skupnega, razen dejstva, da sta poročena z dvema sestrama. Nekega večera se Didier in Bernard skleneta stavo, da bosta nehala kaditi."
+      "opis": "Didier in Bernard sta moška, ki na prvi pogled nimata ničesar skupnega, razen dejstva, da sta poročena z dvema sestrama. Nekega večera skleneta stavo, da bosta nehala kaditi."
     },
     {
       "kanal": "STAR Channel",
@@ -2172,7 +2174,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Ponovno odkrijte brezčasno boično zgodbo, ko oče bere otroku klasično pesem in si skupaj predstavljata čarovnijo Božička, ki prihaja v mesto."
+      "opis": "Ponovno odkrijte brezčasno božično zgodbo, ko oče bere otroku klasično pesem in si skupaj predstavljata čarovnijo Božička, ki prihaja v mesto."
     },
     {
       "kanal": "Cinemax",
@@ -2842,7 +2844,7 @@
         "Drama",
         "Pustolovščina"
       ],
-      "opis": "Donald Sutherland in Helen Mirren uprizorita par, ki se v svojem zvestem staremu avtodomu poda na potovanje od doma v Bostonu do doma svoje literarne idole Ernesta Hemingwaya na otočju Florida Keys."
+      "opis": "Donald Sutherland in Helen Mirren uprizorita par, ki se v svojem zvestem staremu avtodomu poda na potovanje od doma v Bostonu do doma svojega literarnega idola Ernesta Hemingwaya na otočju Florida Keys."
     },
     {
       "kanal": "HBO",
@@ -3191,7 +3193,7 @@
       "zanri": [
         "Grozljivka"
       ],
-      "opis": "Čudovito je biti Spider-Man. Vendar ima to svojo ceno: samo Spider-Man lahko zaščiti svoje sovibrane v New Yorku pred grozljivimi zlikovci, ki ogrožajo mesto."
+      "opis": "Čudovito je biti Spider-Man. Vendar pa ima to svojo ceno: samo Spider-Man lahko zaščiti svoje sodržavljane v New Yorku pred grozljivimi zlikovci, ki ogrožajo mesto."
     },
     {
       "kanal": "Cinemax",
@@ -3314,7 +3316,7 @@
         "Akcija",
         "Kriminalka"
       ],
-      "opis": "Mladi agent FBI se infiltruje v drzni tim ekstremnih športnikov, za katere sumi, da stojijo za vrsto nepljudnih, prebrisanih korporativnih ropov."
+      "opis": "Mladi agent FBI se infiltruje v drzni tim ekstremnih športnikov, za katere sumi, da stojijo za vrsto nenavadnih in prebrisanih korporativnih ropov."
     },
     {
       "kanal": "HBO 2",
@@ -3326,7 +3328,7 @@
         "Akcija",
         "Drama"
       ],
-      "opis": "Televizijsko prenašan boj na življenje in smrt, v katerem sta dotična najstnika iz vsakega od dvanajstih okrožij Panema naključno izbrana za tekmovanje."
+      "opis": "Televizijsko prenašan boj na življenje in smrt, v katerem sta mladenič in dekle iz vsakega od dvanajstih okrožij Panema naključno izbrana za tekmovanje."
     },
     {
       "kanal": "STAR Channel",
@@ -3337,7 +3339,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Po hudi prepirovih se člani družbe Skrivnosti d.o.o. znajdejo v letovišču na otoku, kjer bodo raziskali nenavadne dogodke."
+      "opis": "Po hudem prepiru se člani skupine Skrivnosti d.o.o. ločeno odpravijo na letovišče na otoku, da bi raziskali niz nenavadnih dogodkov."
     },
     {
       "kanal": "HBO 3",
@@ -3350,7 +3352,7 @@
         "Drama",
         "ZF & Fantazija"
       ],
-      "opis": "Hobbs in Shaw postavita medsebojne razlike na stran, da bi se spopadla s kibernetsko in gensko izboljšanim anarhistom, ki ogroža prihodnost človeštva."
+      "opis": "Hobbs in Shaw postavita medsebojne zamere na stran, da bi se skupaj spopadla s kibernetsko in gensko izboljšanim zlobnežem, ki ogroža prihodnost človeštva."
     },
     {
       "kanal": "STAR Movies",
@@ -3361,7 +3363,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Mladi dekleti ugotovita, da obiskujeta stare starše, ki jih še nikoli nista spoznali, zato se odločita zamenjati mesti, da bi videli, kako živita drug z drugim."
+      "opis": "Mladi sestri ugotovita, da obiskujeta ločena stara starša, ki ju še nikoli nista spoznali, zato se odločita zamenjati mesti, da bi doživeli drugačen svet."
     },
     {
       "kanal": "Cinemax 2",
@@ -3372,7 +3374,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Una se bori z žalostjo, medtem ko skriva skrivnost, in ne zmore v celoti izraziti svojih čustev, medtem ko krmari skozi vrtinec zahtevnih dogodkov."
+      "opis": "Una se bori z žalostjo in skriva temno skrivnost, medtem ko poskuša ostati močna in se prebiti skozi vrtinec zahtevnih vsakdanjih dogodkov."
     },
     {
       "kanal": "HBO",
@@ -3417,7 +3419,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Emma ima priložnost doživeti dva božiča – enega doma z družino, drugega z novo simpatijo. Pride do presenetljive ugotovitve."
+      "opis": "Emma dobi priložnost, da podoživi dva različna božiča – enega doma z družino in drugega z novo ljubeznijo –, kar jo pripelje do nepričakovanega spoznanja."
     },
     {
       "kanal": "CineStar 2",
@@ -3426,11 +3428,10 @@
       "ura": "16:40",
       "trajanje": 95,
       "zanri": [
-        "Drama",
         "Pustolovščina",
         "Družinski"
       ],
-      "opis": "Zabavna pasja pustolovščina, v kateri bo uživala celotna družina! Odkar je bil kuža, Težavico živi lagodno življenje."
+      "opis": "Zabavna pasja pustolovščina, v kateri bo uživala celotna družina! Kuža Težavico že vse od malega živi v velikem razkošju."
     },
     {
       "kanal": "HBO 2",
@@ -3463,7 +3464,7 @@
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Haileyjina pacientka Amanda Stone je povabljena na zaslišanje zaradi nenadne smrti svojih staršev, v preiskavo pa se vključi tudi Hailey."
+      "opis": "Haileyjino pacientko Amando Stone povabijo na zaslišanje zaradi nenadne smrti njenih staršev, v preiskavo pa se vključi tudi Hailey."
     },
     {
       "kanal": "STAR Movies",
@@ -3485,7 +3486,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Mlada, ambiciozna zakonska posrednica se znajde razpeta med popolnim partnerjem in svojim nepopolnim bivšim."
+      "opis": "Mlada in ambiciozna zakonska posrednica se znajde razpeta med navidezno popolnim partnerjem in svojim nepopolnim bivšim."
     },
     {
       "kanal": "Cinemax",
@@ -3497,7 +3498,7 @@
         "Drama",
         "Pustolovščina"
       ],
-      "opis": "Donald Sutherland in Helen Mirren uprizorita par, ki se v svojem zvestem staremu avtodomu poda na potovanje od doma v Bostonu do doma svoje literarne idole Ernesta Hemingwaya na otočju Florida Keys."
+      "opis": "Donald Sutherland in Helen Mirren uprizorita par, ki se v svojem zvestem staremu avtodomu poda na potovanje od doma v Bostonu do doma svojega literarnega idola Ernesta Hemingwaya na otočju Florida Keys."
     },
     {
       "kanal": "Diva",
@@ -3509,7 +3510,7 @@
         "Pustolovščina",
         "Družinski"
       ],
-      "opis": "Božična navdušenka Lori-Jo se s sostanovalko Tory odpravi na potovanje v mesto, kjer je vedno božič. Spoznata moška s podobnimi pogledi na svet."
+      "opis": "Božična navdušenka Lori-Jo se s sostanovalko Tory odpravi na izlet v mesto, kjer je vedno božič. Tam spoznata moška s podobnimi pogledi na svet."
     },
     {
       "kanal": "CineStar 2",
@@ -3521,7 +3522,7 @@
         "Akcija",
         "Triler"
       ],
-      "opis": "Iz pera genialnega Luca Bessona, ustvarjalca hitov Nikita, Peti element, Veliko modro, Taksi in Ugrabitev, prihaja še ena napeta uspešnica z odlično profiliranimi liki in zgodbo, polno preobratov!"
+      "opis": "Izpod peresa genialnega Luca Bessona, ustvarjalca uspešnic Nikita, Peti element, Velika modrina, Taksi in Ugrabitev, prihaja še en napet film z odlično izrisanimi liki in zgodbo, polno preobratov!"
     },
     {
       "kanal": "Viasat Kino",
@@ -3688,7 +3689,7 @@
       "zanri": [
         "Komedija"
       ],
-      "opis": "Prepričana, da je spoznala popolnega moškega, Iris stori vse bolj smešne in neracionalne korake, da bi Isaacu dokazala, da sta usojena drug drugemu."
+      "opis": "Prepročana, da je spoznala popolnega moškega, Iris stori vse bolj smešne in neracionalne korake, da bi Isaacu dokazala, da sta usojena drug drugemu."
     },
     {
       "kanal": "HBO",
@@ -3890,7 +3891,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "sanje najboljših prijateljev o vodenju kioska na bazenu se hitro razblinijo, kar bi lahko ogrozilo njihov zaslužek in vseživljenjsko prijateljstvo."
+      "opis": "Sanje najboljših prijateljev o vodenju kioska na bazenu se hitro razblinijo, kar bi lahko ogrozilo njihov zaslužek in vseživljenjsko prijateljstvo."
     },
     {
       "kanal": "Viasat Kino",
@@ -3901,7 +3902,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Ko Ryan prejme povabilo na festival Essence, v tem vidi priložnost, da se ponovno poveže s svojimi najboljšimi prijateljicami Sasho, Liso in Dino, zato se deleta odpravijo na potovanje v New Orleans."
+      "opis": "Ko Ryan prejme povabilo na festival Essence, v tem vidi priložnost, da se ponovno poveže s svojimi najboljšimi prijateljicami Sasho, Liso in Dino, zato se dekleta odpravijo na potovanje v New Orleans."
     },
     {
       "kanal": "HBO 2",
