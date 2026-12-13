@@ -1,152 +1,7 @@
 {
-  "posodobljeno": "13.12.2026 ob 21:13",
-  "stevilo_filmov": 264,
+  "posodobljeno": "13.12.2026 ob 23:18",
+  "stevilo_filmov": 251,
   "filmi": [
-    {
-      "kanal": "STAR Crime",
-      "naslov": "Primeri odvetnika Guerrierija",
-      "datum": "2026-12-13",
-      "ura": "19:25",
-      "trajanje": 150,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Upravičeni dvomi. Guido Guerrieri ima dve duši: na eni strani je uspešen odvetnik, na drugi pa popolnoma izgubljen v življenju."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Velika Eleanor",
-      "datum": "2026-12-13",
-      "ura": "19:31",
-      "trajanje": 96,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "June Squibb je živahna 94-letnica, ki pripoveduje zgodbo, ki se nevarno izmakne nadzoru."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božič s Sladkorno vilo",
-      "datum": "2026-12-13",
-      "ura": "20:00",
-      "trajanje": 120,
-      "zanri": [
-        "Drama",
-        "Družinski"
-      ],
-      "opis": "Mlada ženska si želi ustvariti popoln božič, pri tem pa ji pomaga nepričakovana oseba. Ob tem se bo naučila tudi zelo pomembne življenjske lekcije."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Po jutru se dan pozna",
-      "datum": "2026-12-13",
-      "ura": "20:00",
-      "trajanje": 140,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Mlada televizijska producentka sprejme izziv oživitve slabe jutranje oddaje, katere voditelja sta v velikem sporu."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "13 ur: Skrivni vojaki Benghazija",
-      "datum": "2026-12-13",
-      "ura": "20:01",
-      "trajanje": 144,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Film prikazuje resnično zgodbo o šesterici elitnih nekdanjih vojaških operativcev, ki so varovali območje Cie in se kljub nemogočim razmeram borili, ko so teroristi napadli poslopje veleposlaništva..."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Audreynini otroci",
-      "datum": "2026-12-13",
-      "ura": "20:01",
-      "trajanje": 116,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Leta 1969 se dr. Audrey Evans bori proti seksizmu in konvencijam, da bi uvedla revolucionarne metode zdravjenja in ustanovila prvo Hišo Ronalda McDonalda."
-    },
-    {
-      "kanal": "STAR Life",
-      "naslov": "Oblačno z mesnimi kroglicami 2",
-      "datum": "2026-12-13",
-      "ura": "20:05",
-      "trajanje": 115,
-      "zanri": [
-        "ZF & Fantazija"
-      ],
-      "opis": "Film prinaša novo zgodbo o mladem znanstveniku Flintu, ki meni, da je z uničenjem stroja rešil svet."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Zdaj ali nikoli",
-      "datum": "2026-12-13",
-      "ura": "20:20",
-      "trajanje": 115,
-      "zanri": [
-        "Komedija",
-        "Romantika"
-      ],
-      "opis": "Če ste imeli radi romantične komedije Poročna priča z Matthewom McConaugheyjem, Zgodilo se je na Manhattnu in Ta svekrva je moja groza z Jennifer Lopez v glavnih vlogah, boste oboževali tudi to!"
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Tina",
-      "datum": "2026-12-13",
-      "ura": "20:30",
-      "trajanje": 125,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Samoanska učiteljica glasbe, ki živi na Novi Zelandiji, po izgubi hčerke sprejme službo na elitni zasebni šoli in ustanovi šolski zbor."
-    },
-    {
-      "kanal": "Discovery",
-      "naslov": "Reševalna kmetija",
-      "datum": "2026-12-13",
-      "ura": "21:00",
-      "trajanje": 120,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Ujeta v blatu. Misty in Matt se sama znajdeta v odločilni reševalni akciji za lastnike kmetije na Aljaski, ki so zboleli zaradi umazane vode in so ujeti v razpadajoči koči."
-    },
-    {
-      "kanal": "STAR Channel",
-      "naslov": "Podivjana policaja 2",
-      "datum": "2026-12-13",
-      "ura": "21:00",
-      "trajanje": 180,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Dva razuzdana policista iz oddelka za mamilarska kazniva dejanja preiskujeta preprodajo ekstazija na Floridi."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Dnevnik Bridget Jones: Na robu pameti",
-      "datum": "2026-12-13",
-      "ura": "21:00",
-      "trajanje": 160,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Bridgetino osredotočanje na samsko življenje in njeno kariero prekineta nosečnost in ena majhna težava ... Ni prepričana, kdo je oče njenega otroka."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "O, moj bog",
-      "datum": "2026-12-13",
-      "ura": "21:07",
-      "trajanje": 92,
-      "zanri": [
-        "Komedija"
-      ],
-      "opis": "Prepričana, da je spoznala popolnega moškega, Iris stori vse bolj smešne in neracionalne korake, da bi Isaacu dokazala, da sta usojena drug drugemu."
-    },
     {
       "kanal": "HBO",
       "naslov": "Vrni mi jo",
@@ -2311,20 +2166,22 @@
       "ura": "14:35",
       "trajanje": 110,
       "zanri": [
-        "Triler"
+        "Triler",
+        "Kriminalka",
+        "ZF & Fantazija"
       ],
-      "opis": "Napeti SF triler producenata megapopularne serije Stranger Things. Priča prati bivšeg zatvorenika koji je u bijegu od federalnih vlasti, izvanzemaljskih vojnika i bande na čijem je čelu James Franco."
+      "opis": "Napeti znanstvenofantastični triler producentov megapopularne serije Stranger Things. Zgodba spremlja nekdanjega zapornika, ki je na begu pred zveznimi oblasti, vesoljskimi vojaki in tolpo, ki jo vodi James Franco."
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Poznati Dodir",
+      "naslov": "Znani dotik",
       "datum": "2026-12-15",
       "ura": "14:41",
       "trajanje": 91,
       "zanri": [
         "Drama"
       ],
-      "opis": "Film prati osamdesetogodišnju ženu dok odlazi živjeti u dom za starije osobe i bori se s odnosom prema sebi i svojim njegovateljima."
+      "opis": "Film spremlja osemdesetletno žensko, ki se preseli v dom za starejše občane ter se bori z odnosom do sebe in svojih negovalcev."
     },
     {
       "kanal": "HBO 2",
@@ -2346,29 +2203,31 @@
       "zanri": [
         "Romantika"
       ],
-      "opis": "Proslavljeni vojni ugovaratelj vraća se na mjesto svojih najvećih trijumfa u karijeri i ponovno se povezuje s davnom ljubavi dok se neočekivano zaljubljuje u napornu časnicu zračnih snaga koja mu..."
+      "opis": "Slavni vojaški pogodbenik se vrne na kraj svojih največjih kariernih uspehov in ponovno naveže stik z nekdanjo ljubeznijo, medtem ko se nepričakovano zaljubi v vnemo polno častnico letalskih sil, ki mu..."
     },
     {
       "kanal": "HBO",
-      "naslov": "Zlatni Rez",
+      "naslov": "Zlati rez",
       "datum": "2026-12-15",
       "ura": "14:55",
       "trajanje": 100,
       "zanri": [
-        "Drama"
+        "Akcija",
+        "Drama",
+        "ZF & Fantazija"
       ],
-      "opis": "U distopijskoj budućnosti dva neočekivana pobunjenika kreću u utrku s vremenom u borbi između ljubavi, humanosti i nemilosrdnog savršenstva."
+      "opis": "V distopični prihodnosti se dva nepričakovana upornika podata v tekmo s časom v boju med ljubeznijo, človečnostjo in neusmiljeno popolnostjo."
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Zvjezdana Prašina",
+      "naslov": "Zvezdna prašina",
       "datum": "2026-12-15",
       "ura": "15:15",
       "trajanje": 150,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Mladić Tristan odlazi u vilinsko carstvo da bi pronašao palu zvijezdu kojom će zaprositi djevojku iz svog gradića."
+      "opis": "Mladi Tristan se odpravi v vilinsko kraljestvo, da bi našel padlo zvezdo, s katero bi zaprosil dekle iz svojega rojstnega kraja."
     },
     {
       "kanal": "STAR Crime",
