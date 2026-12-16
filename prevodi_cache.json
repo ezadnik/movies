@@ -9686,5 +9686,525 @@
   "08e6d2da40848dee41a6fb8c41d8cb925bcb29e6ddf6890c5d1372682d0f972d": {
     "naslov": "Nič me ni",
     "opis": "\"Nič me ni\" je nekonvencionalno potovanje skozi življenje in čas Boba Dylana."
+  },
+  "d926884ba54d1fcfb55b21a31e933f1ba8e8283accaf24811e4b97154059882e": {
+    "naslov": "Freaky",
+    "opis": "Filmska predelava žanra zamenjave teles, kot si jo lahko zamislijo le ustvarjalci uspešnice V vsakem trenutku umri: najstnica zamenja telo z morilskim manirom."
+  },
+  "2cd65aff56c2891c86ca105a5de55f32142afa8652e50b8a707e6d75d9deb168": {
+    "naslov": "Freaky",
+    "opis": "Filmska predelava žanra zamenjave teles, kot si jo lahko zamislijo le ustvarjalci uspešnice V vsakem trenutku umri: najstnica zamenja telo z morilskim manirom."
+  },
+  "1ed399d68d17903eba0cbfcb12f6b8be032d0436b808343ba72c1f40b221dcd6": {
+    "naslov": "Božična iskanja",
+    "opis": "Letos božiča se Riley bori za rešitev svojega zavetišča za živali, ne da bi vedela, da princ Edward načrtuje nakup zemljišča v poslovne namene..."
+  },
+  "8592132ae576af8ea64c096ec738fe6e88dec83a202d21299f532f616ae475fd": {
+    "naslov": "Božična iskanja",
+    "opis": "Letos božiča se Riley bori za rešitev svojega zavetišča za živali, ne da bi vedela, da princ Edward načrtuje nakup zemljišča v poslovne namene..."
+  },
+  "16ef08bb1284c8cbc74d9538d7ada61127c423b82ee26563a1d73c5b22943c82": {
+    "naslov": "Neodpete pesmi",
+    "opis": "Uporabna najstnica Natsumi zapusti Tokio, da bi preživela poletje z otujeno teto Reiko na otoku Kodžima, kjer je odraščala njena mati."
+  },
+  "d547ab939909b83026ad05d9b980743259550cc278204b17ac7e029d88080282": {
+    "naslov": "Neodpete pesmi",
+    "opis": "Uporabna najstnica Natsumi zapusti Tokio, da bi preživela poletje z otujeno teto Reiko na otoku Kodžima, kjer je odraščala njena mati."
+  },
+  "bd2cef13325146b34bf0722f7052764476e05b496ddff600e03778d3e60f6b53": {
+    "naslov": "Igre lakote: Šojka rugalica, 1. del",
+    "opis": "Pod vodstvom predsednice Coin in ob podpori zanesljivih prijateljev se Katniss bori, da reši Peeto in narod, ki ga je navdihnila njena pogumnost."
+  },
+  "e89cc15f8c93e1e8bee9ac5512afd742edbf066d83c7eb2964c9605e4c51084e": {
+    "naslov": "Igre lakote: Šojka rugalica, 1. del",
+    "opis": "Pod vodstvom predsednice Coin in ob podpori zanesljivih prijateljev se Katniss bori, da reši Peeto in narod, ki ga je navdihnila njena pogumnost."
+  },
+  "06ec84d328c21fc629c101626c02416410fe6b525f286e6f4d3f92c5472a762a": {
+    "naslov": "The Bad Guys",
+    "opis": "Da bi se izognila z zaporniški kazni, mora tolpa zloglasnih živalskih kriminalcev izpeljati svojo doslej najzahtevnejšo prevaro: postati morajo pridni."
+  },
+  "ddfae7a999976199f69cc49fc8f714665c2888fa3beea9f41b2d2937cf122a65": {
+    "naslov": "The Bad Guys",
+    "opis": "Da bi se izognila z zaporniški kazni, mora tolpa zloglasnih živalskih kriminalcev izpeljati svojo doslej najzahtevnejšo prevaro: postati morajo pridni."
+  },
+  "33edcf7bfa47ef3fa646ea2955079ead2e4b5fdb3ecf707c7a228408add7bdba": {
+    "naslov": "Mikado",
+    "opis": "Mikado in Laetitia z otrokoma živita v kombiju. Ko se kombi pokvari, poletje preživita v hiši, kar postavlja pod vprašaj njun alternativni način življenja."
+  },
+  "06a679f8f0488d43db18185217333ab10710ce623d62ee09e88d2fbeb3795a74": {
+    "naslov": "Mikado",
+    "opis": "Mikado in Laetitia z otrokoma živita v kombiju. Ko se kombi pokvari, poletje preživita v hiši, kar postavlja pod vprašaj njun alternativni način življenja."
+  },
+  "32a64e60957fd2b9cfb5dce9b6b0a993f27909761079a7ff046ca82e78acba8f": {
+    "naslov": "Očetje",
+    "opis": "Film spremlja skupino telovadk, katerih očetje jih morajo spremljati na potovanju v Berlin leta 1989 – ravno takrat, ko pade berlinski zid."
+  },
+  "d0b3b5d0d8c06dd69b0175c0c26be04e7e6a148c48c9f6a2672d1dd6ef1bdd45": {
+    "naslov": "Očetje",
+    "opis": "Film spremlja skupino telovadk, katerih očetje jih morajo spremljati na potovanju v Berlin leta 1989 – ravno takrat, ko pade berlinski zid."
+  },
+  "c0fe460660029a9a1b4dcf9f4a7c917ad2e1e61d9c351f2db0e03c4468dda996": {
+    "naslov": "Medtem na Zemlji",
+    "opis": "Z Elso stopi v stik neznana življenjska oblika, ki trdi, da lahko na Zemljo vrne njenega starejšega brata, ki je izginil med vesoljsko misijo…"
+  },
+  "bd6579ed7342ccba9a5219575fba6e3ab6ca0e714bbe1317230acb26021ff75c": {
+    "naslov": "Medtem na Zemlji",
+    "opis": "Z Elso stopi v stik neznana življenjska oblika, ki trdi, da lahko na Zemljo vrne njenega starejšega brata, ki je izginil med vesoljsko misijo…"
+  },
+  "71361a7501d47670417a7c583d4488fc2045570e2ecf43de437a28eff243df27": {
+    "naslov": "Ples živih",
+    "opis": "Sanje strastne najstniške borke se razblinijo, ko prekrši pravila. Njen oče, izkušeni borec, ki se spopada z izgubo žene, jo mora spet usmeriti."
+  },
+  "a38763e10a1f3121779238429bd3b8a4277e1854e33cce6f8b92ed9c478ba84d": {
+    "naslov": "Ples živih",
+    "opis": "Sanje strastne najstniške borke se razblinijo, ko prekrši pravila. Njen oče, izkušeni borec, ki se spopada z izgubo žene, jo mora spet usmeriti."
+  },
+  "75d6fffcbae78432e296e67185459d66bdafab8d11205e7d177b0354e5f1179d": {
+    "naslov": "Ljubezenska apokalipsa",
+    "opis": "Čustven lastnik hotela za pse, ki se bori z okoljsko tesnobo, preko tehnične podpore za solarne luči najde nepričakovano ljubezen."
+  },
+  "a0a6870fcd7669048418539978f378ca2248c978bb8d115d9c62acabff4a322c": {
+    "naslov": "Ljubezenska apokalipsa",
+    "opis": "Čustven lastnik hotela za pse, ki se bori z okoljsko tesnobo, preko tehnične podpore za solarne luči najde nepričakovano ljubezen."
+  },
+  "b0410d5830c9cfc2fd1e4570b097530527bcf6c56105c33aa2efe9066a08545e": {
+    "naslov": "Sestop črnega jastreba",
+    "opis": "Vojna drama v režiji Ridleyja Scotta, ki temelji na resničnih dogodkih. Prikazuje junaške akcije med ameriškim posredovanjem v Somaliji oktobra 1993."
+  },
+  "88e39047bc9f8ceb836e4d0b29a692a3aef6c4ffd5c47aeb2e7f13d700b7bc2b": {
+    "naslov": "Sestop črnega jastreba",
+    "opis": "Vojna drama v režiji Ridleyja Scotta, ki temelji na resničnih dogodkih. Prikazuje junaške akcije med ameriškim posredovanjem v Somaliji oktobra 1993."
+  },
+  "5006b2877d53dbef4fe59d39a077682c8ca1b2471d5861ab13ffb78726c20a53": {
+    "naslov": "Preklicana izpoved",
+    "opis": "Zgodba o treh nedolžnih dečkih, ki so bili leta 1983 krivično obsojeni za umor, ter mladem priči, ki je bil primoran pričati proti njim."
+  },
+  "d2e49b06f0a846ade9fa63441be371244dc5911ae54b4ed67b6b05ac9a32237d": {
+    "naslov": "Preklicana izpoved",
+    "opis": "Zgodba o treh nedolžnih dečkih, ki so bili leta 1983 krivično obsojeni za umor, ter mladem priči, ki je bil primoran pričati proti njim."
+  },
+  "3f275f70e98fe424193c88acc10ffb55b4d59c52b07379375149bf7e43b114a2": {
+    "naslov": "Fargo",
+    "opis": "Prodajalec avtomobilov Jerry se zaradi dolgov znajde v zagati in skuje načrt, da bi najel nekoga, ki bi ugrabil njegovo ženo ter zahteval odkupnino od njenega premožnega očeta."
+  },
+  "157ae3a816b8fa12dc330ffea27aacb5d2e805113590ede8c97d90f6a9871d7f": {
+    "naslov": "Fargo",
+    "opis": "Prodajalec avtomobilov Jerry se zaradi dolgov znajde v zagati in skuje načrt, da bi najel nekoga, ki bi ugrabil njegovo ženo ter zahteval odkupnino od njenega premožnega očeta."
+  },
+  "6fb644dc523f7a2c830208c60e8b40e8d509398e359cf8710fd075469f3bea88": {
+    "naslov": "Bilo je nekoč v Gazi",
+    "opis": "Leta 2007 Yahya v Gazi dela v restavraciji svojega prijatelja Osame, kar pa je le krinka za preprodajo droge. Spopasti se morata s skorumpiranim policistom."
+  },
+  "3ab2e8da4abe1e8e6207d82dd31dc9485ed70d71e875d242cbe5c1871a3892f9": {
+    "naslov": "Bilo je nekoč v Gazi",
+    "opis": "Leta 2007 Yahya v Gazi dela v restavraciji svojega prijatelja Osame, kar pa je le krinka za preprodajo droge. Spopasti se morata s skorumpiranim policistom."
+  },
+  "7934bb15314dbe515b3eff5d732d22ee4b74c0ec3c05aebade9d9d01c1f0eb44": {
+    "naslov": "Problemist",
+    "opis": "Alejandro je ambiciozen oblikovalec igrač, ki se trudi uresničiti svoje nenavadne ideje v New Yorku."
+  },
+  "a62c9e5966e554a520ef8358a8d6598e18d9fd1893ab898b42afe2eed54aabfb": {
+    "naslov": "Problemist",
+    "opis": "Alejandro je ambiciozen oblikovalec igrač, ki se trudi uresničiti svoje nenavadne ideje v New Yorku."
+  },
+  "937c22a1bed7d2bd14f6d0e8cad90cbcbe854f00380a4a80eb181d36a4d24833": {
+    "naslov": "Zelena noč",
+    "opis": "Ujeta v zakonu, v katerem jo mož Korejec zatira, Kitajka se poda na razburljivo pustolovščino z skrivnostno zelenolaso dekle."
+  },
+  "9763a30f5de0364c65e43fb408ea51a2e7eea9a658d3d6eca630294a213e0190": {
+    "naslov": "Zelena noč",
+    "opis": "Ujeta v zakonu, v katerem jo mož Korejec zatira, Kitajka se poda na razburljivo pustolovščino z skrivnostno zelenolaso dekle."
+  },
+  "f0a7512c0d9368c8401297ec2d4b46f1def2b378c28fb1df8e51fa60bec93cac": {
+    "naslov": "Ex Machina",
+    "opis": "Caleb, 26-letni programer, je izbran za sodelovanje v nenavadnem in fascinantnem poskusu, v katerem mora komunicirati s prvo pravo umetno inteligenco na svetu, nameščeno v telo kače..."
+  },
+  "9c81cfa585a6ad5c5398ddf236469b8aeb52fba4595533d1578d43402d72b828": {
+    "naslov": "Ex Machina",
+    "opis": "Caleb, 26-letni programer, je izbran za sodelovanje v nenavadnem in fascinantnem poskusu, v katerem mora komunicirati s prvo pravo umetno inteligenco na svetu, nameščeno v telo kače..."
+  },
+  "f6af3b6fabc4c04274b8a3624c3e311777922bc48d64227b52efeb789a708b48": {
+    "naslov": "Nihče",
+    "opis": "Naključno srečanje namrgodenega predmestnega moža z mafijo ga popelje na brutalno pot, ki bo razkrila njegove temne in smrtonosne skrivnosti."
+  },
+  "a97ca9328addba11c598e7ff064bb8f27596cf824cbb78918b7a0ec8886ac3a2": {
+    "naslov": "Nihče",
+    "opis": "Naključno srečanje namrgodenega predmestnega moža z mafijo ga popelje na brutalno pot, ki bo razkrila njegove temne in smrtonosne skrivnosti."
+  },
+  "d42456c76e7d00c543910021a3cc975f968151a164dcf560bde9c7e9ee0f02a2": {
+    "naslov": "Kraljevi predmestja",
+    "opis": "Ko dokazi v primeru umora kolega začnejo kazati na izkušenega newyorškega policista, je prisiljen delovati proti policijski kulturi, del katere je bil tudi sam ves čas svoje kariere."
+  },
+  "5665127f7b90f432e29ed011f30f94b4cfe0708db514843536854dee835d6a7c": {
+    "naslov": "Kraljevi predmestja",
+    "opis": "Ko dokazi v primeru umora kolega začnejo kazati na izkušenega newyorškega policista, je prisiljen delovati proti policijski kulturi, del katere je bil tudi sam ves čas svoje kariere."
+  },
+  "e70a63885bb468f5939220f602b1f435a99f4c5e94f42c89cd1f9c2359d0c7b8": {
+    "naslov": "Gospa Kika",
+    "opis": "Med nosečnostjo z drugim otrokom se Kika sooča s smrtjo svojega partnerja. Popolnoma strta in brez denarja mora ostati močna in si hitro zaslužiti denar."
+  },
+  "b4be5d1801d5e5ea829a55e8ca053eb053ed9b760de11cffb67ccb107c062928": {
+    "naslov": "Gospa Kika",
+    "opis": "Med nosečnostjo z drugim otrokom se Kika sooča s smrtjo svojega partnerja. Popolnoma strta in brez denarja mora ostati močna in si hitro zaslužiti denar."
+  },
+  "6a5799de3ab2925dc266a539771c007b8837eea6f8608963f29d4c7199b0eb0c": {
+    "naslov": "Ženska, ki je preveč vedela",
+    "opis": "Tarlan (65) je priča umoru, ki ga je zagrešila vplivna vladna oseba. Ko policija noče začeti preiskave, vzame Tarlan stvari v svoje roke."
+  },
+  "d04c02068be4a418f20b8566b8ba6feeae0f036343d16aa6add2745e54869fbe": {
+    "naslov": "Ženska, ki je preveč vedela",
+    "opis": "Tarlan (65) je priča umoru, ki ga je zagrešila vplivna vladna oseba. Ko policija noče začeti preiskave, vzame Tarlan stvari v svoje roke."
+  },
+  "7add58acde22b2845dbe368d6413efa5481e6f4c0907ce30e3f10e0e0dac0705": {
+    "naslov": "Z roko v roki s hudičem",
+    "opis": "V podeželski Španiji v osemdesetih letih prejšnjega stoletja par, ki žaluje za izgubo sina, na poti sreča francoskega dečka in njegove starše, kar sproži mračen niz dogodkov."
+  },
+  "8e8faa45fdf513afbfddd3756b58390037029716e19e11e1ddf62dac82a880ae": {
+    "naslov": "Z roko v roki s hudičem",
+    "opis": "V podeželski Španiji v osemdesetih letih prejšnjega stoletja par, ki žaluje za izgubo sina, na poti sreča francoskega dečka in njegove starše, kar sproži mračen niz dogodkov."
+  },
+  "0b58dfc1014f4aa9badb80731ca1625c4cdee6c6e5c96bd870a350346e0c62b1": {
+    "naslov": "Dogodivščine v italijanskem slogu 2",
+    "opis": "Pago in Rice sledita Bibiju v Sofijo, da bi spoznal svojo novo simpatijo, kjer pa se znajdeta na tnalu balkanskega podzemlja in italijanskih tajnih služb."
+  },
+  "8de5587d25744628e5787a7e6c91436bf25223465fae6f377f7f518be1864800": {
+    "naslov": "Dogodivščine v italijanskem slogu 2",
+    "opis": "Pago in Rice sledita Bibiju v Sofijo, da bi spoznal svojo novo simpatijo, kjer pa se znajdeta na tnalu balkanskega podzemlja in italijanskih tajnih služb."
+  },
+  "4d50db6ae32f445dd3aabdb74193b34adae6b13b5559fc829b4ac6ec5e8a6065": {
+    "naslov": "Jobs",
+    "opis": "Biografski film o Steveu Jobsu (Ashton Kutcher) spremlja kariero soustanovitelja podjetja Apple od njegovih začetkov v garaži do statusa enega najbolj občudovanih inovatorjev v računalniški industriji."
+  },
+  "5d9a17cb70b9733aadc073a44c21889d33325874c51f9c0c461de3e61a2425eb": {
+    "naslov": "Jobs",
+    "opis": "Biografski film o Steveu Jobsu (Ashton Kutcher) spremlja kariero soustanovitelja podjetja Apple od njegovih začetkov v garaži do statusa enega najbolj občudovanih inovatorjev v računalniški industriji."
+  },
+  "700aef5a46f59822178771daad36994048bc1b190d904ecae15c26307822a5c9": {
+    "naslov": "Nedokončani posel",
+    "opis": "Santiago prispe v Urugvaj, ker beži pred argentinsko policijo. S pomočjo policijske uniforme si pridobi podporo domačinov in sanja o novi ljubezni."
+  },
+  "c7a6aee7451355ddbee4827532380ed554dfd803e7af1b3ad612210c9d96f7a7": {
+    "naslov": "Nedokončani posel",
+    "opis": "Santiago prispe v Urugvaj, ker beži pred argentinsko policijo. S pomočjo policijske uniforme si pridobi podporo domačinov in sanja o novi ljubezni."
+  },
+  "dce56c533167ad82625494525987de2262caef28e4461132592d4a49c0e049b5": {
+    "naslov": "Gospodična Daisy in njen voznik",
+    "opis": "Ko upokojena učiteljica Daisy povzroči prometno nesrečo, si mora za voznika najeti Afroameričana Hokeja."
+  },
+  "1641eb0ab35db63970127bc1239d050f04a383b76836bd2f89182e902ae719ec": {
+    "naslov": "Gospodična Daisy in njen voznik",
+    "opis": "Ko upokojena učiteljica Daisy povzroči prometno nesrečo, si mora za voznika najeti Afroameričana Hokeja."
+  },
+  "277a06e794e9b16f161ff9f9c0f0de8a252355a21b550f365403388967703350": {
+    "naslov": "Maček v čevljih",
+    "opis": "Animirani film spremlja razburljive prigode kožuhastega odmetnika v čevljih, ki združi moči s starim prijateljem in svojo žensko dvojnico, pretkano tatvino Kitty."
+  },
+  "dce4df6f8f9435926867d56361af0a8d85efa932932dd60e589fd194fbe66923": {
+    "naslov": "Maček v čevljih",
+    "opis": "Animirani film spremlja razburljive prigode kožuhastega odmetnika v čevljih, ki združi moči s starim prijateljem in svojo žensko dvojnico, pretkano tatvino Kitty."
+  },
+  "35bc63b70021d2116ab14fe84ca8742732694bad909eec4e9e2e3b0d182d0cc7": {
+    "naslov": "Nežno listje",
+    "opis": "Ko oče 11-letne Yune pristane v bolnišnici, se ji svet obrne na glavo. Z vrnitvijo otujene matere se Yuna ustraši korenitih sprememb."
+  },
+  "d8dfa422f811e90474573d108ad455f0a80f3af69b608b07102de03bf46b5b0a": {
+    "naslov": "Nežno listje",
+    "opis": "Ko oče 11-letne Yune pristane v bolnišnici, se ji svet obrne na glavo. Z vrnitvijo otujene matere se Yuna ustraši korenitih sprememb."
+  },
+  "d80c9e226004ab536f12ca3db07a32d1108beef1ab75039a874905d09093f1bb": {
+    "naslov": "Zvezda",
+    "opis": "Majhen, a pogumen osel in njegovi živalski prijatelji postanejo neopevani junaki prvega božiča."
+  },
+  "2ef88521de530d0f7e1095738bddb7cbba109655045d70cfb0d8f87695bdf7f0": {
+    "naslov": "Zvezda",
+    "opis": "Majhen, a pogumen osel in njegovi živalski prijatelji postanejo neopevani junaki prvega božiča."
+  },
+  "5177934165e4df388a7b761a81a1ad7a93aa537f2743af162475eb298a18db55": {
+    "naslov": "Svetnik",
+    "opis": "Najnovejša naloga Simona Templarja, znanega kot Svetnik, je kraja skrivnega postopka hladne fuzije po naročilu."
+  },
+  "3b1611d583eab70ae378d53c9002dd70ebf681941eef39d014f924a693258890": {
+    "naslov": "Svetnik",
+    "opis": "Najnovejša naloga Simona Templarja, znanega kot Svetnik, je kraja skrivnega postopka hladne fuzije po naročilu."
+  },
+  "adb1e952dcefe04c79efb94422e5d318f19de1b83ed1d17c6eec4046a5275e1c": {
+    "naslov": "Strupena ljubezen",
+    "opis": "Ljubezenska zgodba o paru, ki sta se ponovno združila leta potem, ju je tragedija ločila."
+  },
+  "ec701e0b88a4c8ad2877a12cf1607ab1cd4a72113112f3e38d0fcec9d3f7e3ba": {
+    "naslov": "Strupena ljubezen",
+    "opis": "Ljubezenska zgodba o paru, ki sta se ponovno združila leta potem, ju je tragedija ločila."
+  },
+  "006df4ee4dba95d6e316fa744036bedd4d73c54413a1f258d9a1d3e69e310fd6": {
+    "naslov": "Ready Player One: Igralec št. 1",
+    "opis": "Ko umre stvarnik sveta navidezne resničnosti, imenovane OASIS, zapusti svoje ogromno bogastvo tistemu, ki bo prvi našel digitalno velikonočno jajce, ki ga je skril nekje v OASIS-u, s čimer sproži tekmovanje..."
+  },
+  "25d731def6af90e2f2b7adf3fbb633222739519578019fb1b30e3e1b4576ef72": {
+    "naslov": "Ready Player One: Igralec št. 1",
+    "opis": "Ko umre stvarnik sveta navidezne resničnosti, imenovane OASIS, zapusti svoje ogromno bogastvo tistemu, ki bo prvi našel digitalno velikonočno jajce, ki ga je skril nekje v OASIS-u, s čimer sproži tekmovanje..."
+  },
+  "96edd2f63b3d5e268702d54f0cda915e80c0d06f6daac07941f1262a6e92848b": {
+    "naslov": "Signal",
+    "opis": "Nic (Brenton Thwaites), Haley (Olivia Cooke) in Jonah (Beau Knapp) so trije študentje, ki razmišljajo o prihodnosti."
+  },
+  "d041924c15885af6d06530a425c6dbffc80520150c4dd264f40b4364b12421a8": {
+    "naslov": "Signal",
+    "opis": "Nic (Brenton Thwaites), Haley (Olivia Cooke) in Jonah (Beau Knapp) so trije študentje, ki razmišljajo o prihodnosti."
+  },
+  "e18c0ad70a0d638de53dfcd14cb4ab780c8020e36821e6149c40d5abe87aac4d": {
+    "naslov": "Hugo",
+    "opis": "Leta 1931 v Parizu sirota po imenu Hugo Cabret, ki živi v zidovih železniške postaje, se zaplete v skrivnost, povezano z njegovim pokojnim očetom in avtomatom."
+  },
+  "0478721f1106c2a631a90181bac7efc77767a3903eb9220687bff8a14e940fa7": {
+    "naslov": "Hugo",
+    "opis": "Leta 1931 v Parizu sirota po imenu Hugo Cabret, ki živi v zidovih železniške postaje, se zaplete v skrivnost, povezano z njegovim pokojnim očetom in avtomatom."
+  },
+  "ed38f1c03d75d7cb44c18fb5ce195f350720a4ef7cfaeb7f797116cba2301b3c": {
+    "naslov": "Beli očnjak",
+    "opis": "Ta klasična zgodba je pripovedovana iz perspektive ponosnega in pogumnega volka, Belega očnjaka, ki nas popelje na pustolovščino življenja."
+  },
+  "594a9ba94bce89a1ad7f8ca0700c3965ece2ab998fe91be4dbf693f971d3ac0d": {
+    "naslov": "Beli očnjak",
+    "opis": "Ta klasična zgodba je pripovedovana iz perspektive ponosnega in pogumnega volka, Belega očnjaka, ki nas popelje na pustolovščino življenja."
+  },
+  "780c733945cd47994a41a499bb1f3b019386b416d939d5efae2714b76ba50974": {
+    "naslov": "Step Up 4",
+    "opis": "Emily pride v Miami, da bi postala poklicna plesalka. Zaplete se s Seanom, vodjo plesne skupine, katere sosesko ogrožajo razvojni načrti Emilynega očeta."
+  },
+  "5c92d86de4ddd95437c749aea8049c79d4ceab3079c11b208dd3f5e634787f0f": {
+    "naslov": "Step Up 4",
+    "opis": "Emily pride v Miami, da bi postala poklicna plesalka. Zaplete se s Seanom, vodjo plesne skupine, katere sosesko ogrožajo razvojni načrti Emilynega očeta."
+  },
+  "7a63d3ccb0900a57751724c94d29ec468814c8a9d30b0c81a2640edf9583b2a2": {
+    "naslov": "Božič na svetilniku",
+    "opis": "Ločena Melanie in njen sin Jason odpotujeta za božič na odtujen otok, kjer delata za sovražno razpoloženega, a postavnega lastnika svetilnika Petra."
+  },
+  "d58851b83b11064da52f7d7c112df7ca10e587d7d8ef32b4f09580172e848445": {
+    "naslov": "Božič na svetilniku",
+    "opis": "Ločena Melanie in njen sin Jason odpotujeta za božič na odtujen otok, kjer delata za sovražno razpoloženega, a postavnega lastnika svetilnika Petra."
+  },
+  "af604a74148ce4074d87b30ae1f5d4488dba7e7c7f702f213c2e29580300e256": {
+    "naslov": "Najboljše od mene",
+    "opis": "Najbolj priljubljeni pisatelj romantičnih zgodb nas tokrat popelje po življenjskih poteh dveh popolnoma različnih srednješolcev, ki ju okoliščine po strastni ljubezenski zvezi ločijo za 20 let."
+  },
+  "66cc030f80d3799c9db379824cf6e7e565eff220773f2c160fe5201f35fa6230": {
+    "naslov": "Najboljše od mene",
+    "opis": "Najbolj priljubljeni pisatelj romantičnih zgodb nas tokrat popelje po življenjskih poteh dveh popolnoma različnih srednješolcev, ki ju okoliščine po strastni ljubezenski zvezi ločijo za 20 let."
+  },
+  "ebb399cd860b222353b82ee05606aab5d60c7c0ea2bd4510e79deea1359c58a7": {
+    "naslov": "Mlečni zubi",
+    "opis": "Medtem ko se v Romuniji v 80. letih prejšnjega stoletja bliža revolucija, se mora mlada Maria nenadoma soočiti s krutostjo odraslega sveta, ko ji sestra neznano kje izgine."
+  },
+  "2c5f912470252cdd68db7583feb110a590a4e2bf2c3ddfa12a757615a9b3f1f7": {
+    "naslov": "Mlečni zubi",
+    "opis": "Medtem ko se v Romuniji v 80. letih prejšnjega stoletja bliža revolucija, se mora mlada Maria nenadoma soočiti s krutostjo odraslega sveta, ko ji sestra neznano kje izgine."
+  },
+  "d2213aa7d1881ce5c6812d701e82f894af456fc5e6a6b32c3e1276713491af2c": {
+    "naslov": "Köln 75",
+    "opis": "Zgodba o 18-letni Veri Brandes, ki kljub željam staršev najame Kölnsko opero, da bi leta 1975 v Köln pripeljala Keitha Jarretta."
+  },
+  "33e31d06b7bfefb4d57525d89239d2a4fb866d633d2b3b7853351bf4d34f6b6e": {
+    "naslov": "Köln 75",
+    "opis": "Zgodba o 18-letni Veri Brandes, ki kljub željam staršev najame Kölnsko opero, da bi leta 1975 v Köln pripeljala Keitha Jarretta."
+  },
+  "98e64b135ffe732ff55550b9c42ce601cd38ef8923bb9ccdba3fcc374f5f67f3": {
+    "naslov": "Božična molitev",
+    "opis": "Izčrpana ilustratorka najde navdih, ko uresničuje iskrene praznične želje nekega otroka."
+  },
+  "e7803ddc77756ccb603b16f9a23a1321572e409475af08ff6f687bb38f11ae16": {
+    "naslov": "Božična molitev",
+    "opis": "Izčrpana ilustratorka najde navdih, ko uresničuje iskrene praznične želje nekega otroka."
+  },
+  "1dad65c8e2c9f864ab778140afb885cc3c02200800b6d43172817f88e12a39b1": {
+    "naslov": "Hobit: Bitka petih vojska",
+    "opis": "Zmaj je zapustil Samotno goro in prebivalci Jezernega mesta slutijo bližajočo se nevarnost. Orki, škrati, vilinci in ljudje se pripravljajo na vojno."
+  },
+  "da6df0d2a054e8b3480ac61bd99e351cc99a705c3f0af40feec72dfe9a5ab41b": {
+    "naslov": "Hobit: Bitka petih vojska",
+    "opis": "Zmaj je zapustil Samotno goro in prebivalci Jezernega mesta slutijo bližajočo se nevarnost. Orki, škrati, vilinci in ljudje se pripravljajo na vojno."
+  },
+  "415b51ce366ef8d785e5cd0aa41b6071fc7691febf0d90781f2541a6f987593b": {
+    "naslov": "Ko jaganjci utihnejo",
+    "opis": "Mlada FBI-jeva pripravnica opravi pogovor z zaprtim kanibalskim psihopatom Hannibalom \"Kanibalom\" Lecterom v upanju, da ji bo pomagal odkriti identiteto serijskega morilca."
+  },
+  "99d651251b56d1ce54ed8bcca07a8cecfd058d005aabb0cddb6ef0ff921b271b": {
+    "naslov": "Ko jaganjci utihnejo",
+    "opis": "Mlada FBI-jeva pripravnica opravi pogovor z zaprtim kanibalskim psihopatom Hannibalom \"Kanibalom\" Lecterom v upanju, da ji bo pomagal odkriti identiteto serijskega morilca."
+  },
+  "b81a0e6d1ae425f1714c02fe2460727576f87bc736ba7053afd0845ee36a92bd": {
+    "naslov": "Božič v Newportu",
+    "opis": "Premožna pripadnica visoke družbe Ella se čudežno znajde 120 let v prihodnosti. Prepusti se novi ljubezenski zvezi, a se lahko vrne v leto 1905?"
+  },
+  "e8e7756e4a6aef6639c6ede75d017c6a9ddfc9b1e095b83d7dcd522d7a4bbc99": {
+    "naslov": "Božič v Newportu",
+    "opis": "Premožna pripadnica visoke družbe Ella se čudežno znajde 120 let v prihodnosti. Prepusti se novi ljubezenski zvezi, a se lahko vrne v leto 1905?"
+  },
+  "48ea7c2e656c722803d83b2a49ce0437c4beb1fe462e2ef64d3a1d8fbb189b77": {
+    "naslov": "Transformers: Zadnji vitez",
+    "opis": "Smrtonosna grožnja iz Zemeljske preteklosti se ponovno pojavi. Autoboti in Decepticoni se podajo na lov za izgubljenim artefaktom, medtem ko Optimus Prime v vesolju sreča svojega stvaritelja."
+  },
+  "e4fc0390978d4ee611c689b80b0944b78a136f2eff88378b593646689a5101a5": {
+    "naslov": "Transformers: Zadnji vitez",
+    "opis": "Smrtonosna grožnja iz Zemeljske preteklosti se ponovno pojavi. Autoboti in Decepticoni se podajo na lov za izgubljenim artefaktom, medtem ko Optimus Prime v vesolju sreča svojega stvaritelja."
+  },
+  "e3fd00796bd56950bcb0a8c08c592071cabe66aa86655b90ec1a18fe22e99696": {
+    "naslov": "Na robu prihodnosti",
+    "opis": "Neporažena nezemeljska rasa sproži neusmiljen napad na Zemljo. Major Cage v nekaj minutah umre, a se nepojasnjeno znajde v časovni zanki, v kateri nenehno podoživlja isti krvavi spopad."
+  },
+  "6383b0cc47ef53f8e417f47bb513437406a85040b22188186d93bf67905725c9": {
+    "naslov": "Na robu prihodnosti",
+    "opis": "Neporažena nezemeljska rasa sproži neusmiljen napad na Zemljo. Major Cage v nekaj minutah umre, a se nepojasnjeno znajde v časovni zanki, v kateri nenehno podoživlja isti krvavi spopad."
+  },
+  "bd128d479862978b19ba9b0478cbd766b140fe0277f941162346adf162a7c5ba": {
+    "naslov": "John Wick",
+    "opis": "Ko ga brutalen ruski mafijec prisili, da se upokojeni plačani morilec vrne k staremu poslu, se nemilosrdno poda na lov za svojimi nasprotniki."
+  },
+  "2b26b6da22ca61c8c988d5d8eeb7095fb44af529c3798a7feea246f66bab6711": {
+    "naslov": "John Wick",
+    "opis": "Ko ga brutalen ruski mafijec prisili, da se upokojeni plačani morilec vrne k staremu poslu, se nemilosrdno poda na lov za svojimi nasprotniki."
+  },
+  "46954ddbe4b2dc4cee29c58a70281499b9a820c7a8dc93c96998da4c53017c1f": {
+    "naslov": "Gospodična morska deklica",
+    "opis": "Po ločitvi se Fanny vrne v domačo hišo in životari, dokler se ne odloči stopiti v čarobni svet upodabljanja morske deklice."
+  },
+  "4a54b1712b502f6c38d623a1288977e5cb951db9429d036c661ba39a853844db": {
+    "naslov": "Gospodična morska deklica",
+    "opis": "Po ločitvi se Fanny vrne v domačo hišo in životari, dokler se ne odloči stopiti v čarobni svet upodabljanja morske deklice."
+  },
+  "a3a58b37ae95819b3cb1270574a4d70acea30d95851b1c7099a65328b1ca3e1b": {
+    "naslov": "Dnevnik za Jordana",
+    "opis": "Narednik Charles Monroe King pred smrtjo v akciji v Bagdadu piše dnevnik za svojega sina, da bi ga naučil, kako živeti pošteno življenje kljub odraščanju brez očeta."
+  },
+  "02aabc993d35cf50981d736ee1b40d806c36c5452b2d990a73a18f8024d7b10e": {
+    "naslov": "Dnevnik za Jordana",
+    "opis": "Narednik Charles Monroe King pred smrtjo v akciji v Bagdadu piše dnevnik za svojega sina, da bi ga naučil, kako živeti pošteno življenje kljub odraščanju brez očeta."
+  },
+  "12e0af2362c4fa89bb98c8eec8eee6edbb3f26c7674c8ac9359d9c69c7d07a2e": {
+    "naslov": "Chloe",
+    "opis": "Ker sumi, da jo mož vara, ginekologinja najame spremljevalko po imenu Chloe, da bi preizkusila njegovo zvestobo."
+  },
+  "ec5c41c127a484ebc9cc0b3ca294254623f11588ef3c71a3a148e1b19fbb79dd": {
+    "naslov": "Chloe",
+    "opis": "Ker sumi, da jo mož vara, ginekologinja najame spremljevalko po imenu Chloe, da bi preizkusila njegovo zvestobo."
+  },
+  "26a961a4ee67db1395558728f75bac23c574f7c1c8825e2309fccfbc9b44b5bb": {
+    "naslov": "Venom 2",
+    "opis": "Tom Hardy se vrača na velika platna kot smrtonosni zaščitnik Venom, eden od najmočnejših in najbolj kompleksnih Marvelovih likov."
+  },
+  "dab6f73b8522034e55068a90d86408312d4aba88231e9011514ca16c5ba808bc": {
+    "naslov": "Venom 2",
+    "opis": "Tom Hardy se vrača na velika platna kot smrtonosni zaščitnik Venom, eden od najmočnejših in najbolj kompleksnih Marvelovih likov."
+  },
+  "dadec8cc2cf432215a0817b71899d94c2ece9e8565a907e45faa5295e50e6e1a": {
+    "naslov": "Jesse Stone: Umor v raju",
+    "opis": "Tom Selleck se vrača v vlogi Jesseja Stona, težavnega načelnika policije v malem mestu Paradise v Massachusettsu."
+  },
+  "35f1e1bf03f2d6a4cd68375f03ea15f677df63c8f4b97b092003c9907bf08288": {
+    "naslov": "Jesse Stone: Umor v raju",
+    "opis": "Tom Selleck se vrača v vlogi Jesseja Stona, težavnega načelnika policije v malem mestu Paradise v Massachusettsu."
+  },
+  "46e461561e6632af2bca788cd9e46466118f91ba14d98b09d517ccc75e91e47f": {
+    "naslov": "John Wick 2",
+    "opis": "Keanu Reeves se vrača v novem nadaljevanju filma John Wick; v obleki je še vedno videti odlično, ima novega psa, nepozabno zadane cilj in se še vedno poskuša upokojiti."
+  },
+  "34b25dae5fe718cb539f9f36c5f7246a56fe20b29f4f59ab0d5b0462d1bc628f": {
+    "naslov": "John Wick 2",
+    "opis": "Keanu Reeves se vrača v novem nadaljevanju filma John Wick; v obleki je še vedno videti odlično, ima novega psa, nepozabno zadane cilj in se še vedno poskuša upokojiti."
+  },
+  "3865d01fe610d5140e630940e4df13c3fb332348c9b1fd1c6f261cd5687669b4": {
+    "naslov": "Rdeči zmaj",
+    "opis": "Agenta Willa Grahama pokličejo iz predčasne pokojnosti, da bi ujel serijskega morilca. Vendar je prisiljen poiskati pomoč svojega sovražnika, dr. Lecterja."
+  },
+  "d4466a314435d731516e426ee5c83908aa284d622a64c5f9fabf320ccfd9ee1f": {
+    "naslov": "Rdeči zmaj",
+    "opis": "Agenta Willa Grahama pokličejo iz predčasne pokojnosti, da bi ujel serijskega morilca. Vendar je prisiljen poiskati pomoč svojega sovražnika, dr. Lecterja."
+  },
+  "ae00447c157f5a2c2564037e85df81c84dbae33c177333ecabf7843849a6d1cb": {
+    "naslov": "Soba panike",
+    "opis": "Triler z oskarjevko Jodie Foster v vlogi matere, ki je z mlado hčerjo ujeta v varni sobi v svoji hiši v New Yorku, medtem ko trije vlomilci brutalno vdomejo v njihov dom."
+  },
+  "03a5510136b247bcca99a847bf747f98748f0abde404c2b5d5953fb289213f67": {
+    "naslov": "Soba panike",
+    "opis": "Triler z oskarjevko Jodie Foster v vlogi matere, ki je z mlado hčerjo ujeta v varni sobi v svoji hiši v New Yorku, medtem ko trije vlomilci brutalno vdomejo v njihov dom."
+  },
+  "cef85bbb3e8e3473d87cf20dc1ecf951b2a8e464a6009a46fee2aaf8ed784a4f": {
+    "naslov": "Ustrežljivi duh",
+    "opis": "Nat, pred kratkim preminula žena, se vrne kot duh v sesalniku, da bi očistila hišo in zaščitila svojo družino pred drugimi maščevalnimi duhovi."
+  },
+  "0853328491dac5b73b79f050449455c1db9aa385f055c9c90a634c5760d82d53": {
+    "naslov": "Ustrežljivi duh",
+    "opis": "Nat, pred kratkim preminula žena, se vrne kot duh v sesalniku, da bi očistila hišo in zaščitila svojo družino pred drugimi maščevalnimi duhovi."
+  },
+  "a567263d7a7c4b10e49fd85fa53c0d2970916928c94fb162c2180523ddb9fc78": {
+    "naslov": "Sentimentalna vrednost",
+    "opis": "\"Sentimentalna vrednost\" je intimno in ganljivo raziskovanje družine, spomina in spravne moči umetnosti."
+  },
+  "b86880ccca006fa32f016ec1e00a0ea484fcbaf708d5b5de375d6bd32da9526e": {
+    "naslov": "Sentimentalna vrednost",
+    "opis": "\"Sentimentalna vrednost\" je intimno in ganljivo raziskovanje družine, spomina in spravne moči umetnosti."
+  },
+  "0786733bf51d7535ed409e8b0fa83bb0a7427dd259670e0f7963f9ca27fef0e9": {
+    "naslov": "Rojena morilca",
+    "opis": "Nesrečne prigode Mickeyja in Mallory: izobčencev, ljubimcev in serijskih morilcev. Par potuje po cesti 666 in izvaja psihedelične množične poboje, ne zaradi denarja ali maščevanja, temveč zgolj iz zabave."
+  },
+  "06b7e04a4802fbec161b156aad8035858e8929af6884fc34869b8697e5ecadff": {
+    "naslov": "Rojena morilca",
+    "opis": "Nesrečne prigode Mickeyja in Mallory: izobčencev, ljubimcev in serijskih morilcev. Par potuje po cesti 666 in izvaja psihedelične množične poboje, ne zaradi denarja ali maščevanja, temveč zgolj iz zabave."
+  },
+  "76eb818200e7f71365902e2a3b9030c826b6cadd8bd2f8bc7fdcdd2052fd9eed": {
+    "naslov": "Izjema",
+    "opis": "Stotnik SS-a (Jai Courtney) je dodeljen za vodjo varovanja zadnjega nemškega cesarja, kajzerja Viljema II. (Christopher Plummer), ki je moral po porazu v vojni abdicirati in celo zapustiti Nemčijo..."
+  },
+  "a2c9e4ccaa720690f7284c6e5e3a47e5f7817f6b1e0d55c545f32b5c3c693a64": {
+    "naslov": "Izjema",
+    "opis": "Stotnik SS-a (Jai Courtney) je dodeljen za vodjo varovanja zadnjega nemškega cesarja, kajzerja Viljema II. (Christopher Plummer), ki je moral po porazu v vojni abdicirati in celo zapustiti Nemčijo..."
+  },
+  "8f1a8c774e909404f4787e98fc8736c0c0492a196c9b93ac4837010d67f2e830": {
+    "naslov": "Napitnina za dva milijona dolarjev",
+    "opis": "Policist obljubi, da bo namesto napitnine s natakarico delil svoj loterijski listek. Romantična komedija/drama po resnični zgodbi."
+  },
+  "bf7b0dfbd79f6237d9027765838be044ce7690b6b9445803ed7fd9d9bf29cf79": {
+    "naslov": "Napitnina za dva milijona dolarjev",
+    "opis": "Policist obljubi, da bo namesto napitnine s natakarico delil svoj loterijski listek. Romantična komedija/drama po resnični zgodbi."
+  },
+  "eef8be405bece0cfece3028246b050d1d5249952fbe0f817dee23e6d10f70b78": {
+    "naslov": "Nora pomlad",
+    "opis": "Noseča 17-letna Poljakinja Kasia se poda na iskanje staršev. Ko prispe v Hamburg, njena družina ni takšna, kot je pričakovala."
+  },
+  "0dd39028ee1ae9a1644166fca0c6fa430d7d72092fbce8afe0f28b411d3f11fb": {
+    "naslov": "Nora pomlad",
+    "opis": "Noseča 17-letna Poljakinja Kasia se poda na iskanje staršev. Ko prispe v Hamburg, njena družina ni takšna, kot je pričakovala."
+  },
+  "58eb142753db315e5a2f0fdefe59c2db683d740cc3666c67872daae2316f19cd": {
+    "naslov": "Brez izbire",
+    "opis": "Ko Man-su izgubi službo, se njegovo popolno življenje sesuje, zato je prisiljen storiti vse, da bi povrnil svoj status in identiteto."
+  },
+  "8ba0a0662226e9fe90cb8bbda544e84a437ac206d0af4fada5f316d1f4f59193": {
+    "naslov": "Brez izbire",
+    "opis": "Ko Man-su izgubi službo, se njegovo popolno življenje sesuje, zato je prisiljen storiti vse, da bi povrnil svoj status in identiteto."
+  },
+  "e9b15c7dedf39a3509e13b4a611b500d12833ac1a9fc341e0ecbdb1b547ea665": {
+    "naslov": "Hellboy",
+    "opis": "Hellboy je ultimativni antiheroj, plod nacističnega mističnega eksperimenta iz leta 1944, ki so ga ameriški agenti prevzeli in vzgojili, da se bo boril na strani dobrega. Film temelji na kultnem stripu Mikea..."
+  },
+  "86869b8e0a12cd46d96b96816e03fa80aa8d54d0b546160a8b580df9be5bdcce": {
+    "naslov": "Hellboy",
+    "opis": "Hellboy je ultimativni antiheroj, plod nacističnega mističnega eksperimenta iz leta 1944, ki so ga ameriški agenti prevzeli in vzgojili, da se bo boril na strani dobrega. Film temelji na kultnem stripu Mikea..."
+  },
+  "4fcfbe8386812a23759f7ba5336d4ccf338c24deb51119da3c16638b7fe1bb84": {
+    "naslov": "Thinestra",
+    "opis": "Zgodba iz Los Angelesa v slogu Dr. Jekylla in Mr. Hyda. Mlada ženska vzame novo tableto za hujšanje, maščoba, ki jo izgubi, pa se vrne v obliki njene krvoločne dvojnice."
+  },
+  "fa87f59fcb5f1f13800fb77a8da2fabc03db0728d67cd96416e53dc5bd67c16c": {
+    "naslov": "Thinestra",
+    "opis": "Zgodba iz Los Angelesa v slogu Dr. Jekylla in Mr. Hyda. Mlada ženska vzame novo tableto za hujšanje, maščoba, ki jo izgubi, pa se vrne v obliki njene krvoločne dvojnice."
+  },
+  "bfca10ccc8a74ad10e6dcb21cf7c8cb7dc7c19bf3ee4e82fd3218368dc3f99fb": {
+    "naslov": "Dva tožilca",
+    "opis": "V Sovjetski zvezi leta 1937 novoimenovani tožilec preiskuje primer disidentskega boljševiškega pisatelja, ki je bil krivično zaprt in mučen."
+  },
+  "a62ba2894eab75690b753fda5fd0f86ef91722861e11864e1adbd7eb5dc0942b": {
+    "naslov": "Dva tožilca",
+    "opis": "V Sovjetski zvezi leta 1937 novoimenovani tožilec preiskuje primer disidentskega boljševiškega pisatelja, ki je bil krivično zaprt in mučen."
   }
 }
