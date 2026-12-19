@@ -1,62 +1,7 @@
 {
-  "posodobljeno": "19.12.2026 ob 11:45",
-  "stevilo_filmov": 100,
+  "posodobljeno": "19.12.2026 ob 13:41",
+  "stevilo_filmov": 95,
   "filmi": [
-    {
-      "kanal": "HBO 3",
-      "naslov": "Glavca in dolgajc",
-      "datum": "2026-12-19",
-      "ura": "10:36",
-      "trajanje": 105,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Nezdružljiva newyorška detektiva dobita priložnost, da se izkažeta kot najboljša mestna policista, ki ju idolizirata – vendar stvari ne potekajo povsem po načrtu."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Božična molitev",
-      "datum": "2026-12-19",
-      "ura": "10:57",
-      "trajanje": 85,
-      "zanri": [
-        "Družinski"
-      ],
-      "opis": "Izčrpana ilustratorka najde navdih, ko uresničuje iskrene praznične želje nekega otroka."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Köln 75",
-      "datum": "2026-12-19",
-      "ura": "11:10",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Zgodba o 18-letni Veri Brandes, ki kljub željam staršev najame Kölnsko opero, da bi leta 1975 v Köln pripeljala Keitha Jarretta."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Dva moža v mestu",
-      "datum": "2026-12-19",
-      "ura": "11:20",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Po težavni mladosti in 18 letih zapora je William končno svoboden in odločen začeti pošteno življenje. A preteklost ga kmalu dohiti."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Omrežje",
-      "datum": "2026-12-19",
-      "ura": "11:20",
-      "trajanje": 117,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Neke noči leta 2003 se harvardski študent in računalniški genij Mark Zuckerberg vsede za računalnik in začne delati na novi ideji."
-    },
     {
       "kanal": "HBO",
       "naslov": "Jane Austen mi je uničila življenje",
