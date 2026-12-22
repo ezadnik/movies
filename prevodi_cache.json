@@ -12678,5 +12678,481 @@
   "67688d0c59a4c075d5bf76acb3b3b7b22e1ce5fc5d5133604396223f09e44036": {
     "naslov": "Najtemnejše ure",
     "opis": "Zgodba o peterici mladih, ki obtičijo v Moskvi in se borijo za preživetje med uničujočim vesoljskim napadom. Triler poudarja lepoto Moskve in neverjetne posebne učinke."
+  },
+  "1b5711146ce87e14c9a8ff3fd796d45874563422e53cad30029374c78c18065e": {
+    "naslov": "Lepše od lepega",
+    "opis": "Film o ženskah in moških, ki morda lahko najdejo skupni jezik."
+  },
+  "08456eefe4c42beaa39ef6b1b8965eaa67d69efb8f7f93a35a40a810cada81d9": {
+    "naslov": "Lepše od lepega",
+    "opis": "Film o ženskah in moških, ki morda lahko najdejo skupni jezik."
+  },
+  "c00cd778d4e5a95e27b4c7f5877f298746e82f0ea21e605448eb1431ac44508a": {
+    "naslov": "Poslikana tančica",
+    "opis": "Včasih je največje potovanje razdalja med dvema človekoma. London, 1925. Kitty (Watts) se bliža letom, ko je po mnenju njene družine skrajni čas za poroko."
+  },
+  "ad263f4ae1142e7bcdb06a904617612bdefd89cf57efce8ace409fa8b1595940": {
+    "naslov": "Poslikana tančica",
+    "opis": "Včasih je največje potovanje razdalja med dvema človekoma. London, 1925. Kitty (Watts) se bliža letom, ko je po mnenju njene družine skrajni čas za poroko."
+  },
+  "b3a2785a5427e7247788b21dba328b6a181c0902ce5a13dc8a55704bce073c5a": {
+    "naslov": "Božična kuharija",
+    "opis": "Alicia Gellar (Tia Mowry) je učiteljica v kulinarični šoli, ki je zanemarila svoje poslovne ambicije in osebno življenje. A letos je usoda na božič na njeni strani."
+  },
+  "ce042796882d1c7f9044d9d49475b2a3bbb9a035191992de519bb390969ff26b": {
+    "naslov": "Božična kuharija",
+    "opis": "Alicia Gellar (Tia Mowry) je učiteljica v kulinarični šoli, ki je zanemarila svoje poslovne ambicije in osebno življenje. A letos je usoda na božič na njeni strani."
+  },
+  "e687f5514a6b80588b006e82a4f2cc9a1236761ce8bac8c9d6291dcfa5c17800": {
+    "naslov": "pogajalec",
+    "opis": "Agent italijanske tajne službe Nicola Calipari tvega življenje, da bi rešil novinarko Giuliano Sgrena, ki so jo v Iraku ugrabili teroristi."
+  },
+  "3ce1f28659ce2b0942e2981eed096fafe52d69becfbf1259c528e725bb9099cb": {
+    "naslov": "pogajalec",
+    "opis": "Agent italijanske tajne službe Nicola Calipari tvega življenje, da bi rešil novinarko Giuliano Sgrena, ki so jo v Iraku ugrabili teroristi."
+  },
+  "49bad26744afdc6be5c09efe9c1ce2d116ff95091689a8d127aa94f89bbe7983": {
+    "naslov": "Fred Božiček",
+    "opis": "Fred Božiček, zagrenjeni starejši brat dedka Mraza, se je prisiljen preseliti na severni pol, da bi v zameno za denar pomagal dedku Mrazu in vilincem pri pripravah na božič."
+  },
+  "b3e4330ee4adc0d64b2502df953aa3743ad02ca213c04d19604249ab6390a82c": {
+    "naslov": "Fred Božiček",
+    "opis": "Fred Božiček, zagrenjeni starejši brat dedka Mraza, se je prisiljen preseliti na severni pol, da bi v zameno za denar pomagal dedku Mrazu in vilincem pri pripravah na božič."
+  },
+  "2b81490b293abdaa3b240007b362f4f20dcc8b3b427964ebd2aceef4f71df180": {
+    "naslov": "Dok sva skupaj",
+    "opis": "Ko se Camille zboli, je prisiljena živeti s Philibertom in Franckom, ki si delita veliko pariško stanovanje. Ganljiva zgodba o treh ljudeh."
+  },
+  "f29e1109e68c64a99c2fc5f420316a2401cc26306b0b13d53d5b70dcd725eaaf": {
+    "naslov": "Dok sva skupaj",
+    "opis": "Ko se Camille zboli, je prisiljena živeti s Philibertom in Franckom, ki si delita veliko pariško stanovanje. Ganljiva zgodba o treh ljudeh."
+  },
+  "2b4d45c137fcf1aaf6e283d4957d61d6c62fdaada5bc4d620cf96aa15d069259": {
+    "naslov": "Zlobni božiček",
+    "opis": "Willie T. Stokes je obsojen goljuf, ki živi obupan vsakdan. Nenehno pije in se sramoti v javnosti."
+  },
+  "bc2a6eeea6df0dacc5489579b38ca9e2f60786478b2d90a6e473c80b161e15b1": {
+    "naslov": "Zlobni božiček",
+    "opis": "Willie T. Stokes je obsojen goljuf, ki živi obupan vsakdan. Nenehno pije in se sramoti v javnosti."
+  },
+  "f568e8437297dd93017f669af71caa6119bbadb7e8994d7a406df3e1ed561c6b": {
+    "naslov": "Zakon murk 2",
+    "opis": "Veverica Smuk in njeni prijatelji Buddy, Andie in Precious odkrijejo, da želi župan Oaktona na njihovem življenjskem prostoru zgraditi velikanski, ceneni zabaviščni park."
+  },
+  "1f4e9e025f1ce6a4dd76204ae43ec25ee9b17d1cce5c5b66a65e1b3dc12133f5": {
+    "naslov": "Zakon murk 2",
+    "opis": "Veverica Smuk in njeni prijatelji Buddy, Andie in Precious odkrijejo, da želi župan Oaktona na njihovem življenjskem prostoru zgraditi velikanski, ceneni zabaviščni park."
+  },
+  "73fdfe3c5d81270db7498b37a1c1a6b2b0cba9ba55e690b939d64afad2ceedcc": {
+    "naslov": "Zimska pravljica",
+    "opis": "Zgodba o čudežih, prepletenih usodah in pradavnem boju med dobrim in zlom se odvija v mitološkem New Yorku ter traja več kot stoletje. Tat se zaljubi v dedinjo, ki mu umre v naročju."
+  },
+  "eb8c900c9a982416666942d153758929407922382b5ab70a3e12a9c2590c2822": {
+    "naslov": "Zimska pravljica",
+    "opis": "Zgodba o čudežih, prepletenih usodah in pradavnem boju med dobrim in zlom se odvija v mitološkem New Yorku ter traja več kot stoletje. Tat se zaljubi v dedinjo, ki mu umre v naročju."
+  },
+  "306f1f31c3bd3b7983e3c09a4ee1e64af7b19b446798cfbaf1efa597b308055a": {
+    "naslov": "Kraljevi božični kužki",
+    "opis": "Ali obstaja boljši način za pasjega trenerja, da preživi praznike, kot je obisk palače, kjer mora ukrotiti navihane korgije? Nato Grace spozna princa Williama …"
+  },
+  "24107311995fbe9185ce695879328e4fe056ff16bb8bb5e0cf44991465289305": {
+    "naslov": "Kraljevi božični kužki",
+    "opis": "Ali obstaja boljši način za pasjega trenerja, da preživi praznike, kot je obisk palače, kjer mora ukrotiti navihane korgije? Nato Grace spozna princa Williama …"
+  },
+  "c09cc80da8d2b4ba9d70c2c1154840942f2b4017f8fb8acad480db1e03df57d7": {
+    "naslov": "Sledi v snegu",
+    "opis": "Scenarist filmov Sicario in V grob s sotesko (Hell or High Water) se tokrat preizkuša v vlogi režiserja filma Wind River, ki ponuja vpogled v pereča vprašanja ameriške družbe."
+  },
+  "ac4d714717dad10e36d5f82fe656fcab3d28d15b59dff12bb27d63799ac4d2fc": {
+    "naslov": "Sledi v snegu",
+    "opis": "Scenarist filmov Sicario in V grob s sotesko (Hell or High Water) se tokrat preizkuša v vlogi režiserja filma Wind River, ki ponuja vpogled v pereča vprašanja ameriške družbe."
+  },
+  "63cf32a7f641e423c2f30c73844c8657eb92efb0a464cb3adffcdc82771c1b8b": {
+    "naslov": "Steve Jobs",
+    "opis": "Steve Jobs nas popelje za kulise digitalne revolucije in izriše portret briljantnega človeka v njenem središču."
+  },
+  "e28bde4d9e57a3098c72a914df85bb4be9afeafc77bb7dd3d55e6e03f3e25c57": {
+    "naslov": "Steve Jobs",
+    "opis": "Steve Jobs nas popelje za kulise digitalne revolucije in izriše portret briljantnega človeka v njenem središču."
+  },
+  "76f8b499ff317397025b45ea2bcc528fbebf72a43809ff1d6f2e61420b733aa4": {
+    "naslov": "Notting Hill",
+    "opis": "William, simpatični lastnik knjigarne v zahodnem Londonu, po naključju spozna ameriško igralko Anno Scott, s katero se zaplete v romanco. Kmalu spozna, kako krut je lahko svet slavnih."
+  },
+  "a4d215ff74fbbec49257956506c88080ee3796508930c0a3f7bdf0cb5f49d35b": {
+    "naslov": "Notting Hill",
+    "opis": "William, simpatični lastnik knjigarne v zahodnem Londonu, po naključju spozna ameriško igralko Anno Scott, s katero se zaplete v romanco. Kmalu spozna, kako krut je lahko svet slavnih."
+  },
+  "c2678d68edfd29151d4a290a21b77aa98a577d7dac9ca44a88b259e96bc06278": {
+    "naslov": "Krampus",
+    "opis": "Deček, ki nima najboljšega božiča, na koncu po naključju prikliče božičnega demona v svojo družinsko hišo."
+  },
+  "044d869a5bd1cabe4fd05121e9a9f58a915569e9bdfd8870e05042e3b39e968b": {
+    "naslov": "Krampus",
+    "opis": "Deček, ki nima najboljšega božiča, na koncu po naključju prikliče božičnega demona v svojo družinsko hišo."
+  },
+  "4f0d0a9da64438f04a1612d7aea2a64851184be86c42aa5c9d0e9797e2c6f867": {
+    "naslov": "Kralj škorpijonov",
+    "opis": "Zgodba je postavljena 5000 let v preteklost v zloglasno mesto Gomora, kjer se zli vladar odloči uničiti vsa nomadska plemena v puščavi."
+  },
+  "256232a8597df9d882ed2da6faa944cb7d59998eeb3b393ea6b6dbf54eaacb53": {
+    "naslov": "Kralj škorpijonov",
+    "opis": "Zgodba je postavljena 5000 let v preteklost v zloglasno mesto Gomora, kjer se zli vladar odloči uničiti vsa nomadska plemena v puščavi."
+  },
+  "18c0ef8b19cb1cec79111c548bf33e02a882e9eaba85bbf3fe40bd5195613719": {
+    "naslov": "Dan odločitve",
+    "opis": "Film Ivana Reitmana (Izganjalci duhov, Samo seks) o procesu izbire igralcev za prihajajočo sezono spremlja življenje Sonnyja Weaverja mlajšega (Kevin Costner), generalnega direktorja moštva Cleveland Browns."
+  },
+  "7f057739ba57893dc0064b2b931910b79d0bc84577ba11fb943780466b274d62": {
+    "naslov": "Dan odločitve",
+    "opis": "Film Ivana Reitmana (Izganjalci duhov, Samo seks) o procesu izbire igralcev za prihajajočo sezono spremlja življenje Sonnyja Weaverja mlajšega (Kevin Costner), generalnega direktorja moštva Cleveland Browns."
+  },
+  "a279bad1215ec8064c2f69cb0944e35d0b3cf4fab4a2afc7d739090358641f8b": {
+    "naslov": "Opazovalca",
+    "opis": "Mladi par se začne zanimati za spolno življenje svojih sosedov preko ceste. Nedolžna radovednost se spremeni v nezdravo obsedenost."
+  },
+  "76cab1135349967010642d5ca5e5003acbbca4d28c0a88aabd2b003d3b861957": {
+    "naslov": "Opazovalca",
+    "opis": "Mladi par se začne zanimati za spolno življenje svojih sosedov preko ceste. Nedolžna radovednost se spremeni v nezdravo obsedenost."
+  },
+  "dae775a9314a07da91df80bd06e0d3ee257fbc61f817a9b235576b8ab455ef35": {
+    "naslov": "Morilci, kramarji in lenuhi",
+    "opis": "Brezobzirni boksaški promotor, nasilni stavničar, ruski gangster, nesposobni amaterski ropar in domnevno judovski prodajalec draguljev so vsi v lovu za neprecenljivim ukradenim diamantom."
+  },
+  "55476369d54533375dce5cf1a03ab0a96cd3d629c65ee3f447f3f62003850b0a": {
+    "naslov": "Morilci, kramarji in lenuhi",
+    "opis": "Brezobzirni boksaški promotor, nasilni stavničar, ruski gangster, nesposobni amaterski ropar in domnevno judovski prodajalec draguljev so vsi v lovu za neprecenljivim ukradenim diamantom."
+  },
+  "56e9b107ab08f460858c70cb676b16b8f060e5a893cecb4af5a62a96b878e126": {
+    "naslov": "Ulovite prevratnika",
+    "opis": "Ameriška olimpijska prvaka v rokoborbi, brata Mark in Dave Schultz, se pridružita ekipi Foxcatcher, ki jo vodi ekscentrični multimilijonar John du Pont."
+  },
+  "aa6e8c76cee6c61d1b5f9e8c96ffb03763e4aecd68ec1ab92725d66dcde1a697": {
+    "naslov": "Ulovite prevratnika",
+    "opis": "Ameriška olimpijska prvaka v rokoborbi, brata Mark in Dave Schultz, se pridružita ekipi Foxcatcher, ki jo vodi ekscentrični multimilijonar John du Pont."
+  },
+  "9712dc9c2bb4dbf9d6e89a1ebf6c3cc8abdb8b6856ff99211c8274823512cf35": {
+    "naslov": "Sedem",
+    "opis": "Ko se policijski detektiv pred upokojitvijo William Somerset ob pomoči novinca Davida Millsa spopade s svojim zadnjim primerom, odkrijeta vrsto zapletenih in krutih umorov ter kmalu spoznata..."
+  },
+  "82d2fb94d81d4734da9da8466c57990ac07ad9aa0c95a00df7a35042712e9ecd": {
+    "naslov": "Sedem",
+    "opis": "Ko se policijski detektiv pred upokojitvijo William Somerset ob pomoči novinca Davida Millsa spopade s svojim zadnjim primerom, odkrijeta vrsto zapletenih in krutih umorov ter kmalu spoznata..."
+  },
+  "e70b8e3cb9b5aa77008c376b0256f99784b8537248a529414f1e6639d083d4a1": {
+    "naslov": "Ubij te",
+    "opis": "Mlada ženska mora preživeti grozljivo noč v zlovešči jazbini kulta ter se boriti proti smrtonosnim pastem."
+  },
+  "734332a603b2c0b9cd70406763150eb15212bb0cdef458d34829e6a2f769e277": {
+    "naslov": "Ubij te",
+    "opis": "Mlada ženska mora preživeti grozljivo noč v zlovešči jazbini kulta ter se boriti proti smrtonosnim pastem."
+  },
+  "e7ba2265b71e852189602934742147e957afb3dd484893fb7e708d61d7cbed3f": {
+    "naslov": "Tornado",
+    "opis": "Britanija v 90. letih 18. stoletja. Ko očetovo lutkovno predstavo z zloglasnimi samuraji napade tolpa, se Tornado zaklinje na maščevanje."
+  },
+  "83716a35515f728928d7ce0aaa73e3445679d939169124b88fec90b522c45179": {
+    "naslov": "Tornado",
+    "opis": "Britanija v 90. letih 18. stoletja. Ko očetovo lutkovno predstavo z zloglasnimi samuraji napade tolpa, se Tornado zaklinje na maščevanje."
+  },
+  "f6afc64b629d229cc5bc8207d1bd7e1f9e83c5fae90fd24d379883ed2853c484": {
+    "naslov": "Genialni um",
+    "opis": "Matematični genij je na začetku svoje kariere odkril nekaj neverjetnega in bil na robu mednarodnega priznanja."
+  },
+  "0bba81db8fbb84dcb8ae2792f58f4dbc4f751e2658bbc06967e014e729edeff8": {
+    "naslov": "Genialni um",
+    "opis": "Matematični genij je na začetku svoje kariere odkril nekaj neverjetnega in bil na robu mednarodnega priznanja."
+  },
+  "02cefd03cda5c6109498c23c1453a3681e9fc0a4b892396b2b5b63f8fd725fc2": {
+    "naslov": "Chuck: Zgodba o pravem Rockyju",
+    "opis": "Drama, navdihnjena z življenjem težkokategornika Chucka Wepnerja, ki je Sylvestru Stalloneu domnevno služil kot navdih za film \"Rocky\"."
+  },
+  "0b34c33186adf3f231c9030a8e9a16b2ce9a35e169bd42e99f2b4f757b4a8500": {
+    "naslov": "Chuck: Zgodba o pravem Rockyju",
+    "opis": "Drama, navdihnjena z življenjem težkokategornika Chucka Wepnerja, ki je Sylvestru Stalloneu domnevno služil kot navdih za film \"Rocky\"."
+  },
+  "7c0af99a5bddb0af3185e20df3835a18ea39f994d9a58c61a7ede51bf9cbdea9": {
+    "naslov": "Izštekani labirint: Zadnje zdravilo",
+    "opis": "V tretjem nadaljevanju filmske franšize \"Labirint\" mladi junak Thomas popelje svojo skupino ubežnikov na nevarno misijo iskanja zdravila za smrtonosni virus, ki ljudi spreminja v podivjane zombije."
+  },
+  "da599445909d55dda24b7d0a2c8c36d626ff1b78f2d6a6a7fbe1cfa97c5f8c3b": {
+    "naslov": "Izštekani labirint: Zadnje zdravilo",
+    "opis": "V tretjem nadaljevanju filmske franšize \"Labirint\" mladi junak Thomas popelje svojo skupino ubežnikov na nevarno misijo iskanja zdravila za smrtonosni virus, ki ljudi spreminja v podivjane zombije."
+  },
+  "bf0ed3e66d010be063131483592a80e0c440c2b72c48a3573e7bd505e8b110c1": {
+    "naslov": "Guest",
+    "opis": "Zgodba, razdeljena v epizode in postavljena v čas zalivske vojne, spremlja vojaka odtreznjenja na temeljnem usposabljanju do aktivnega služenja. V glavnih vlogah nastopata Jake Gyllenhaal in Jamie Foxx. 2005."
+  },
+  "2c738a0342bc9bec4a1a93be67fe897e6cc749095872d44fd8259a5ca36ca7ec": {
+    "naslov": "Guest",
+    "opis": "Zgodba, razdeljena v epizode in postavljena v čas zalivske vojne, spremlja vojaka odtreznjenja na temeljnem usposabljanju do aktivnega služenja. V glavnih vlogah nastopata Jake Gyllenhaal in Jamie Foxx. 2005."
+  },
+  "6d153c65fb8aa3e1db6b4a9f1f394894507dd61e2ae780630c4ba06bc3e0cb35": {
+    "naslov": "Od kod piha veter",
+    "opis": "Alyssa in Mehdi, prijatelja iz Tunisa, odpotujeta na Djerbo na umetniško tekmovanje, ki bi jima lahko pomagalo začeti novo življenje."
+  },
+  "246fcc77dbfecd832b57d2c48179e77ee58dac0a30d85b6617285e183aeace31": {
+    "naslov": "Od kod piha veter",
+    "opis": "Alyssa in Mehdi, prijatelja iz Tunisa, odpotujeta na Djerbo na umetniško tekmovanje, ki bi jima lahko pomagalo začeti novo življenje."
+  },
+  "1609628ca4729328789a66cc7afa158cac9202ca8f4965ff04d1ec88fff9ba19": {
+    "naslov": "Hobit: Nepričakovano potovanje",
+    "opis": "Bilbo Bisagin živi preprosto življenje z ostalimi hobiti v Širjaju, dokler ga čarobnjak Gandalf ne nagovori, da se pridruži skupini palčkov, ki želijo ponovno osvojiti izgubljeno kraljestvo..."
+  },
+  "0f7741506f2f595556ab619f403a2e9edfd472959855790ef906adccc13aa083": {
+    "naslov": "Hobit: Nepričakovano potovanje",
+    "opis": "Bilbo Bisagin živi preprosto življenje z ostalimi hobiti v Širjaju, dokler ga čarobnjak Gandalf ne nagovori, da se pridruži skupini palčkov, ki želijo ponovno osvojiti izgubljeno kraljestvo..."
+  },
+  "ae8fb25ffb95aaf62ac33c84fefd3b8a11abe10d9927041bfa60469f344cefbe": {
+    "naslov": "Klokan",
+    "opis": "Bivša televizijska zvezda se poveže z 12-letno domorodno deklico, da bi rešila in rehabilitirala klokane v avstralski divjini."
+  },
+  "22a439595b961c66686baa38d79bc18254112426e6be2bed6a60cd69f3f0a40d": {
+    "naslov": "Klokan",
+    "opis": "Bivša televizijska zvezda se poveže z 12-letno domorodno deklico, da bi rešila in rehabilitirala klokane v avstralski divjini."
+  },
+  "0718f537047877ef877a258473598590361c5fc012689b348dea91c033e13a96": {
+    "naslov": "Alarm na Zelenem Vrhu",
+    "opis": "Koko in njegovi prijatelji preživljajo poletne počitnice ob obalah jezera ob idiličnem Zelenem Vrhu, se druži in igrajo."
+  },
+  "4101ea6f9f6bcd7ec904f90ae47945d13af80e89850b6450cd2653bc4c890461": {
+    "naslov": "Alarm na Zelenem Vrhu",
+    "opis": "Koko in njegovi prijatelji preživljajo poletne počitnice ob obalah jezera ob idiličnem Zelenem Vrhu, se druži in igrajo."
+  },
+  "2caa358e105f3b0958f89b6d005f2a282e40978dacf47e1725160b25ac6ae419": {
+    "naslov": "Grace Monaška",
+    "opis": "Leta 1956 na vrhuncu slave je Grace Kelly (Nicole Kidman) opustila kariero hollywoodske igralse ter se poročila s princem Rainierjem Monaškim (Tim Roth)."
+  },
+  "9a601da39d0c1c4ab555748a013908d47581feac0096c9f0ea361150703b690e": {
+    "naslov": "Grace Monaška",
+    "opis": "Leta 1956 na vrhuncu slave je Grace Kelly (Nicole Kidman) opustila kariero hollywoodske igralse ter se poročila s princem Rainierjem Monaškim (Tim Roth)."
+  },
+  "adf7b09b9df15cc50b4272fec9016ffe68e47caf1916bec24032709a0366271d": {
+    "naslov": "Shrek",
+    "opis": "Dobitnik oskarja za najboljši animirani film leta 2002 je osvojil svet z do takrat neispričano pravljico."
+  },
+  "73ab5b27de35a0f57fab24b423f85d08f6671b252d5e0106ac9f0097dc09d13d": {
+    "naslov": "Shrek",
+    "opis": "Dobitnik oskarja za najboljši animirani film leta 2002 je osvojil svet z do takrat neispričano pravljico."
+  },
+  "3c2a936a5dd58e39d70a955099db8e3cb73955697919d996ddc4d26a8101e176": {
+    "naslov": "Preprosta omika",
+    "opis": "Napet, a hkrati glamurozen in duhovit triler, poln preobratov in izdaj, skrivnosti in razkritij, ljubezni in zvestobe, umorov in maščevanja, v režiji in po scenariju Paula Feiga z Annom..."
+  },
+  "8d56fe220f63ddc432f9009d9593d433ae3caf3567f71103d9200a6343838bf2": {
+    "naslov": "Preprosta omika",
+    "opis": "Napet, a hkrati glamurozen in duhovit triler, poln preobratov in izdaj, skrivnosti in razkritij, ljubezni in zvestobe, umorov in maščevanja, v režiji in po scenariju Paula Feiga z Annom..."
+  },
+  "0bb394376070ec34d489d99e9694c8ece41bef0643e366734d22d4bff31921f4": {
+    "naslov": "Tatatonec s strehe",
+    "opis": "Po pobegu iz zapora se bivši vojak in vrhunski tat Jeffrey Manchester skriva v trgovini Toys R Us ter tam neopažen živi več mesecev."
+  },
+  "9ab69cf7e30f0a4bcce02beb0ec69888c75150539c528af2ade3218c7e2178ed": {
+    "naslov": "Tatatonec s strehe",
+    "opis": "Po pobegu iz zapora se bivši vojak in vrhunski tat Jeffrey Manchester skriva v trgovini Toys R Us ter tam neopažen živi več mesecev."
+  },
+  "95584bfde5e1769f58a0321a06330c145c368fe38fe1a235c074f8093435929f": {
+    "naslov": "Dovoljenje za poroko",
+    "opis": "Bolničar Greg Focker pred zaroko spozna starše svojega dekleta, vendar je njen sumljivi oče nočna mora za vsakega snubca."
+  },
+  "cf85f8e74777b1fae1c3578413943916affb2981d1df1f40bc862ee7a7089e6c": {
+    "naslov": "Dovoljenje za poroko",
+    "opis": "Bolničar Greg Focker pred zaroko spozna starše svojega dekleta, vendar je njen sumljivi oče nočna mora za vsakega snubca."
+  },
+  "2830946f383ee0e9b6a74805f09a3f9ee42f3fa59acc1a34ed9acd4234cd8971": {
+    "naslov": "Ognjeno srce",
+    "opis": "Šestnajstletna Georgia Nolan želi stopiti po očetovih stopinjah in sanja o tem, da bi postala prva gasilka na svetu."
+  },
+  "3b55d5e11523309e741ae971eb783c771c0b5a4a7f6324458c5bdf4e9374dbe0": {
+    "naslov": "Ognjeno srce",
+    "opis": "Šestnajstletna Georgia Nolan želi stopiti po očetovih stopinjah in sanja o tem, da bi postala prva gasilka na svetu."
+  },
+  "0ba427cd881acbc9285120cd5bba8e4bd871c9ac9ab3b3d7cc8282ab12d78596": {
+    "naslov": "Zabava pred božičem",
+    "opis": "Trije prijatelji se družijo že od otroštva, njihovo srečanje na sveti večer pa je zaznamovano z divjo zabavo in veseljem."
+  },
+  "aef740cc75c46b0bc00265eeca71daba8e555123cfe37ae282a9c10ad0742972": {
+    "naslov": "Zabava pred božičem",
+    "opis": "Trije prijatelji se družijo že od otroštva, njihovo srečanje na sveti večer pa je zaznamovano z divjo zabavo in veseljem."
+  },
+  "d63d3996b638a3e44fdb9203c679d1c68739dd1ecdcf453ccc37af1a5a12d90b": {
+    "naslov": "Ljubezenski zvončki",
+    "opis": "Grace ne odobrava očetove nove partnerice. Ko obiščeta njegovo domače mesto zaradi posla, povezanega s kavarno, spoznata simpatično lastnico Jessico."
+  },
+  "83484e0ea3a8d8f536f1f64985771a24be3bc4d25e56fe25adbcfe368d9d33b9": {
+    "naslov": "Ljubezenski zvončki",
+    "opis": "Grace ne odobrava očetove nove partnerice. Ko obiščeta njegovo domače mesto zaradi posla, povezanega s kavarno, spoznata simpatično lastnico Jessico."
+  },
+  "9c7661b5f3cabcc1596835ef9bc3a3f5d451ab844bfebe38d1838bd3b81b46e3": {
+    "naslov": "Operacija Mincemeat",
+    "opis": "Med vojno leta 1943 je izjemen britanski načrt porazil nacistično vojaško taktiko."
+  },
+  "2c9049a2f10afe9a073af5b8af0fb7106058f4d76f0ddb356636ebc455dc926d": {
+    "naslov": "Operacija Mincemeat",
+    "opis": "Med vojno leta 1943 je izjemen britanski načrt porazil nacistično vojaško taktiko."
+  },
+  "ed4672f8012096499bdebb861e37c6327799bb343f1c20fab3ce7e945bbb668a": {
+    "naslov": "Izganjalci duhov 3",
+    "opis": "Po vdoru duhov na Manhattan se dva parormalna navdušenca, jedrski inženir in delavec podzemne železnice, združita, da bi ustavila grožnjo."
+  },
+  "f4260d1037bc6bc2c89a7e8c7849435e8f8f7fbc737e6c9841ef8429cb822247": {
+    "naslov": "Izganjalci duhov 3",
+    "opis": "Po vdoru duhov na Manhattan se dva parormalna navdušenca, jedrski inženir in delavec podzemne železnice, združita, da bi ustavila grožnjo."
+  },
+  "6fed1ec5b22ac2c5e177461caf0b8ebc3f8c2683b767cea8659900006264592a": {
+    "naslov": "Kraljeva božična pravljica na ledu",
+    "opis": "V želji, da bi pobegnil pred kraljevskim življenjem, se očarljivi princ odpravi v Združene države, da bi začel posel v majhnem mestu v zvezni državi New York, kjer pa se zaljubi v nekdanjo..."
+  },
+  "7e17a77f5f967ca193eecd84579192e57a63593249d2e3e96052aa688a25557b": {
+    "naslov": "Kraljeva božična pravljica na ledu",
+    "opis": "V želji, da bi pobegnil pred kraljevskim življenjem, se očarljivi princ odpravi v Združene države, da bi začel posel v majhnem mestu v zvezni državi New York, kjer pa se zaljubi v nekdanjo..."
+  },
+  "a12b67926123956ed2ba1bb55b5aff07153d9e44966bf6067197b0b3603a2081": {
+    "naslov": "Top Gun",
+    "opis": "Tečajniki elitne akademije za pilote ameriške mornarice se potegujejo za naziv najboljšega v generaciji, medtem ko se mlad pilot (Tom Cruise) od civilne inštruktorice (Kelly McGillis) nauči tudi lekcij, ki se..."
+  },
+  "7f76d4d657c2fa39629c112fbb140a7dfb64a5470577925d8ff165ec38226dd9": {
+    "naslov": "Top Gun",
+    "opis": "Tečajniki elitne akademije za pilote ameriške mornarice se potegujejo za naziv najboljšega v generaciji, medtem ko se mlad pilot (Tom Cruise) od civilne inštruktorice (Kelly McGillis) nauči tudi lekcij, ki se..."
+  },
+  "6748593d811f77eb609fff831de58c64076165957ee050ff5aa347c8e91a8829": {
+    "naslov": "Božična poroka",
+    "opis": "V tem nadaljevanju filma Jack in Jessica načrtujeta silvestrsko poroko v Montrealu. A novo poslovno priložnost spremlja grožnja, da bo pokvarila praznovanje."
+  },
+  "1b390492967dfd209362d6ecfb3a94221d0ac788ed96de7c7c8ae7211ae0cc00": {
+    "naslov": "Božična poroka",
+    "opis": "V tem nadaljevanju filma Jack in Jessica načrtujeta silvestrsko poroko v Montrealu. A novo poslovno priložnost spremlja grožnja, da bo pokvarila praznovanje."
+  },
+  "1179a8cceec49ec6baa324650ce0f41f35e9c92cd968f9a981481de7c47412cd": {
+    "naslov": "Pravzaprav ljubezen",
+    "opis": "Vrhunska romantična komedija z zvezdniško zasedbo. Zgodba je postavljena v sodobni London in mojstrsko prepleta ganljive ter nadvse zabavne ljubezenske zgodbe."
+  },
+  "573681fdb313c6c0b2b8c8d9eef500355e2f070407c4982bd22e84af904d3a61": {
+    "naslov": "Pravzaprav ljubezen",
+    "opis": "Deset ločenih zgodb, ki se odvijajo v tednih pred božičem in se ukvarjajo z različnimi platmi ljubezni."
+  },
+  "3eae275212f8540b60276ae558b5d0840d892099dd3d7b3a3d57964448f1bf3a": {
+    "naslov": "Barbie",
+    "opis": "Življenje v deželi Barbie pomeni, da si popolno bitje na popolnem kraju. Razen takrat, ko preživljaš hudo eksistencialno krizo. Ali pa če si Ken."
+  },
+  "15065d771f7c8746bd30c125f9bb68a5ec7a84fccd7f0a82b38e760f39521c05": {
+    "naslov": "Barbie",
+    "opis": "Življenje v deželi Barbie pomeni, da si popolno bitje na popolnem kraju. Razen takrat, ko preživljaš hudo eksistencialno krizo. Ali pa če si Ken."
+  },
+  "122273a66f59d6764a6e2343a6cd18749d61417831c4213b902ba53af09bb1ed": {
+    "naslov": "Prijatelji",
+    "opis": "Pravi prijatelj je vedno tu, tako v dobrem kot v slabem."
+  },
+  "73a7ae07b86725ae85efdb10670e044e0cc2a4b0d29f75d3f15b519e938b7515": {
+    "naslov": "Prijatelji",
+    "opis": "Pravi prijatelj je vedno tu, tako v dobrem kot v slabem."
+  },
+  "def4479684737208f87cd93692937fe4f9624d1f8ceb785508f7a59c4c922169": {
+    "naslov": "Flashdance",
+    "opis": "Alex Owens (Jennifer Beals) je pravo dinamično dekle: podnevi delavka v jeklarki, ponoči pa eksotična plesalec. Njene sanje so, da bi se pridružila pravi plesni skupini, ob podpori svojega šefa in fanta pa bo morda dobila svojo priložnost."
+  },
+  "c886dc3f934d561de845d52e5176ff3851f34146087bed6bed94389367acad2c": {
+    "naslov": "Flashdance",
+    "opis": "Alex Owens (Jennifer Beals) je pravo dinamično dekle: podnevi delavka v jeklarki, ponoči pa eksotična plesalec. Njene sanje so, da bi se pridružila pravi plesni skupini, ob podpori svojega šefa in fanta pa bo morda dobila svojo priložnost."
+  },
+  "0497be2e9752b1442d7579d9512ebd689f34402a45e8107f48ad8df499f799ad": {
+    "naslov": "P. S. Rad te imam",
+    "opis": "Mlada vdova odkrije, da ji je pokojni mož zapustil 10 sporočil, ki naj bi ji pomagala ublažiti bolečino in začeti novo življenje."
+  },
+  "611aaf7f840f471d9cf5bc30bdd24f0db7aa8921ab34da7e6f374cb4e0558240": {
+    "naslov": "P. S. Rad te imam",
+    "opis": "Mlada vdova odkrije, da ji je pokojni mož zapustil 10 sporočil, ki naj bi ji pomagala ublažiti bolečino in začeti novo življenje."
+  },
+  "ab5390e1a66b7a76b5e278cc0cd508d123a281c672a8bc04b56f981471105b5b": {
+    "naslov": "Orkanski vihar",
+    "opis": "Neustrašna priredba legendarne ljubezenske zgodbe, v kateri se prepovedana želja spremeni v obsesijo in trpljenje v sagi o strasti, poželenju in blaznosti."
+  },
+  "22be566d31c8ac09bf9d0994f9587541e900f6ffab19b5d2a30a9ad6097d6b09": {
+    "naslov": "Orkanski vihar",
+    "opis": "Neustrašna priredba legendarne ljubezenske zgodbe, v kateri se prepovedana želja spremeni v obsesijo in trpljenje v sagi o strasti, poželenju in blaznosti."
+  },
+  "b89a208e7b2a1777ed16eef4661631ab092a5394bbaf5b9c4f93e2c97e5cda9d": {
+    "naslov": "Lovec in ledena kraljica",
+    "opis": "Eric in Sara sta odraščala kot bojevnika v vojski ledesne kraljice Freye. Medtem ko poskušata skriti svojo prepovedano ljubezen, se morata boriti za preživetje. Na poti jima stojita Freya in njena zla sestra Ravenna."
+  },
+  "61f92724cbce6874bd43586128420ddde6ac99d7ad2a81fd0320e33f39fde04c": {
+    "naslov": "Lovec in ledena kraljica",
+    "opis": "Eric in Sara sta odraščala kot bojevnika v vojski ledesne kraljice Freye. Medtem ko poskušata skriti svojo prepovedano ljubezen, se morata boriti za preživetje. Na poti jima stojita Freya in njena zla sestra Ravenna."
+  },
+  "b516097e20191b3514b6115dd0258d51d99d4a57cced9bffcb6aa9a5d4e53396": {
+    "naslov": "Bolje ne more",
+    "opis": "Življenje Melvina (Jack Nicholson), zagrenjenega pisatelja s prisilno-kompulzivno motnjo, se postavi na glavo, ko mora edina natakarica v njegovi priljubljeni kavarni, ki ga lahko prenaša, Carol (Helen Hunt), oditi..."
+  },
+  "925e7e144507c4505e58fd7ba9c2c5db2376c6e90b98823f0d1aead52bf0d0c9": {
+    "naslov": "Bolje ne more",
+    "opis": "Življenje Melvina (Jack Nicholson), zagrenjenega pisatelja s prisilno-kompulzivno motnjo, se postavi na glavo, ko mora edina natakarica v njegovi priljubljeni kavarni, ki ga lahko prenaša, Carol (Helen Hunt), oditi..."
+  },
+  "407b4e08cc200cae57829517172a8c43fbc543dd1ff3430f43fd748ecff237a2": {
+    "naslov": "Tekma za električni tok",
+    "opis": "Jedro filma je neusmiljeno tekmovanje med Thomasom Edisonom in Georgom Westinghouseom glede tega, čigavi električni sistem bo s tokovi oskrboval sodobni svet."
+  },
+  "b08445edcda0240ab8619d2894445fb992f88d8795cae3e1c83d51f6e0db31e9": {
+    "naslov": "Tekma za električni tok",
+    "opis": "Jedro filma je neusmiljeno tekmovanje med Thomasom Edisonom in Georgom Westinghouseom glede tega, čigavi električni sistem bo s tokovi oskrboval sodobni svet."
+  },
+  "5179f932293d066ae8425ede40205f7ede0268d0d2e76edba9b2715b6c7177fd": {
+    "naslov": "Zadnji samuraj",
+    "opis": "Tom Cruise igra v naslovni vlogi tega epskega filma, postavljenega na Japonsko v 70. leta 19. stoletja, stotnika Nathana Algrena, uglednega ameriškega vojaškega častnika, ki ga je japonski cesar najel, da..."
+  },
+  "488d1b9ee67d4b028253e6cfe10b76411525d71538d02a1d0d3a9b807bf65791": {
+    "naslov": "Zadnji samuraj",
+    "opis": "Tom Cruise igra v naslovni vlogi tega epskega filma, postavljenega na Japonsko v 70. leta 19. stoletja, stotnika Nathana Algrena, uglednega ameriškega vojaškega častnika, ki ga je japonski cesar najel, da..."
+  },
+  "116a386aa2051fbe8a9fc2f46dc703791e80d7e0fa68d9522a23cf980b9057f4": {
+    "naslov": "Pravzaprav ljubezen",
+    "opis": "Deset ločenih zgodb, ki se odvijajo v tednih pred božičem in se ukvarjajo z različnimi platmi ljubezni."
+  },
+  "0a2fcbb7d4a4454f3ef40acbe0e6ac090b235c934dd943330412a9a7f0a240bf": {
+    "naslov": "Noč in dan",
+    "opis": "Ko June, dekle iz malega mesta, spozna skrivnostnega neznanca, misli, da je našla moškega svojih sanj."
+  },
+  "6860e631947c48491ff280aded37040d9a4ce21b0ce4c3151c78db2722673cae": {
+    "naslov": "Noč in dan",
+    "opis": "Ko June, dekle iz malega mesta, spozna skrivnostnega neznanca, misli, da je našla moškega svojih sanj."
+  },
+  "7d63f288e02c1c8f3cd3684c9d02f977398b2fb955f6cfbd76c3d2b95b07e60c": {
+    "naslov": "Revolveraši",
+    "opis": "V tem vesternu ubežnik Thomas Keller beži pred svojo nasilno preteklostjo in skupino lovcev na glave, ki mu sledijo na vsakem koraku."
+  },
+  "5db7a8b2b6c84d3ab96470d8a71d8e10c3b8baf7b3cd1ae02362a996506a4071": {
+    "naslov": "Revolveraši",
+    "opis": "V tem vesternu ubežnik Thomas Keller beži pred svojo nasilno preteklostjo in skupino lovcev na glave, ki mu sledijo na vsakem koraku."
+  },
+  "a44d333fbe790abbe1910b78a8cfa8c2d23e39d4c05f31e61746ea15ca32ba0b": {
+    "naslov": "Let",
+    "opis": "Whip Whitaker je pilot potniškega letala, ki med letalsko nesrečo uspe rešiti vse potnike, vendar v bolnišnici izve, da proti njemu pripravljajo kazensko ovadbo, ker so mu v..."
+  },
+  "5654d4106d7025c2578858f4fc5ad235c25096b85c3b8d2fb8a064ae3546bb1d": {
+    "naslov": "Let",
+    "opis": "Whip Whitaker je pilot potniškega letala, ki med letalsko nesrečo uspe rešiti vse potnike, vendar v bolnišnici izve, da proti njemu pripravljajo kazensko ovadbo, ker so mu v..."
+  },
+  "1c4a40beb71a60af494d7af8c3bdb13b078352ab1131e65cd53c9c62e864270c": {
+    "naslov": "Takšni so nas naredili",
+    "opis": "Abigail je ločena mati dveh otrok, ki se trudovno trudi vzpostaviti ravnovesje v svoji disfunkcionalni družini, medtem ko poskuša najti novo ljubezen."
+  },
+  "162837e9d7d1daf94334798033262429bbc28e7db8bfed6e0c3e1a3bbacdfb8b": {
+    "naslov": "Takšni so nas naredili",
+    "opis": "Abigail je ločena mati dveh otrok, ki se trudovno trudi vzpostaviti ravnovesje v svoji disfunkcionalni družini, medtem ko poskuša najti novo ljubezen."
+  },
+  "db072eb8dc42c021b064e220713e22ef334a7b163b42ba7ae83f117d54efd12c": {
+    "naslov": "Ljubezen in druge droge",
+    "opis": "Postaven in šarmanten farmacevtski trgovec Jamie se zaljubi v živahno in neuklonljivo Maggie."
+  },
+  "7e71fdbeef4fc7982a720498442b37a9b6ab0286b4150044036ba42b2fd635a4": {
+    "naslov": "Ljubezen in druge droge",
+    "opis": "Postaven in šarmanten farmacevtski trgovec Jamie se zaljubi v živahno in neuklonljivo Maggie."
+  },
+  "aeb412e323084a9030d20b7f55d3c424495ab865550aa58870c90ae1ce85f577": {
+    "naslov": "Bliski odnosi",
+    "opis": "S precej humornim in nadvse iskrenim pristopom do sodobnih ljubezenskih razmerij film \"Bliski odnosi\" prinaša zgodbo o naključnih srečanjih, privlačnosti na prvi pogled in brezobzirnih izdajah."
+  },
+  "488ce1925395add976baebcbe5ebe7069c9b659197a2feea406c326be9dd1573": {
+    "naslov": "Bliski odnosi",
+    "opis": "S precej humornim in nadvse iskrenim pristopom do sodobnih ljubezenskih razmerij film \"Bliski odnosi\" prinaša zgodbo o naključnih srečanjih, privlačnosti na prvi pogled in brezobzirnih izdajah."
   }
 }
