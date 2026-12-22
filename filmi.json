@@ -1,98 +1,7 @@
 {
-  "posodobljeno": "22.12.2026 ob 13:49",
-  "stevilo_filmov": 286,
+  "posodobljeno": "22.12.2026 ob 15:24",
+  "stevilo_filmov": 278,
   "filmi": [
-    {
-      "kanal": "HBO 3",
-      "naslov": "Omrežje",
-      "datum": "2026-12-22",
-      "ura": "11:55",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Neke noči leta 2003 se harvardski študent in računalniški genij Mark Zuckerberg vsede za računalnik in začne delati na novi ideji."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božična iskra",
-      "datum": "2026-12-22",
-      "ura": "12:00",
-      "trajanje": 120,
-      "zanri": [
-        "Družinski"
-      ],
-      "opis": "Adrian se naveliča odvetniškega poklica in se odloči postati gasilec. Ko se spoprijatelji z ovirami, spozna učiteljico, katere sin obiskuje isto usposabljanje."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Mud",
-      "datum": "2026-12-22",
-      "ura": "12:10",
-      "trajanje": 140,
-      "zanri": [
-        "Drama",
-        "Pustolovščina"
-      ],
-      "opis": "Dva mlada fanta na otoku v Mississippiju odkrijeta ubežnika in skleneta z njim pakt, da mu bosta pomagala ponovno se združiti z ljubeznijo njegovega življenja in pobegniti."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Hladna glava",
-      "datum": "2026-12-22",
-      "ura": "12:10",
-      "trajanje": 95,
-      "zanri": [
-        "Triler"
-      ],
-      "opis": "Marie s svojim ljubimcem, mejnim policajcem, preko Alp tihotapi cigarete. Srečanje z beguncem jo pahne v nepričakovano nevarnost."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Spider-Man: Novi svet",
-      "datum": "2026-12-22",
-      "ura": "13:00",
-      "trajanje": 115,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Miles Morales živi običajno najstniško življenje v New Yorku, dokler ga ne ugrizne pauk. Po tem Miles postane Spider-Man."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Dedkov bojler",
-      "datum": "2026-12-22",
-      "ura": "13:00",
-      "trajanje": 115,
-      "zanri": [
-        "Akcija",
-        "Družinski"
-      ],
-      "opis": "Holly si mora oddahniti od dela v Seattlu, zato se vrne v rodni kraj, kjer nerada pristane na vlogo nove Božičkove vilinje v očetovi robni hiši."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "The Batman",
-      "datum": "2026-12-22",
-      "ura": "13:10",
-      "trajanje": 170,
-      "zanri": [
-        "Akcija",
-        "Kriminalka"
-      ],
-      "opis": "V drugem letu boja proti kriminalu Batman odkrije korupcijo v Gothamu, povezano z njegovo družino, medtem ko preganja Riddlerja, serijskega morilca, ki cilja na mestno elito."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Kuga",
-      "datum": "2026-12-22",
-      "ura": "13:20",
-      "trajanje": 100,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Začetek 19. stoletja. Bogataš Jurdan in njegov sin se vrneta s romarjenja in ugotovita, da bolgarske dežele pustoši kuga…"
-    },
     {
       "kanal": "STAR Channel",
       "naslov": "Uncharted",
@@ -895,7 +804,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "U Palmiju, gradiću u Kalabriji, ekscentrični umirovljeni farmer organizira prikupljanje sredstava kako bi doveo osramoćenog nogometaša u lokalni tim."
+      "opis": "V Palmiju, majhnem mestu v Kalabriji, ekscentrični upokojeni kmet organizira zbiranje sredstev, da bi v lokalno moštvo pripeljal osramočenega nogometaša."
     },
     {
       "kanal": "Viasat Kino",
@@ -921,14 +830,14 @@
     },
     {
       "kanal": "HBO",
-      "naslov": "Ljetna Škola",
+      "naslov": "Poletna šola",
       "datum": "2026-12-23",
       "ura": "06:00",
       "trajanje": 107,
       "zanri": [
         "Drama"
       ],
-      "opis": "Ljetna škola 2001.. Češko-vijetnamska obitelj okuplja se godinama nakon što su ostavili najstarijeg sina u Vijetnamu samo da bi ponovno otvorili stare rane i rivalstva."
+      "opis": "Poletna šola 2001. Češko-vietnamska družina se zbere leta potem, ko so najstarejšega sina pustili v Vietnamu, kar ponovno odpre stare rane in rivalstva."
     },
     {
       "kanal": "HBO 2",
@@ -1022,14 +931,14 @@
     },
     {
       "kanal": "Cinemax 2",
-      "naslov": "Predsjednikova Torta",
+      "naslov": "Predsednikova torta",
       "datum": "2026-12-23",
       "ura": "07:50",
       "trajanje": 105,
       "zanri": [
         "Drama"
       ],
-      "opis": "Dok se ljudi diljem Iraka tijekom 1990-ih bore za preživljavanje, 9-godišnja Lamia odabrana je da pripremi tortu za proslavu predsjednikova rođendana."
+      "opis": "Medtem ko se ljudje po vsem Iraku v devetdesetih letih prejšnjega stoletja borijo za preživetje, je 9-letna Lamia izbrana, da pripravi torto za praznovanje predsednikovega rojstnega dne."
     },
     {
       "kanal": "HBO 3",
@@ -1044,14 +953,15 @@
     },
     {
       "kanal": "HBO",
-      "naslov": "Male Žene",
+      "naslov": "Čas deklištva",
       "datum": "2026-12-23",
       "ura": "08:15",
       "trajanje": 135,
       "zanri": [
-        "Drama"
+        "Drama",
+        "Romantika"
       ],
-      "opis": "Četiri sestre March uče o ljubavi, životu i gubicima dok proživljavaju svoje djevojaštvo u Americi nakon građanskog rata. U srcu obitelji je Jo March koja prije svega teži utrti svoj vlastiti put."
+      "opis": "Štiri sestre March spoznavajo ljubezen, življenje in izgube med odraščanjem v Ameriki po državljanski vojni. V središču družine je Jo March, ki si želi predvsem utreti svojo lastno pot."
     },
     {
       "kanal": "STAR Movies",
@@ -1090,14 +1000,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Koko 3: Ljubav Ili Smrt",
+      "naslov": "Koko 3: Ljubezen ali smrt",
       "datum": "2026-12-23",
       "ura": "08:55",
       "trajanje": 105,
       "zanri": [
-        "Drama"
+        "Romantika"
       ],
-      "opis": "Koku je, čini se, i dalje nogomet najvažnija stvar na svijetu, a nadolazeći susret zloglasnih \"Gusara\" i Kokove ekipe \"Zeleni Vrh\" centralni događaj sezone."
+      "opis": "Zdi se, da je Koku nogomet še vedno najpomembnejša stvar na svetu, prihajajoča tekma med zloglasnimi »Gusarji« in Kokovo ekipo »Zeleni Vrh« pa je osrednji dogodek sezone."
     },
     {
       "kanal": "Cinemax",
@@ -1516,14 +1426,14 @@
     },
     {
       "kanal": "Cinemax 2",
-      "naslov": "Predsjednikova Torta",
+      "naslov": "Predsednikova torta",
       "datum": "2026-12-23",
       "ura": "17:00",
       "trajanje": 105,
       "zanri": [
         "Drama"
       ],
-      "opis": "Dok se ljudi diljem Iraka tijekom 1990-ih bore za preživljavanje, 9-godišnja Lamia odabrana je da pripremi tortu za proslavu predsjednikova rođendana."
+      "opis": "Medtem ko se ljudje po vsem Iraku v devetdesetih letih prejšnjega stoletja borijo za preživetje, je 9-letna Lamia izbrana, da pripravi torto za praznovanje predsednikovega rojstnega dne."
     },
     {
       "kanal": "HBO",
@@ -1573,25 +1483,27 @@
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Cijena Raja",
+      "naslov": "Cena raja",
       "datum": "2026-12-23",
       "ura": "18:07",
       "trajanje": 114,
       "zanri": [
-        "Drama"
+        "Drama",
+        "ZF & Fantazija",
+        "Družinski"
       ],
-      "opis": "Suočen s financijskim poteškoćama, obiteljski čovjek poduzima sve mračnije korake u svojoj očajničkoj potrazi za boljom budućnošću."
+      "opis": "Zaradi finančnih težav se družinski človek v obupanem iskanju boljše prihodnosti zateka k vse temnejšim korakom."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Sjena Špijuna",
+      "naslov": "Prikriti vohun",
       "datum": "2026-12-23",
       "ura": "18:20",
       "trajanje": 120,
       "zanri": [
-        "Pustolovščina"
+        "Akcija"
       ],
-      "opis": "Greville Wynne pristaje sudjelovati u visokorizičnoj međunarodnoj operaciji, ne sluteći u što se zapravo upušta."
+      "opis": "Greville Wynne pristane na sodelovanje v tvegani mednarodni operaciji, ne da bi slutil, v kaj se pravzaprav spušča."
     },
     {
       "kanal": "HBO 3",
@@ -1629,14 +1541,15 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božić S Bivšima",
+      "naslov": "Božič z bivšimi",
       "datum": "2026-12-23",
       "ura": "20:00",
       "trajanje": 120,
       "zanri": [
-        "Drama"
+        "Drama",
+        "Družinski"
       ],
-      "opis": "Uspješna hotelijerka Josie vraća se u obiteljsku gostionicu kako bi proslavila blagdane. Među gostima nisu jedna, nego čak tri njezine bivše ljubavi!"
+      "opis": "Uspešna hotelirka Josie se vrne v družinsko gostilno, da bi praznovala praznike. Med gostimi pa niso ena, temveč kar tri njene pretekle ljubezni!"
     },
     {
       "kanal": "STAR Movies",
@@ -1656,9 +1569,11 @@
       "ura": "20:01",
       "trajanje": 169,
       "zanri": [
-        "Drama"
+        "Drama",
+        "ZF & Fantazija",
+        "Pustolovščina"
       ],
-      "opis": "Dok se naše vrijeme na Zemlji bliži kraju, ekipa istraživača krene na najvažniju misiju u ljudskoj povijesti: put izvan ove galaksije kako bi otkrili ima li čovječanstvo budućnost među zvijezdama."
+      "opis": "Ko se naš čas na Zemlji izteka, se skupina raziskovalcev odpravi na najpomembnejšo misijo v človeški zgodovini: na potovanje zunaj naše galaksije, da bi odkrila, ali ima človeštvo prihodnost med zvezdami."
     },
     {
       "kanal": "HBO",
@@ -1667,9 +1582,9 @@
       "ura": "20:03",
       "trajanje": 104,
       "zanri": [
-        "Drama"
+        "Triler"
       ],
-      "opis": "Kada neprijatelj zaprijeti njezinu svijetu, Kara Zor-El nevoljko se udružuje s neočekivanim saveznikom u međuzvjezdanoj potrazi za pravdom i osvetom."
+      "opis": "Ko sovražnik ogrozi njen svet, se Kara Zor-El nerada združi z nepričakovanim zaveznikom v medzvezdnem iskanju pravice in maščevanja."
     },
     {
       "kanal": "CineStar 2",
@@ -2340,14 +2255,16 @@
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Cijena Raja",
+      "naslov": "Cena raja",
       "datum": "2026-12-24",
       "ura": "09:52",
       "trajanje": 114,
       "zanri": [
-        "Drama"
+        "Drama",
+        "ZF & Fantazija",
+        "Družinski"
       ],
-      "opis": "Suočen s financijskim poteškoćama, obiteljski čovjek poduzima sve mračnije korake u svojoj očajničkoj potrazi za boljom budućnošću."
+      "opis": "Zaradi finančnih težav se družinski človek v obupanem iskanju boljše prihodnosti zateka k vse temnejšim korakom."
     },
     {
       "kanal": "CineStar 2",
@@ -2406,14 +2323,15 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božić S Bivšima",
+      "naslov": "Božič z bivšimi",
       "datum": "2026-12-24",
       "ura": "11:45",
       "trajanje": 125,
       "zanri": [
-        "Drama"
+        "Drama",
+        "Družinski"
       ],
-      "opis": "Uspješna hotelijerka Josie vraća se u obiteljsku gostionicu kako bi proslavila blagdane. Među gostima nisu jedna, nego čak tri njezine bivše ljubavi!"
+      "opis": "Uspešna hotelirka Josie se vrne v družinsko gostilno, da bi praznovala praznike. Med gostimi pa niso ena, temveč kar tri njene pretekle ljubezni!"
     },
     {
       "kanal": "Cinemax",
@@ -2422,9 +2340,11 @@
       "ura": "11:46",
       "trajanje": 164,
       "zanri": [
-        "Drama"
+        "Drama",
+        "ZF & Fantazija",
+        "Pustolovščina"
       ],
-      "opis": "Dok se naše vrijeme na Zemlji bliži kraju, ekipa istraživača krene na najvažniju misiju u ljudskoj povijesti: put izvan ove galaksije kako bi otkrili ima li čovječanstvo budućnost među zvijezdama."
+      "opis": "Ko se naš čas na Zemlji izteka, se skupina raziskovalcev odpravi na najpomembnejšo misijo v človeški zgodovini: na potovanje zunaj naše galaksije, da bi odkrila, ali ima človeštvo prihodnost med zvezdami."
     },
     {
       "kanal": "STAR Movies",
@@ -2440,14 +2360,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Sjena Špijuna",
+      "naslov": "Prikriti vohun",
       "datum": "2026-12-24",
       "ura": "12:20",
       "trajanje": 120,
       "zanri": [
-        "Pustolovščina"
+        "Akcija"
       ],
-      "opis": "Greville Wynne pristaje sudjelovati u visokorizičnoj međunarodnoj operaciji, ne sluteći u što se zapravo upušta."
+      "opis": "Greville Wynne pristane na sodelovanje v tvegani mednarodni operaciji, ne da bi slutil, v kaj se pravzaprav spušča."
     },
     {
       "kanal": "HBO",
