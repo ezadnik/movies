@@ -1,66 +1,7 @@
 {
-  "posodobljeno": "24.12.2026 ob 13:36",
-  "stevilo_filmov": 73,
+  "posodobljeno": "24.12.2026 ob 15:12",
+  "stevilo_filmov": 68,
   "filmi": [
-    {
-      "kanal": "Diva",
-      "naslov": "Božič z bivšimi",
-      "datum": "2026-12-24",
-      "ura": "11:45",
-      "trajanje": 125,
-      "zanri": [
-        "Drama",
-        "Družinski"
-      ],
-      "opis": "Uspešna hotelirka Josie se vrne v družinsko gostilno, da bi praznovala praznike. Med gostimi pa niso ena, temveč kar tri njene pretekle ljubezni!"
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Interstellar",
-      "datum": "2026-12-24",
-      "ura": "11:46",
-      "trajanje": 164,
-      "zanri": [
-        "Drama",
-        "ZF & Fantazija",
-        "Pustolovščina"
-      ],
-      "opis": "Ko se naš čas na Zemlji izteka, se skupina raziskovalcev odpravi na najpomembnejšo misijo v človeški zgodovini: na potovanje zunaj naše galaksije, da bi odkrila, ali ima človeštvo prihodnost med zvezdami."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "12 dni božiča",
-      "datum": "2026-12-24",
-      "ura": "11:50",
-      "trajanje": 120,
-      "zanri": [
-        "Drama",
-        "Družinski"
-      ],
-      "opis": "Ko uspešni poslovnež Brian Conway na božični večer doživi prometno nesrečo, mu Božiček ponudi 12 priložnosti, da ponovi tisti dan, popravi odnose v svojem življenju in najde pravi pomen božiča."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Prikriti vohun",
-      "datum": "2026-12-24",
-      "ura": "12:20",
-      "trajanje": 120,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Greville Wynne pristane na sodelovanje v tvegani mednarodni operaciji, ne da bi slutil, v kaj se pravzaprav spušča."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Igre lakote: Ulikanka - 2. del",
-      "datum": "2026-12-24",
-      "ura": "12:41",
-      "trajanje": 134,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Medtem ko je narod Panema v vsesplošni vojni, se Katniss skupaj s skupino svojih najbližjih prijateljev spopade s predsednikom Snowom."
-    },
     {
       "kanal": "Viasat Kino",
       "naslov": "Prihod",
