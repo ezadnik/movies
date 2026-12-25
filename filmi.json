@@ -1,74 +1,7 @@
 {
-  "posodobljeno": "25.12.2026 ob 13:28",
-  "stevilo_filmov": 291,
+  "posodobljeno": "25.12.2026 ob 15:18",
+  "stevilo_filmov": 285,
   "filmi": [
-    {
-      "kanal": "Diva",
-      "naslov": "Božična poroka",
-      "datum": "2026-12-25",
-      "ura": "12:00",
-      "trajanje": 120,
-      "zanri": [
-        "Romantika",
-        "Družinski"
-      ],
-      "opis": "V tem nadaljevanju filma Jack in Jessica načrtujeta silvestrsko poroko v Montrealu. A novo poslovno priložnost spremlja grožnja, da bo pokvarila praznovanje."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Rop stoletja: Vračanje domov",
-      "datum": "2026-12-25",
-      "ura": "12:05",
-      "trajanje": 105,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "MacKenzie umre oče, ona pa poskuša ohraniti njegovo tradicijo zbiranja denarja z igrami z jeleni."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Operacija Mincemeat",
-      "datum": "2026-12-25",
-      "ura": "12:20",
-      "trajanje": 135,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Med vojno leta 1943 je izjemen britanski načrt porazil nacistično vojaško taktiko."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Top Gun",
-      "datum": "2026-12-25",
-      "ura": "12:30",
-      "trajanje": 107,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Tečajniki elitne akademije za pilote ameriške mornarice se potegujejo za naziv najboljšega v generaciji, medtem ko se mlad pilot (Tom Cruise) od civilne inštruktorice (Kelly McGillis) nauči tudi lekcij, ki se..."
-    },
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Fantje mojega življenja",
-      "datum": "2026-12-25",
-      "ura": "12:50",
-      "trajanje": 170,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Sanje Drew Barrymore, da bi postala pisateljica, se zaradi nepričakovane nosečnosti nikoli niso uresničile. A med vzgojo sina zbere pogum, da se ponovno posveti svojim sanjam."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Flashdance",
-      "datum": "2026-12-25",
-      "ura": "13:10",
-      "trajanje": 95,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Alex Owens (Jennifer Beals) je pravo dinamično dekle: podnevi delavka v jeklarki, ponoči pa eksotična plesalec. Njene sanje so, da bi se pridružila pravi plesni skupini, ob podpori svojega šefa in fanta pa bo morda dobila svojo priložnost."
-    },
     {
       "kanal": "STAR Channel",
       "naslov": "Lovec in ledena kraljica",
@@ -3039,14 +2972,14 @@
     },
     {
       "kanal": "HRT 2",
-      "naslov": "Abba: Usprkos Svemu",
+      "naslov": "Abba: Kljub vsemu",
       "datum": "2026-12-27",
       "ura": "22:40",
       "trajanje": 94,
       "zanri": [
-        "Drama"
+        "Akcija"
       ],
-      "opis": "Pedeset godina nakon ABBA-ine pobjede na Euroviziji, film prikazuje priču o njihovoj borbi za komercijalni uspjeh i naklonost kritičara dok se uzdizala da postane jedna od ključnih pop grupa..."
+      "opis": "Petdeset let po ABBA-ini zmagi na Evroviziji film prikazuje zgodbo o njihovem boju za komercialni uspeh in naklonost kritikov, medtem ko so se vzpenjali med ključne pop skupine..."
     },
     {
       "kanal": "HBO",
@@ -3061,14 +2994,14 @@
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Prijateljice Pune Love",
+      "naslov": "Prijateljice, polne ljubezni",
       "datum": "2026-12-27",
       "ura": "23:45",
       "trajanje": 115,
       "zanri": [
-        "Drama"
+        "Pustolovščina"
       ],
-      "opis": "Sluškinja koja obično traži pomoć prijateljica zatekne se u situaciji u kojoj njezine prijateljice trebaju njezinu pomoć."
+      "opis": "Služkinja, ki ponavadi išče pomoč prijateljic, se znajde v situaciji, ko njene prijateljice potrebujejo njeno pomoč."
     },
     {
       "kanal": "Cinemax",
@@ -3138,14 +3071,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Nasljeđe",
+      "naslov": "Dediščina",
       "datum": "2026-12-28",
       "ura": "00:45",
       "trajanje": 100,
       "zanri": [
-        "Pustolovščina"
+        "Akcija"
       ],
-      "opis": "Kad Maya sazna da je njezin otac Sam nekada bio špijun, iznenada se nađe u središtu međunarodne zavjere."
+      "opis": "Ko Maya izve, da je bil njen oče Sam nekoč vohun, se nenadoma znajde sredi mednarodne zarote."
     },
     {
       "kanal": "STAR Movies",
@@ -3194,14 +3127,14 @@
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Ne Diši 2",
+      "naslov": "Ne diši 2",
       "datum": "2026-12-28",
       "ura": "01:51",
       "trajanje": 95,
       "zanri": [
         "Drama"
       ],
-      "opis": "U ovom uzbudljivom nastavku slijepi veteran Norman Nordstrom, koji se nekoliko godina skriva u izoliranoj kolibi s mladom djevojkom, iskoristit će još mračnije i kreativnije instinkte kako bi..."
+      "opis": "V tem vznemirljivem nadaljevanju bo slepi veteran Norman Nordstrom, ki se več let skriva v od žalosti zaznamovani koči z mladim dekletom, uporabil še temnejše in bolj ustvarjalne nagone, da bi..."
     },
     {
       "kanal": "Diva",
@@ -3217,14 +3150,14 @@
     },
     {
       "kanal": "Cinemax 2",
-      "naslov": "Nemoguća Djevojka",
+      "naslov": "Nemogoče dekletce",
       "datum": "2026-12-28",
       "ura": "02:15",
       "trajanje": 100,
       "zanri": [
         "Romantika"
       ],
-      "opis": "Kad se Yin Jijina prijateljica Tong Tong zaljubi u dilera droge, Yin Jijina ljubav prema njoj znači da će riskirati sve kako bi je zadržala uz sebe."
+      "opis": "Ko se prijateljica Yin Jiji, Tong Tong, zaljubi v preprodajalca drog, ljubezen Yin Jiji do nje pomeni, da bo tvegala vse, da jo obdrži ob sebi."
     },
     {
       "kanal": "CineStar 2",
