@@ -12,7 +12,7 @@
         "Akcija",
         "Romantika"
       ],
-      "opis": "Eric in Sara sta odraščala kot bojevnika v vojski ledesne kraljice Freye. Medtem ko poskušata skriti svojo prepovedano ljubezen, se morata boriti za preživetje. Na poti jima stojita Freya in njena zla sestra Ravenna."
+      "opis": "Eric in Sara sta odraščala kot bojevnika v vojski ledene kraljice Freye. Medtem ko poskušata skriti svojo prepovedano ljubezen, se morata boriti za preživetje. Na poti jima stojita Freya in njena zla sestra Ravenna."
     },
     {
       "kanal": "Discovery",
@@ -94,14 +94,14 @@
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Možek 2",
+      "naslov": "Spider-Man 2",
       "datum": "2026-12-25",
       "ura": "15:40",
       "trajanje": 155,
       "zanri": [
         "Drama"
       ],
-      "opis": "Medtem ko Peter Parker razmišlja, da bi se odpovedal življenju superjunaka, se Spider-Man spopadle z novim sovražnikom – dr. Ottom Octaviusom."
+      "opis": "Medtem ko se Peter Parker spopada z osebnimi težavami in razmišlja, da bi opustil svojo superjunaško vlogo, se mora soočiti z novim, nevarnim sovražnikom – dr. Ottom Octaviusom."
     },
     {
       "kanal": "HBO 2",
@@ -143,9 +143,9 @@
       "ura": "16:00",
       "trajanje": 110,
       "zanri": [
-        "Pustolovščina"
+        "Drama"
       ],
-      "opis": "Minilo je deset let in zrasla sta dva mala Fockerja, preden se je Greg končno zbližal s svojim tastom Jackom."
+      "opis": "Minilo je deset let in v tem času sta zrasla dva malčka, preden se je Greg končno zbližal s svojim nezaupljivim tastom Jackom."
     },
     {
       "kanal": "Cinemax",
@@ -168,7 +168,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Pandovega najboljšega prijatelja, zmaja, ugrabijo in odpeljejo v Afriko. Panda se nemudoma poda za njim. Po nevarni plovbi čez ocean prispe na daljno celino, ki je pandam popolnoma neznana."
+      "opis": "Pandovega najboljšega prijatelja zmaja ugrabijo in odpeljejo v Afriko. Pogumni panda se takoj poda na pot za njim ter po nevarni plovbi čez ocean prispe na neznano in daljno celino."
     },
     {
       "kanal": "Cinemax 2",
@@ -194,14 +194,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božič sirske glasbe",
+      "naslov": "Božična pesem",
       "datum": "2026-12-25",
       "ura": "18:00",
       "trajanje": 120,
       "zanri": [
         "Družinski"
       ],
-      "opis": "Gentry Wade želi pozabiti, da je hči pokojne legende country glasbe. Toda ko se čudežno vrne v leto 1995, se med njima začne stkati posebna vez."
+      "opis": "Gentry Wade želi pozabiti, da je hči pokojne legende country glasbe. Toda ko se nenavadno vrne v leto 1995, se med njima začne stkati posebna vez."
     },
     {
       "kanal": "STAR Movies",
@@ -212,7 +212,7 @@
       "zanri": [
         "Romantika"
       ],
-      "opis": "Par se ponovno sreča leta po noči, ko sta se spoznala, zaljubila in se razšla, prepričana, da bosta nekoč spet skupaj."
+      "opis": "Par se ponovno sreča leta po usodni noči, ko sta se spoznala, zaljubila in se razšla, globoko prepričana, da se bosta nekoč zagotovo spet združila."
     },
     {
       "kanal": "Viasat Kino",
@@ -268,9 +268,10 @@
       "trajanje": 92,
       "zanri": [
         "Akcija",
-        "Kriminalka"
+        "Kriminalka",
+        "Drama"
       ],
-      "opis": "Rutinski prevzem denarja dobidivji preobrat, ko voznika blindiranega vozila v zasedi napadejo kriminalci, ki jih vodi prebrisana genijalka."
+      "opis": "Rutinski prevzem denarja dobi dramatičen preobrat, ko voznika blindiranega vozila v zasedi napadejo kriminalci, ki jih vodi prebrisana genijalka."
     },
     {
       "kanal": "Cinemax",
@@ -292,7 +293,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Med obiskom družine v unutrašnjosti države se izkušeni igralec Isaiah ponovno zaplete v svet zabave, ko ga prepričajo, da prevzame vodenje božičnega mjuzikla."
+      "opis": "Med obiskom družine v notranjosti države se izkušeni igralec Isaiah ponovno zaplete v svet zabave, ko ga prepričajo, da prevzame vodenje božičnega muzikala."
     },
     {
       "kanal": "STAR Movies",
@@ -496,7 +497,7 @@
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Ko dokazi v primeru umora kolega začnejo kazati na izkušenega newyorškega policista, je prisiljen delovati proti policijski kulturi, del katere je bil tudi sam ves čas svoje kariere."
+      "opis": "Ko dokazi v primeru umora kolega začnejo kazati na izkušenega newyorškega policista, je ta prisiljen delovati proti zaščitniški policijski kulturi, katere del je bil ves čas svoje kariere."
     },
     {
       "kanal": "Cinemax 2",
@@ -732,9 +733,10 @@
       "trajanje": 97,
       "zanri": [
         "Akcija",
-        "Kriminalka"
+        "Kriminalka",
+        "Drama"
       ],
-      "opis": "Rutinski prevzem denarja dobidivji preobrat, ko voznika blindiranega vozila v zasedi napadejo kriminalci, ki jih vodi prebrisana genijalka."
+      "opis": "Rutinski prevzem denarja dobi dramatičen preobrat, ko voznika blindiranega vozila v zasedi napadejo kriminalci, ki jih vodi prebrisana genijalka."
     },
     {
       "kanal": "Cinemax 2",
@@ -868,7 +870,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Adrian se naveliča odvetniškega poklica in se odloči postati gasilec. Ko se spoprijatelji z ovirami, spozna učiteljico, katere sin obiskuje isto usposabljanje."
+      "opis": "Adrian se naveliča odvetniškega poklica in se odloči postati gasilec. Med premagovanjem ovir spozna učiteljico, katere sin obiskuje isto usposabljanje."
     },
     {
       "kanal": "HBO 2",
@@ -912,7 +914,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Film ZAJEDLJIVI SOSED, postavljeni v osrčje gentrifikacije in družbenih neenakosti v Berlinu, se osredotoča na filmsko zvezdo (Daniel Brühl), ki jo sosed (Peter Kurth) sooči z odkritji, ki..."
+      "opis": "Film Zajedljivi sosed, postavljen v osrčje gentrifikacije in družbenih neenakosti v Berlinu, se osredotoča na filmsko zvezdo (Daniel Brühl), ki jo sosed (Peter Kurth) sooči z odkritji, ki..."
     },
     {
       "kanal": "Cinemax",
@@ -1012,7 +1014,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Da bi rešila svoj dom, mora samohrana matrika Victoria zmagati na tekmovanju v okraševanju doma. A postavni Teksašan jo močno moti!"
+      "opis": "Da bi rešila svoj dom, mora samohrana mati Victoria zmagati na tekmovanju v okraševanju doma. A postavni Teksašan jo močno moti!"
     },
     {
       "kanal": "Cinemax",
@@ -1078,7 +1080,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Po vdoru duhov na Manhattan se dva parormalna navdušenca, jedrski inženir in delavec podzemne železnice, združita, da bi ustavila grožnjo."
+      "opis": "Po vdoru duhov na Manhattan se dva paranormalna navdušenca, jedrski inženir in delavec podzemne železnice, združita, da bi ustavila grožnjo."
     },
     {
       "kanal": "Cinemax 2",
@@ -1093,7 +1095,7 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božič z češnjevo pito",
+      "naslov": "Božič s češnjevo pito",
       "datum": "2026-12-26",
       "ura": "12:00",
       "trajanje": 120,
@@ -1126,7 +1128,7 @@
         "Drama",
         "ZF & Fantazija"
       ],
-      "opis": "Hobbs in Shaw postavita medsebojne razlike na stran, da bi se spopadla s kibernetsko in gensko izboljšanim anarhistom, ki ogroža prihodnost človeštva."
+      "opis": "Hobbs in Shaw postavita medsebojne zamere na stran, da bi se skupaj spopadla s kibernetsko in gensko izboljšanim zlobnežem, ki ogroža prihodnost človeštva."
     },
     {
       "kanal": "HBO 2",
@@ -1251,7 +1253,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Mlada, ambiciozna zakonska posrednica se znajde razpeta med popolnim partnerjem in svojim nepopolnim bivšim."
+      "opis": "Mlada in ambiciozna zakonska posrednica se znajde razpeta med navidezno popolnim partnerjem in svojim nepopolnim bivšim."
     },
     {
       "kanal": "Cinemax",
@@ -1274,7 +1276,7 @@
         "Akcija",
         "Romantika"
       ],
-      "opis": "Eric in Sara sta odraščala kot bojevnika v vojski ledesne kraljice Freye. Medtem ko poskušata skriti svojo prepovedano ljubezen, se morata boriti za preživetje. Na poti jima stojita Freya in njena zla sestra Ravenna."
+      "opis": "Eric in Sara sta odraščala kot bojevnika v vojski ledene kraljice Freye. Medtem ko poskušata skriti svojo prepovedano ljubezen, se morata boriti za preživetje. Na poti jima stojita Freya in njena zla sestra Ravenna."
     },
     {
       "kanal": "Cinemax 2",
@@ -1294,10 +1296,10 @@
       "ura": "15:05",
       "trajanje": 170,
       "zanri": [
-        "Komedija",
-        "Romantika"
+        "Romantika",
+        "Družinski"
       ],
-      "opis": "Vrhunska romantična komedija z zvezdniško zasedbo. Zgodba je postavljena v sodobni London in mojstrsko prepleta ganljive ter nadvse zabavne ljubezenske zgodbe."
+      "opis": "Deset ločenih zgodb, ki se odvijajo v tednih pred božičem in se ukvarjajo z različnimi platmi ljubezni."
     },
     {
       "kanal": "HBO 2",
@@ -1364,7 +1366,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Hugh Jackman vodi zvezdniško zasedbo v drznem in izvirnem mjuziklu, ki slavi rojstni denar šovbiznisa."
+      "opis": "Hugh Jackman vodi zvezdniško zasedbo v drznem in izvirnem muzikalnem filmu, ki slavi rojstni dan zabavne industrije."
     },
     {
       "kanal": "Cinemax 2",
@@ -1375,7 +1377,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Film ZAJEDLJIVI SOSED, postavljeni v osrčje gentrifikacije in družbenih neenakosti v Berlinu, se osredotoča na filmsko zvezdo (Daniel Brühl), ki jo sosed (Peter Kurth) sooči z odkritji, ki..."
+      "opis": "Film Zajedljivi sosed, postavljen v osrčje gentrifikacije in družbenih neenakosti v Berlinu, se osredotoča na filmsko zvezdo (Daniel Brühl), ki jo sosed (Peter Kurth) sooči z odkritji, ki..."
     },
     {
       "kanal": "Cinemax",
@@ -1421,7 +1423,7 @@
         "Grozljivka",
         "Romantika"
       ],
-      "opis": "Bolničar Greg Focker pred zaroko spozna starše svojega dekleta, vendar je njen sumljivi oče nočna mora za vsakega snubca."
+      "opis": "Bolničar Greg Focker želi zaprositi svoje dekle, zato mora najprej spoznati njene starše, vendar pa je njen sumljivi oče pravi nočna mora za vsakega snubca."
     },
     {
       "kanal": "CineStar 2",
@@ -1511,7 +1513,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Bretonske specialitete. Nekateri ljudje, tako kot inšpektor Dupin, imajo Bretanjo za konec sveta. Tja je bil premmeščen iz Pariza, zaradi alergije na ribe in strahu pred oceanom pa se počuti kot riba na suhem."
+      "opis": "Bretonske specialitete. Nekateri ljudje, tako kot inšpektor Dupin, imajo Bretanjo za konec sveta. Tja je bil premeščen iz Pariza, zaradi alergije na ribe in strahu pred oceanom pa se počuti kot riba na suhem."
     },
     {
       "kanal": "HBO 2",
@@ -1581,7 +1583,7 @@
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Trije neumni mladeniči se delajo pametne in ooplenijo ilegalno igro s kartami, ki jo varuje mafija, s čimer sprožijo zlom kriminalnega podzemlja."
+      "opis": "Trije neumni mladeniči se delajo pametne in oopljenijo ilegalno igro s kartami, ki jo varuje mafija, s čimer sprožijo zlom kriminalnega podzemlja."
     },
     {
       "kanal": "Cinemax 2",
@@ -1616,7 +1618,7 @@
         "Drama",
         "Romantika"
       ],
-      "opis": "Par z Manhattana, ki ga preseneti nenadna brezposelnost, razišče alternativne načine življenja. Na koncu se odločita preizkusiti življenje v podeželski skupnosti, kjer vladajo svobodne ljubezenske(-ga) oris(e)."
+      "opis": "Par z Manhattana, ki ga preseneti nenadna brezposelnost, razišče alternativne načine življenja. Na koncu se odločita preizkusiti življenje v podeželski skupnosti, kjer vladajo svobodna ljubezenska razmerja."
     },
     {
       "kanal": "HBO 2",
@@ -1638,7 +1640,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Človeštvu znova grozi uničenje, zato morata Optimus Prime in Autoboti še enkrat rešiti svet. Vendar se je tokrat vlada obrnila proti njim, zato potrebujejo novo ekipo zaveznikov, ki jo vodi Mark Wahlberg."
+      "opis": "Avtoboti morajo pobegniti lovcu na glave, ki je prevzel nadzor nad človeško usodo; Optimus Prime in njegova ekipa se nepričakovano zatečejo k mehaniku, njegovi hčerki in njenemu fantu..."
     },
     {
       "kanal": "Diva",
@@ -1671,7 +1673,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Film, ki temelji na resničnih dogodkih in življenju Jessea Owensa, slavnega ameriškega atletarja, legendarnega po svoji četverni zmagi na olimpijskih igrah v Berlinu leta 1936."
+      "opis": "Film, ki temelji na resničnih dogodkih in življenju Jessea Owensa, slavnega ameriškega atleta, ki se je zapisal v zgodovino s štirimi zmagami na olimpijskih igrah v Berlinu leta 1936."
     },
     {
       "kanal": "Cinemax 2",
@@ -1737,7 +1739,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Isabel odpre pekarno, potem ko kupi prazen lokal v majhnem mestu. Tam najde skrivnostno knjigo recepta in se začne spraševati, kdo jo je napisal."
+      "opis": "Isabel odpre pekarno, potem ko v majhnem mestu kupi prazen lokal. Tam naleti na skrivnostno knjigo receptov in se začne spraševati, kdo jo je napisal."
     },
     {
       "kanal": "HBO",
@@ -1770,7 +1772,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Zgodba spremlja mladega 16-letnega Johna Paula Gettyja III (Charlie Plummer), ki je ugrabljen, njegova mati Gail (Michelle Williams) pa poskuša prepričati njegovega dedka, milijarderja Gettyja (Christopher..."
+      "opis": "Zgodba spremlja 16-letnega Johna Paula Gettyja III. (Charlie Plummer), ki je ugrabljen, njegova mati Gail (Michelle Williams) pa poskuša prepričati njegovega dedka, naftnega tajkuna in milijarderja (Christopher Plummer), da bi plačal odkupnino."
     },
     {
       "kanal": "Cinemax",
@@ -1781,7 +1783,7 @@
       "zanri": [
         "ZF & Fantazija"
       ],
-      "opis": "Zla čarovnica Quintessa najame transformerja Optimusa Primea, da uniči Zemljo in reši planet Cybertron. Zato potrebuje artefakt iz časov kralja Arturja."
+      "opis": "Smrtonosna grožnja iz Zemeljske preteklosti se ponovno pojavi. Autoboti in Decepticoni se podajo na lov za izgubljenim artefaktom, medtem ko Optimus Prime v vesolju sreča svojega stvaritelja."
     },
     {
       "kanal": "STAR Movies",
@@ -1843,7 +1845,7 @@
     },
     {
       "kanal": "HBO 3",
-      "naslov": "Vozeč",
+      "naslov": "Baby Driver",
       "datum": "2026-12-27",
       "ura": "01:57",
       "trajanje": 110,
@@ -1852,7 +1854,7 @@
         "Drama",
         "Romantika"
       ],
-      "opis": "Mladi voznik je prisiljen delati za mafijskega šefa in se mora soočiti s posledicami, ko mu ponesrečen rop ogrozi življenje, ljubezen in svobodo..."
+      "opis": "Nadarjeni mladi voznik, ki je odvisen od glasbe za dosego najboljših rezultatov, je prisiljen delati za mafijskega šefa. Ko mu ponesrečen rop ogrozi življenje, ljubezen in svobodo, se mora soočiti s krutimi posledicami."
     },
     {
       "kanal": "HBO 2",
@@ -1887,7 +1889,7 @@
         "Akcija",
         "Drama"
       ],
-      "opis": "Film, posnet po izvirni zgodbi koscenaristov Theodorea B. Bressmana, Davida Bransona Smitha in Maxa Winklerja, je dinamična adrenalinska drama o svetu boksa brez rokavic, ki raziskuje..."
+      "opis": "Film, posnet po izvirni zgodbi koscenaristov Theodorea B. Bressmana, Davida Bransona Smitha in Maxa Winklerja, je dinamična adrenalinska drama o surovem svetu ilegalnega boksa, ki raziskuje meje človeške vzdržljivosti."
     },
     {
       "kanal": "STAR Movies",
@@ -2069,7 +2071,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Film temelji na resnični zgodbi o navdihujoči poti moštva od avtsajderjev do prvakov v malčji ligi."
+      "opis": "Film temelji na resnišni zgodbi o navdihujočih poti moštva od avtsajderjev do prvakov v malčji ligi."
     },
     {
       "kanal": "HRT 2",
@@ -2111,10 +2113,10 @@
       "ura": "07:55",
       "trajanje": 150,
       "zanri": [
-        "Komedija",
-        "Romantika"
+        "Romantika",
+        "Družinski"
       ],
-      "opis": "Vrhunska romantična komedija z zvezdniško zasedbo. Zgodba je postavljena v sodobni London in mojstrsko prepleta ganljive ter nadvse zabavne ljubezenske zgodbe."
+      "opis": "Deset ločenih zgodb, ki se odvijajo v tednih pred božičem in se ukvarjajo z različnimi platmi ljubezni."
     },
     {
       "kanal": "Cinemax",
@@ -2194,7 +2196,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "V Colorado Springsu v 70. letih prejšnjega stoletja afroameriški policist in njegov judovski kolega izvedeta tajno operacijo in se infiltrirata v Ku Klux Klan."
+      "opis": "V Colorado Springsu v sedemdesetih letih prejšnjega stoletja afroameriški policist in njegov judovski kolega izvedeta tajno operacijo ter se infiltrirata v Ku Klux Klan."
     },
     {
       "kanal": "Cinemax 2",
@@ -2370,14 +2372,14 @@
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Možek 2",
+      "naslov": "Spider-Man 2",
       "datum": "2026-12-27",
       "ura": "12:20",
       "trajanje": 155,
       "zanri": [
         "Drama"
       ],
-      "opis": "Medtem ko Peter Parker razmišlja, da bi se odpovedal življenju superjunaka, se Spider-Man spopadle z novim sovražnikom – dr. Ottom Octaviusom."
+      "opis": "Medtem ko se Peter Parker spopada z osebnimi težavami in razmišlja, da bi opustil svojo superjunaško vlogo, se mora soočiti z novim, nevarnim sovražnikom – dr. Ottom Octaviusom."
     },
     {
       "kanal": "Cinemax",
@@ -2388,7 +2390,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Človeštvu znova grozi uničenje, zato morata Optimus Prime in Autoboti še enkrat rešiti svet. Vendar se je tokrat vlada obrnila proti njim, zato potrebujejo novo ekipo zaveznikov, ki jo vodi Mark Wahlberg."
+      "opis": "Avtoboti morajo pobegniti lovcu na glave, ki je prevzel nadzor nad človeško usodo; Optimus Prime in njegova ekipa se nepričakovano zatečejo k mehaniku, njegovi hčerki in njenemu fantu..."
     },
     {
       "kanal": "National Geographic",
@@ -2510,7 +2512,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Sulejmane, pariški dostavljalec hrane s kolesom in prosilec za azil, ima dva dni časa, da pripravi svojo zgodbo in si zagotovi zakonito bivanje."
+      "opis": "Sulejman, pariški dostavljalec hrane s kolesom in prosilec za azil, ima dva dni časa, da pripravi svojo zgodbo in si zagotovi zakonito bivanje."
     },
     {
       "kanal": "HBO",
@@ -2533,7 +2535,7 @@
       "zanri": [
         "ZF & Fantazija"
       ],
-      "opis": "Zla čarovnica Quintessa najame transformerja Optimusa Primea, da uniči Zemljo in reši planet Cybertron. Zato potrebuje artefakt iz časov kralja Arturja."
+      "opis": "Smrtonosna grožnja iz Zemeljske preteklosti se ponovno pojavi. Autoboti in Decepticoni se podajo na lov za izgubljenim artefaktom, medtem ko Optimus Prime v vesolju sreča svojega stvaritelja."
     },
     {
       "kanal": "STAR Movies",
@@ -2557,7 +2559,7 @@
         "Romantika",
         "Družinski"
       ],
-      "opis": "Holly je deloholik, ki nima časa za romantiko ali praznike. Med nakupovanjem božičnega drevesa spozna dva čudovita fanta, vendar se izkaže, da sta brata."
+      "opis": "Holly je deloholičarka, ki nima časa za romantiko ali praznike. Med nakupovanjem božičnega drevesa spozna dva čudovita fanta, vendar se izkaže, da sta brata."
     },
     {
       "kanal": "CineStar 2",
@@ -2923,7 +2925,7 @@
         "Drama",
         "Družinski"
       ],
-      "opis": "Film \"Družinski boj\" spremlja Sarayu in Zaka, otroka nekdastih borcev WWE, ki poskušata uresničiti svoje sanje in postati novi zvezdniki rokoborbe."
+      "opis": "Film \"Družinski boj\" spremlja Sarayu in Zaka, otroka nekdanjih borcev WWE, ki poskušata uresničiti svoje sanje in postati novi zvezdniki rokoborbe."
     },
     {
       "kanal": "CineStar 2",
@@ -2939,7 +2941,7 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Nepreadečni Spider-Man 2",
+      "naslov": "Neverjetni Spider-Man 2",
       "datum": "2026-12-27",
       "ura": "22:30",
       "trajanje": 170,
@@ -3023,7 +3025,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Med obiskom družine v unutrašnjosti države se izkušeni igralec Isaiah ponovno zaplete v svet zabave, ko ga prepričajo, da prevzame vodenje božičnega mjuzikla."
+      "opis": "Med obiskom družine v notranjosti države se izkušeni igralec Isaiah ponovno zaplete v svet zabave, ko ga prepričajo, da prevzame vodenje božičnega muzikala."
     },
     {
       "kanal": "National Geographic",
@@ -3045,7 +3047,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Ko placnemu morilcu diagnosticirajo smrtno bolezen, najame morilce, da bi sodili njemu."
+      "opis": "Ko plačanemu morilcu diagnosticirajo smrtno bolezen, najame morilce, da bi sodili njemu."
     },
     {
       "kanal": "HRT 2",
