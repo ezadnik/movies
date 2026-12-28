@@ -1,119 +1,7 @@
 {
-  "posodobljeno": "28.12.2026 ob 16:05",
-  "stevilo_filmov": 276,
+  "posodobljeno": "28.12.2026 ob 18:18",
+  "stevilo_filmov": 266,
   "filmi": [
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Turbo",
-      "datum": "2026-12-28",
-      "ura": "14:45",
-      "trajanje": 120,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Nenavadna nesreča bi lahko pomagala navadnemu vrtnemu polžu uresničiti njegove največje sanje: zmago na dirki Indy 500."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Ponovno na nogah",
-      "datum": "2026-12-28",
-      "ura": "14:47",
-      "trajanje": 81,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Mlada nadobudna umetnostna drsalka se spoprijema s pritiski tekmovanj, osebnega razvoja in samospoznanja ter stremi k popolnosti tako na ledu kot zunaj njega."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Cena resnice",
-      "datum": "2026-12-28",
-      "ura": "14:55",
-      "trajanje": 130,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Mickey Haller je odvetnik, ki branči kriminalce, pisarno pa ima na zadnjem sedežu lincolna continental, s katerim se vozi po ulicah Los Angelesa."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Made in EU",
-      "datum": "2026-12-28",
-      "ura": "15:15",
-      "trajanje": 110,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Iva, delavka v tovarni oblačil na podeželju Bolgarije, postane prva okužena s covidom v svojem mestu, kar sproži val obtožb in družbenega izobčenja."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Tata pod losjim kolesom",
-      "datum": "2026-12-28",
-      "ura": "15:25",
-      "trajanje": 135,
-      "zanri": [
-        "Pustolovščina"
-      ],
-      "opis": "Zasidrani poslovnež Sandy Patterson se odpravi iz Denverja na Florido, da bi našel žensko, ki mu je ukradla identiteto in se več let izdajala zanj."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Tenet",
-      "datum": "2026-12-28",
-      "ura": "15:36",
-      "trajanje": 146,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Oborožen samo z eno besedo, \"Tenet\", in v boj za preživetje celotnega sveta se Protagonist poda skozi mračni svet mednarodne špijonaže v misiji, ki se bo odvijala zunaj meja prave resničnosti..."
-    },
-    {
-      "kanal": "STAR Crime",
-      "naslov": "VIP: Visok intelektualni potencial",
-      "datum": "2026-12-28",
-      "ura": "15:45",
-      "trajanje": 85,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Umor sodnice. 38-letna gospodinja Morgane Alvaro se ponaša z visokim intelektualnim potencialom. Kljub svoji uporniški naravi se znajde v položaju, ko lahko pomaga pri policijskih preiskavah in sodeluje z detektivom Adamom Karadecom."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božična romanca: Ljubezenska zgodba s Chiefs",
-      "datum": "2026-12-28",
-      "ura": "16:00",
-      "trajanje": 120,
-      "zanri": [
-        "Drama",
-        "Romantika",
-        "Družinski"
-      ],
-      "opis": "Ko si tri popolnoma različna dekleta zaželijo želje na božičnem plesu, ugotovijo, da njihova nova življenja niso takšna, kot so si jih predstavljala."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Konec Hrastove Ulice",
-      "datum": "2026-12-28",
-      "ura": "16:00",
-      "trajanje": 100,
-      "zanri": [
-        "ZF & Fantazija"
-      ],
-      "opis": "Ko vesoljski dogodek loči sosesko od predmestja, mora družina držati skupaj, da preživi v nevarnem, neznanem okolju."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Fokus",
-      "datum": "2026-12-28",
-      "ura": "16:08",
-      "trajanje": 102,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "V Buenos Airesu, sredi zadnje, zelo nevarne spletke prebrisanega prevaranta Nickyja (Will Smith), se pojavi ženska iz njegove preteklosti, zdaj vsestranska usodna ženska (Margot Robbie), in mu prekriža načrte..."
-    },
     {
       "kanal": "Viasat Kino",
       "naslov": "Veseli pujs",
@@ -1211,14 +1099,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Samo Za Hrabre",
+      "naslov": "Samo za hrabre",
       "datum": "2026-12-29",
       "ura": "13:45",
       "trajanje": 145,
       "zanri": [
         "Drama"
       ],
-      "opis": "Temeljeno na istinitoj priči elitne posade vatrogasaca iz Prescotta u Arizoni, koja se borila s požarom u Yarnellu, u lipnju 2013. godine, a u kojoj je život izgubilo 19 članova posade."
+      "opis": "Film temelji na resnični zgodbi elitne enote gasilcev iz Prescotta v Arizoni, ki se je junija 2013 borila z ognjenimi zublji v Yarnellu, pri čemer je življenje izgubilo 19 članov posadke."
     },
     {
       "kanal": "Diva",
@@ -1291,25 +1179,26 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Nacionalna Sigurnost",
+      "naslov": "Nacionalna varnost",
       "datum": "2026-12-29",
       "ura": "15:30",
       "trajanje": 100,
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Earl Montgomery kadet je LA policije koji se često ponaša kao da je on najpametniji i najbitniji."
+      "opis": "Earl Montgomery je policijski kadet v Los Angelesu, ki se pogosto vede, kot da je najpametnejši in najpomembnejši na svetu."
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Avanture Gospodina Peabodya I Shermana",
+      "naslov": "Avanture gospoda Peabodyja in Shermana",
       "datum": "2026-12-29",
       "ura": "15:35",
       "trajanje": 115,
       "zanri": [
-        "Drama"
+        "Pustolovščina",
+        "Družinski"
       ],
-      "opis": "G. Peabody je pravi genij koji je, igrom slučaja, pas. Sa svojim ljudskim sinom Shermanom, upustit će se u najneobičniju avanturu da popravi vremenski jaz koji su stvorili."
+      "opis": "Gospod Peabody je pravi genij, ki je po naključju pes. Skupaj s posvojenim človeškim sinom Shermanom se poda na nadvse nenavadno pustolovščino, da bi popravil časovno vrzel, ki sta jo povzročila."
     },
     {
       "kanal": "STAR Crime",
@@ -1346,14 +1235,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "200% Vuk",
+      "naslov": "200-odstotni volk",
       "datum": "2026-12-29",
       "ura": "16:10",
       "trajanje": 105,
       "zanri": [
-        "Drama"
+        "Pustolovščina"
       ],
-      "opis": "U novoj avanturi, Freddy misli da ima sve što je potrebno da vodi svoj čopor vukodlaka, ali zaslužiti poštovanje svojih članova čopora pokazuje se kao izazov. Kad bi barem bio više... vučji."
+      "opis": "V novi pustolovščini Freddy verjame, da ima vse, kar je potrebno za vodenje krdela volkodlakov, vendar se izkaže, da je pridobitev spoštovanja članov krdela pravi izziv. Ko bi le bil vsaj malo bolj... volčji."
     },
     {
       "kanal": "Cinemax",
@@ -1382,14 +1271,14 @@
     },
     {
       "kanal": "HRT 2",
-      "naslov": "Srcem Za Domovinu, Humanitarni Koncert Za Pogođene Požarom U Omišu",
+      "naslov": "S srcem za domovino: Humanitarni koncert za območja, prizadeta v požaru v Omišu",
       "datum": "2026-12-29",
       "ura": "16:50",
       "trajanje": 95,
       "zanri": [
         "Drama"
       ],
-      "opis": "Humanitarni koncert \"Srcem za domovinu\" kojim se prikupljaju sredstva za sanaciju posljedica požara koji je ovoga ljeta zadesio Omiš."
+      "opis": "Humanitarni koncert \"S srcem za domovino\", s katerim zbirajo sredstva za sanacijo posledic požara, ki je letos poleti prizadel Omiš."
     },
     {
       "kanal": "Viasat Kino",
@@ -1504,14 +1393,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božićne Priče Za Laku Noć",
+      "naslov": "Božične zgodbe za laku noč",
       "datum": "2026-12-29",
       "ura": "20:00",
       "trajanje": 115,
       "zanri": [
-        "Akcija"
+        "Družinski"
       ],
-      "opis": "Dok joj je suprug nestao u akciji, Danielle njihovoj maloj kćeri čita priče za laku noć o njemu. No tada počinje primjećivati znakove da je on još tu."
+      "opis": "Medtem ko mož pogrešanega vojaka Danielle hčerkici bere pravljice za lahko noč o njem, začne opažati znake, da je oče še vedno v bližini."
     },
     {
       "kanal": "HBO",
@@ -1526,37 +1415,38 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Nebo Boje Vanilije",
+      "naslov": "Nebo barve vanilije",
       "datum": "2026-12-29",
       "ura": "20:00",
       "trajanje": 175,
       "zanri": [
-        "Akcija"
+        "Drama"
       ],
-      "opis": "Privilegirani život razmaženog i uobraženog izdavačkog magnata okreće se naglavačke nakon prometne nesreće u kojoj je sudjelovala njegova ogorčena ljubavnica."
+      "opis": "Privlačno življenje razvajenega in domišljavega založniškega mogotca se postavi na glavo po prometni nesreči, v kateri je bila udeležena njegova zagrenjena ljubimka."
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Da Vincijev Kod",
+      "naslov": "Da Vincijeva šifra",
       "datum": "2026-12-29",
       "ura": "20:02",
       "trajanje": 145,
       "zanri": [
-        "Akcija"
+        "Kriminalka"
       ],
-      "opis": "Ubojstvo u Louvreu i znakovi na Da Vincijevim slikama razotkrit će religijsku zagonetku koju je dvije tisuće godina štitilo tajno društvo – zagonetku koja bi mogla uzdrmati temelje kršćanstva."
+      "opis": "Umor v Louvru in sledi na Da Vincijevih slikah razkrijejo versko skrivnost, ki jo je dvatisočletje varovala tajna družba – skrivnost, ki bi lahko zamajala temelje krščanstva."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Čuvaj Me S Leđa",
+      "naslov": "Kileri",
       "datum": "2026-12-29",
       "ura": "20:20",
       "trajanje": 125,
       "zanri": [
         "Komedija",
-        "Akcija"
+        "Akcija",
+        "Kriminalka"
       ],
-      "opis": "Genijalna akcijska komedija, u kojoj glavne uloge imaju Samuel L. Jackson i Ryan Reynolds. Jackson je najtraženiji plaćeni ubojica na svijetu, a vrhunski agent (Reynolds) ima zadatak štititi ga."
+      "opis": "Bistroumna akcijska komedija, v kateri blestita Samuel L. Jackson in Ryan Reynolds. Jackson je najbolj iskani morilec na svetu, vrhunski varnostni agent (Reynolds) pa ga mora varovati."
     },
     {
       "kanal": "Cinemax 2",
@@ -1583,14 +1473,14 @@
     },
     {
       "kanal": "STAR Life",
-      "naslov": "Vidimo Se U Snovima",
+      "naslov": "Se vidimo v sanjah",
       "datum": "2026-12-29",
       "ura": "20:55",
       "trajanje": 110,
       "zanri": [
         "Drama"
       ],
-      "opis": "Udovica, čiji je život postao pomalo monoton u dvadeset godina od smrti supruga, no osobni gubitak poremeti svakodnevnu rutinu."
+      "opis": "Udovici, katere življenje je v dvajsetih letih po moževi smrti postalo precej monotono, osebna izguba pretrese vsakdanjo rutino."
     },
     {
       "kanal": "Viasat Kino",
@@ -1605,7 +1495,7 @@
     },
     {
       "kanal": "HRT 2",
-      "naslov": "Svemirski Kauboji",
+      "naslov": "Vesoljski kavbojci",
       "datum": "2026-12-29",
       "ura": "21:40",
       "trajanje": 130,
@@ -1614,7 +1504,7 @@
         "Drama",
         "ZF & Fantazija"
       ],
-      "opis": "Znanstveno-fantastična drama. Središte za zrakoplovne testove američke vojske, 1958. Nakon što dvojica mladih vojnih pilota Frank Corvin (T. Stephens) i Hawk Hawkins (E."
+      "opis": "Znanstvenofantastična drama. Center za letalske preizkuse ameriške vojske, leto 1958. Potem ko mlada vojaška pilota Frank Corvin (T. Stephens) in Hawk Hawkins (E.)..."
     },
     {
       "kanal": "Diva",
@@ -1675,36 +1565,37 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Mutne Vode",
+      "naslov": "Umazane vode",
       "datum": "2026-12-29",
       "ura": "22:25",
       "trajanje": 135,
       "zanri": [
         "Drama"
       ],
-      "opis": "Robert Bilott ugledni je korporacijski odvjetnik koji je čitavu svoju karijeru posvetio zastupanju velikih tvrtki kemijske industrije."
+      "opis": "Robert Bilott je ugleden korporativni odvetnik, ki je celotno kariero posvetil zastopanju velikih podjetij kemijske industrije."
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Anđeli I Demoni",
+      "naslov": "Angeli in demoni",
       "datum": "2026-12-29",
       "ura": "22:27",
       "trajanje": 135,
       "zanri": [
+        "Kriminalka",
         "Grozljivka"
       ],
-      "opis": "Simbolog Robert Langdon (Tom Hanks) i partnerica ubijenog fizičara mahnito traže ukradeni izvor energije koji je iza Vatikana skrilo tajno bratstvo."
+      "opis": "Simbolog Robert Langdon (Tom Hanks) in sodelavka umorjenega fizika obupano iščeta ukradeni vir energije, ki ga je za Vatikanom skrila tajna bratovščina."
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Xxx: Povratak Xandera Cagea",
+      "naslov": "XXX: Vrnitev Xandera Cagea",
       "datum": "2026-12-29",
       "ura": "22:55",
       "trajanje": 125,
       "zanri": [
-        "Pustolovščina"
+        "Drama"
       ],
-      "opis": "Xander Cage je ostavljen da umre, no on se potajno vraća kako bi obavio novi i teži zadatak s Augustusom Gibbonsom."
+      "opis": "Xander Cage je prepuščen smrti, vendar se na skrivaj vrne, da bi skupaj z Augustusom Gibbonsom opravil novo in težjo nalogo."
     },
     {
       "kanal": "Viasat Kino",
@@ -1979,14 +1870,15 @@
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Avanture Gospodina Peabodya I Shermana",
+      "naslov": "Avanture gospoda Peabodyja in Shermana",
       "datum": "2026-12-30",
       "ura": "05:30",
       "trajanje": 105,
       "zanri": [
-        "Drama"
+        "Pustolovščina",
+        "Družinski"
       ],
-      "opis": "G. Peabody je pravi genij koji je, igrom slučaja, pas. Sa svojim ljudskim sinom Shermanom, upustit će se u najneobičniju avanturu da popravi vremenski jaz koji su stvorili."
+      "opis": "Gospod Peabody je pravi genij, ki je po naključju pes. Skupaj s posvojenim človeškim sinom Shermanom se poda na nadvse nenavadno pustolovščino, da bi popravil časovno vrzel, ki sta jo povzročila."
     },
     {
       "kanal": "HBO",
@@ -2124,14 +2016,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Samo Za Hrabre",
+      "naslov": "Samo za hrabre",
       "datum": "2026-12-30",
       "ura": "08:20",
       "trajanje": 145,
       "zanri": [
         "Drama"
       ],
-      "opis": "Temeljeno na istinitoj priči elitne posade vatrogasaca iz Prescotta u Arizoni, koja se borila s požarom u Yarnellu, u lipnju 2013. godine, a u kojoj je život izgubilo 19 članova posade."
+      "opis": "Film temelji na resnični zgodbi elitne enote gasilcev iz Prescotta v Arizoni, ki se je junija 2013 borila z ognjenimi zublji v Yarnellu, pri čemer je življenje izgubilo 19 članov posadke."
     },
     {
       "kanal": "HBO 2",
@@ -2258,14 +2150,14 @@
     },
     {
       "kanal": "STAR Life",
-      "naslov": "Vidimo Se U Snovima",
+      "naslov": "Se vidimo v sanjah",
       "datum": "2026-12-30",
       "ura": "11:05",
       "trajanje": 110,
       "zanri": [
         "Drama"
       ],
-      "opis": "Udovica, čiji je život postao pomalo monoton u dvadeset godina od smrti supruga, no osobni gubitak poremeti svakodnevnu rutinu."
+      "opis": "Udovici, katere življenje je v dvajsetih letih po moževi smrti postalo precej monotono, osebna izguba pretrese vsakdanjo rutino."
     },
     {
       "kanal": "STAR Movies",
@@ -2314,14 +2206,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Božićne Priče Za Laku Noć",
+      "naslov": "Božične zgodbe za laku noč",
       "datum": "2026-12-30",
       "ura": "12:20",
       "trajanje": 115,
       "zanri": [
-        "Akcija"
+        "Družinski"
       ],
-      "opis": "Dok joj je suprug nestao u akciji, Danielle njihovoj maloj kćeri čita priče za laku noć o njemu. No tada počinje primjećivati znakove da je on još tu."
+      "opis": "Medtem ko mož pogrešanega vojaka Danielle hčerkici bere pravljice za lahko noč o njem, začne opažati znake, da je oče še vedno v bližini."
     },
     {
       "kanal": "CineStar 2",
@@ -2372,14 +2264,14 @@
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Da Vincijev Kod",
+      "naslov": "Da Vincijeva šifra",
       "datum": "2026-12-30",
       "ura": "13:21",
       "trajanje": 145,
       "zanri": [
-        "Akcija"
+        "Kriminalka"
       ],
-      "opis": "Ubojstvo u Louvreu i znakovi na Da Vincijevim slikama razotkrit će religijsku zagonetku koju je dvije tisuće godina štitilo tajno društvo – zagonetku koja bi mogla uzdrmati temelje kršćanstva."
+      "opis": "Umor v Louvru in sledi na Da Vincijevih slikah razkrijejo versko skrivnost, ki jo je dvatisočletje varovala tajna družba – skrivnost, ki bi lahko zamajala temelje krščanstva."
     },
     {
       "kanal": "Cinemax 2",
@@ -2418,14 +2310,14 @@
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Kapetan Gaćeša: Prvi Epski Film",
+      "naslov": "Gospod Gaćeša: Prvi epski film",
       "datum": "2026-12-30",
       "ura": "14:10",
       "trajanje": 120,
       "zanri": [
         "Komedija"
       ],
-      "opis": "Dva ludo maštovita šaljivca hipnotiziraju mrzovoljnog ravnatelja da pomisli da je smiješno entuzijastičan, ali nevjerojatno glup superheroj u donjem rublju."
+      "opis": "Dva nora in domiselna šaljivca hipnotizirata zatečenega ravnatelja, da začne verjeti, da je zabaven, navdušen, a neizmerno neumni superjunak v spodnjih hlačah."
     },
     {
       "kanal": "Diva",
@@ -2469,18 +2361,18 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "40-godišnji Vincent uskoro će postati otac. Prilikom druženja sa sestrom, njezinim mužem i prijateljem on objavi ime svog budućeg sina."
+      "opis": "Štiridesetletni Vincent bo kmalu postal oče. Med druženjem s sestro, njenim možem in prijateljem razkrije ime svojega bodočega sina."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "U Sjeni Zavjere",
+      "naslov": "V senci zarote",
       "datum": "2026-12-30",
       "ura": "15:00",
       "trajanje": 110,
       "zanri": [
-        "Pustolovščina"
+        "Akcija"
       ],
-      "opis": "Problematični Travis Blok je vladin operativac koji je zadužen za izvlačenje tajnih agenata iz opasnih situacija."
+      "opis": "Težavni Travis Blok je vladni operativec, ki je zadolžen za reševanje tajnih agentov iz nevarnih situacij."
     },
     {
       "kanal": "STAR Movies",
@@ -2491,7 +2383,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Whoopi Goldberg igra ženu koja pokušava uspjeti na Wall Streetu. Da bi uspjela, mora izmisliti partnera bijelca. Ova urnebesna priča popraćena je smijehom i oštrom kritikom društva."
+      "opis": "Whoopi Goldberg igra žensko, ki se trudi uspeti na Wall Streetu. Da bi ji uspelo, si mora izmisliti belega partnerja. To zabavno zgodbo spremljata obilo smeha in ostra kritika družbe."
     },
     {
       "kanal": "STAR Crime",
@@ -2506,14 +2398,15 @@
     },
     {
       "kanal": "Cinemax",
-      "naslov": "Anđeli I Demoni",
+      "naslov": "Angeli in demoni",
       "datum": "2026-12-30",
       "ura": "15:46",
       "trajanje": 135,
       "zanri": [
+        "Kriminalka",
         "Grozljivka"
       ],
-      "opis": "Simbolog Robert Langdon (Tom Hanks) i partnerica ubijenog fizičara mahnito traže ukradeni izvor energije koji je iza Vatikana skrilo tajno bratstvo."
+      "opis": "Simbolog Robert Langdon (Tom Hanks) in sodelavka umorjenega fizika obupano iščeta ukradeni vir energije, ki ga je za Vatikanom skrila tajna bratovščina."
     },
     {
       "kanal": "HBO 2",
@@ -2528,14 +2421,14 @@
     },
     {
       "kanal": "Viasat Kino",
-      "naslov": "Pet Legendi",
+      "naslov": "Pet legend",
       "datum": "2026-12-30",
       "ura": "16:10",
       "trajanje": 120,
       "zanri": [
         "Akcija"
       ],
-      "opis": "Kad zli duh Pitch pokrene napad na Zemlju, Besmrtni Čuvari udružuju se da zaštite nevinost djece diljem svijeta."
+      "opis": "Ko zli duh Pitch sproži napad na Zemljo, se nesmrtni varuhi združijo, da bi zaščitili nedolžnost otrok po vsem svetu."
     },
     {
       "kanal": "Diva",
