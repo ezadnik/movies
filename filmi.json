@@ -1,112 +1,7 @@
 {
-  "posodobljeno": "30.12.2026 ob 13:58",
-  "stevilo_filmov": 292,
+  "posodobljeno": "30.12.2026 ob 15:38",
+  "stevilo_filmov": 283,
   "filmi": [
-    {
-      "kanal": "Viasat Kino",
-      "naslov": "Veseli pujs",
-      "datum": "2026-12-30",
-      "ura": "12:15",
-      "trajanje": 115,
-      "zanri": [
-        "Drama",
-        "Pustolovščina"
-      ],
-      "opis": "Barry B. Benson, ki je pravkar diplomiral, je razočaran nad edino karierno izbiro – pridelavo medu. Na drznem potovanju zunaj panja Barryju reši življenje Vanessa, cvetličarka iz New Yorka."
-    },
-    {
-      "kanal": "Diva",
-      "naslov": "Božične zgodbe za laku noč",
-      "datum": "2026-12-30",
-      "ura": "12:20",
-      "trajanje": 115,
-      "zanri": [
-        "Družinski"
-      ],
-      "opis": "Medtem ko mož pogrešanega vojaka Danielle hčerkici bere pravljice za lahko noč o njem, začne opažati znake, da je oče še vedno v bližini."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Reagan",
-      "datum": "2026-12-30",
-      "ura": "12:35",
-      "trajanje": 145,
-      "zanri": [
-        "Akcija",
-        "Drama"
-      ],
-      "opis": "Skozi oči Viktorja Petroviča, nekdastega agenta KGB-ja, katerega življenje se neizogibro prepleta z Ronaldom Reaganom, ko Sovjeti prvič opazijo Reagana kot hollywoodskega igralca, film ponuja edinstven in..."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Scott Pilgrim vs. svet",
-      "datum": "2026-12-30",
-      "ura": "12:40",
-      "trajanje": 110,
-      "zanri": [
-        "Drama",
-        "Romantika"
-      ],
-      "opis": "Nova ljubezen Scotta Pilgrima ima vrsto neprijetnih bivših fantov, ki nadzorujejo njegovo ljubezensko življenje in bodo storili vse, da ga uničijo. Če želi osvojiti svojo pravo ljubezen, jih mora premagati vse..."
-    },
-    {
-      "kanal": "HBO",
-      "naslov": "Spider-Man: Daleč od doma",
-      "datum": "2026-12-30",
-      "ura": "12:41",
-      "trajanje": 126,
-      "zanri": [
-        "Kriminalka",
-        "Pustolovščina"
-      ],
-      "opis": "Peter Parker (Tom Holland) se odloči, da se bo s sošolci odpravil na potovanje po Evropi."
-    },
-    {
-      "kanal": "STAR Movies",
-      "naslov": "Jumanji: The Next Level",
-      "datum": "2026-12-30",
-      "ura": "13:15",
-      "trajanje": 145,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Ekipa se vrača, a igra ni več taka kot nekoč. Film »Jumanji: The Next Level« prinaša zgodbo o reševanju enega izmed igralcev..."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Da Vincijeva šifra",
-      "datum": "2026-12-30",
-      "ura": "13:21",
-      "trajanje": 145,
-      "zanri": [
-        "Kriminalka"
-      ],
-      "opis": "Umor v Louvru in sledi na Da Vincijevih slikah razkrijejo versko skrivnost, ki jo je dvatisočletje varovala tajna družba – skrivnost, ki bi lahko zamajala temelje krščanstva."
-    },
-    {
-      "kanal": "Cinemax 2",
-      "naslov": "Od marca do maja",
-      "datum": "2026-12-30",
-      "ura": "13:30",
-      "trajanje": 85,
-      "zanri": [
-        "Drama",
-        "Družinski"
-      ],
-      "opis": "Ritem družinskega življenja na podeželski hiši se poruši, ko starša v poznih štiridesetih letih nepričakovano izvesta, da pričakujeta še enega otroka."
-    },
-    {
-      "kanal": "STAR Channel",
-      "naslov": "Spider-Man: Daleč od doma",
-      "datum": "2026-12-30",
-      "ura": "13:35",
-      "trajanje": 160,
-      "zanri": [
-        "Kriminalka",
-        "Pustolovščina"
-      ],
-      "opis": "Peter Parker (Tom Holland) se odloči, da se bo s sošolci odpravil na potovanje po Evropi."
-    },
     {
       "kanal": "Discovery",
       "naslov": "Reševalna kmetija",
@@ -1520,14 +1415,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Radosna Gđa Čudo Debbie Macomber",
+      "naslov": "Božična čarovnija gospe Miracle",
       "datum": "2026-12-31",
       "ura": "18:00",
       "trajanje": 120,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Rivalstvo među braćom i sestrama prijeti razjediniti troje nasljednika tvrtke. A onda u upravu stiže gđa Miracle kako bi unijela božićnu čaroliju."
+      "opis": "Bratje in sestre se spopadajo z rivalstvom, ki ogroža dediče podjetja. Nato pa v vodstvo vstopi gospa Miracle, da bi prinesla pravo božično čarovnijo."
     },
     {
       "kanal": "Viasat Kino",
@@ -1542,14 +1437,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Bezvremenska Adaline",
+      "naslov": "Bregovi ljubezni",
       "datum": "2026-12-31",
       "ura": "18:20",
       "trajanje": 120,
       "zanri": [
         "Drama"
       ],
-      "opis": "Nakon što strada u automobilskoj nesreći dvadesetdevetogodišnja Adaline Bowman vrati se u život. No poslije toga Adaline neće ostarjeti ni dana."
+      "opis": "Ko devetindvajsetletna Adaline Bowman doživi hudo prometno nesrečo, se vrne v življenje. Vendar pa po tem dogodku Adaline ne se stara več niti za en dan."
     },
     {
       "kanal": "Cinemax 2",
@@ -1609,14 +1504,14 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Sretna Nova Godina",
+      "naslov": "Srečno novo leto",
       "datum": "2026-12-31",
       "ura": "20:00",
       "trajanje": 145,
       "zanri": [
-        "Pustolovščina"
+        "Drama"
       ],
-      "opis": "Životi nekoliko parova i samaca u New Yorku isprepleću se tijekom novogodišnje noći."
+      "opis": "Življenja več parov in samskih oseb v New Yorku se prepletejo med praznovanjem novoletne noči."
     },
     {
       "kanal": "Cinemax",
@@ -1633,14 +1528,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Vuk S Wall Streeta",
+      "naslov": "Volk z Wall Streeta",
       "datum": "2026-12-31",
       "ura": "20:20",
       "trajanje": 185,
       "zanri": [
         "Drama"
       ],
-      "opis": "Martin Scorsese režira istinitu priču o mladom i ambicioznom brokeru Jordanu Belfortu (Leonardo DiCaprio), koji ostaje bez posla te sve znanje stečeno na Wall Streetu pokušava usmjeriti prema..."
+      "opis": "Martin Scorsese režira resnično zgodbo o mladem in ambicioznem borznem posredniku Jordanu Belfortu (Leonardo DiCaprio), ki ostane brez službe, zato poskusi vse svoje znanje z Wall Streeta usmeriti v..."
     },
     {
       "kanal": "HRT 2",
@@ -1681,14 +1576,14 @@
     },
     {
       "kanal": "STAR Life",
-      "naslov": "Legenda O Jeseni",
+      "naslov": "Legenda o jeseni",
       "datum": "2026-12-31",
       "ura": "21:00",
       "trajanje": 150,
       "zanri": [
         "Drama"
       ],
-      "opis": "Početkom dvadesetog stoljeća, tri brata i njihov otac žive u divljini Montane gdje će biti pogođeni izdajom, povijesti, ljubavlju, prirodom i ratom."
+      "opis": "V začetku 20. stoletja oče in trije bratje živijo v divjini Montane, kjer se soočajo z izdajo, zgodovino, ljubeznijo, naravo in vojno."
     },
     {
       "kanal": "Viasat Kino",
@@ -2436,14 +2331,14 @@
     },
     {
       "kanal": "STAR Life",
-      "naslov": "Legenda O Jeseni",
+      "naslov": "Legenda o jeseni",
       "datum": "2027-01-01",
       "ura": "11:05",
       "trajanje": 110,
       "zanri": [
         "Drama"
       ],
-      "opis": "Početkom dvadesetog stoljeća, tri brata i njihov otac žive u divljini Montane gdje će biti pogođeni izdajom, povijesti, ljubavlju, prirodom i ratom."
+      "opis": "V začetku 20. stoletja oče in trije bratje živijo v divjini Montane, kjer se soočajo z izdajo, zgodovino, ljubeznijo, naravo in vojno."
     },
     {
       "kanal": "Cinemax",
@@ -2516,14 +2411,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Bezvremenska Adaline",
+      "naslov": "Bregovi ljubezni",
       "datum": "2027-01-01",
       "ura": "12:50",
       "trajanje": 120,
       "zanri": [
         "Drama"
       ],
-      "opis": "Nakon što strada u automobilskoj nesreći dvadesetdevetogodišnja Adaline Bowman vrati se u život. No poslije toga Adaline neće ostarjeti ni dana."
+      "opis": "Ko devetindvajsetletna Adaline Bowman doživi hudo prometno nesrečo, se vrne v življenje. Vendar pa po tem dogodku Adaline ne se stara več niti za en dan."
     },
     {
       "kanal": "Cinemax",
@@ -2596,14 +2491,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Radosna Gđa Čudo Debbie Macomber",
+      "naslov": "Božična čarovnija gospe Miracle",
       "datum": "2027-01-01",
       "ura": "14:20",
       "trajanje": 110,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Rivalstvo među braćom i sestrama prijeti razjediniti troje nasljednika tvrtke. A onda u upravu stiže gđa Miracle kako bi unijela božićnu čaroliju."
+      "opis": "Bratje in sestre se spopadajo z rivalstvom, ki ogroža dediče podjetja. Nato pa v vodstvo vstopi gospa Miracle, da bi prinesla pravo božično čarovnijo."
     },
     {
       "kanal": "Cinemax",
