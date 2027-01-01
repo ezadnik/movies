@@ -23,7 +23,7 @@
         "Drama",
         "Pustolovščina"
       ],
-      "opis": "Donald Sutherland in Helen Mirren uprizorita par, ki se v svojem zvestem staremu avtodomu poda na potovanje od doma v Bostonu do doma svoje literarne idole Ernesta Hemingwaya na otočju Florida Keys."
+      "opis": "Donald Sutherland in Helen Mirren uprizorita par, ki se v svojem zvestem staremu avtodomu poda na potovanje od doma v Bostonu do doma svojega literarnega idola Ernesta Hemingwaya na otočju Florida Keys."
     },
     {
       "kanal": "Diva",
@@ -146,7 +146,7 @@
         "ZF & Fantazija",
         "Pustolovščina"
       ],
-      "opis": "Pred 13 leti je zlobni general Zhong prevzel nadzor nad planetom Bana in ga uničil. Vladi vlada z željezno roko."
+      "opis": "Pred 13 leti je zlobni general Zhong prevzel nadzor nad planetom Bana in ga uničil. Vladi z železno roko."
     },
     {
       "kanal": "HBO",
@@ -169,7 +169,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Nerodni, velikodušni in telesno omejeni Bean odide na počitnice na jug Francije, kjer se zaplete v situacijo z mladim sinom romunskega novinarja in čudovito, ambiciozno francosko starleto."
+      "opis": "Nerodni, velikodušni in nerodni Bean odide na počitnice na jug Francije, kjer se zaplete v situacijo z mladim sinom romunskega novinarja in čudovito, ambiciozno francosko starleto."
     },
     {
       "kanal": "HRT 2",
@@ -294,7 +294,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Mlada, ambiciozna zakonska posrednica se znajde razpeta med popolnim partnerjem in svojim nepopolnim bivšim."
+      "opis": "Mlada in ambiciozna zakonska posrednica se znajde razpeta med navidezno popolnim partnerjem in svojim nepopolnim bivšim."
     },
     {
       "kanal": "Diva",
@@ -381,9 +381,9 @@
       "ura": "21:00",
       "trajanje": 210,
       "zanri": [
-        "Drama"
+        "Kriminalka"
       ],
-      "opis": "Odkritje dolgo skrite skrivnosti pripelje mladega iztrebljevalca K-ja do nekdanjega iztrebljevalca Ricka Deckarda, ki velja za pogrešanega že trideset let."
+      "opis": "Leta 2049 v Los Angelesu novi iztrebljevalec začne preiskavo, ki ga pripelje do sledi o prejšnjem iztrebljevalcu, ki je izginil pred štiridesetimi leti."
     },
     {
       "kanal": "HRT 2",
@@ -633,7 +633,7 @@
         "Romantika",
         "Družinski"
       ],
-      "opis": "Holly je deloholik, ki nima časa za romantiko ali praznike. Med nakupovanjem božičnega drevesa spozna dva čudovita fanta, vendar se izkaže, da sta brata."
+      "opis": "Holly je deloholičarka, ki nima časa za romantiko ali praznike. Med nakupovanjem božičnega drevesa spozna dva čudovita fanta, vendar se izkaže, da sta brata."
     },
     {
       "kanal": "CineStar 2",
@@ -723,7 +723,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Film Olivera Hirschbiegela (\"Poskus\" in \"Inazija\") o morilcu, ki si ne upa prositi za odpuščanje, in tekmecu, ki mu ga ne more obljubiti."
+      "opis": "Film Olivera Hirschbiegela (\"Poskus\" in \"Zadnji dan\") o morilcu, ki si ne upa prositi za odpuščanje, in tekmecu, ki mu ga ne more obljubiti."
     },
     {
       "kanal": "Diva",
@@ -768,7 +768,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Ko placnemu morilcu diagnosticirajo smrtno bolezen, najame morilce, da bi sodili njemu."
+      "opis": "Ko plačanemu morilcu diagnosticirajo smrtno bolezen, najame morilce, da bi sodili njemu."
     },
     {
       "kanal": "HBO",
@@ -1087,7 +1087,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Mlada, ambiciozna zakonska posrednica se znajde razpeta med popolnim partnerjem in svojim nepopolnim bivšim."
+      "opis": "Mlada in ambiciozna zakonska posrednica se znajde razpeta med navidezno popolnim partnerjem in svojim nepopolnim bivšim."
     },
     {
       "kanal": "STAR Movies",
@@ -1362,7 +1362,7 @@
     },
     {
       "kanal": "STAR Channel",
-      "naslov": "Možje v črnem: Globalna grožnja",
+      "naslov": "Može v črnem: Globalna grožnja",
       "datum": "2027-01-02",
       "ura": "14:55",
       "trajanje": 120,
@@ -1370,7 +1370,7 @@
         "ZF & Fantazija",
         "Pustolovščina"
       ],
-      "opis": "Možje v črnem so vedno varovali Zemljo pred vesoljskim drhalom. V novi pustolovini se soočajo z doslej največjo grožnjo – izdajalcem v lastnih vrstah."
+      "opis": "Može v črnem so vedno varovali Zemljo pred vesoljskim drhalom. V novi pustolovini se soočajo z doslej največjo grožnjo – izdajalcem v lastnih vrstah."
     },
     {
       "kanal": "STAR Movies",
@@ -1404,18 +1404,18 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Miles Morales živi običajno najstniško življenje v New Yorku, dokler ga ne ugrizne pauk. Po tem Miles postane Spider-Man."
+      "opis": "Miles Morales živi običajno najstniško življenje v New Yorku, dokler ga ne ugrizne radioaktiven pajek. Kmalu zatem Miles odkrije svoje nove supermoči in postane novi Spider-Man."
     },
     {
       "kanal": "Diva",
-      "naslov": "Božič sirske glasbe",
+      "naslov": "Božična pesem",
       "datum": "2027-01-02",
       "ura": "16:10",
       "trajanje": 110,
       "zanri": [
         "Družinski"
       ],
-      "opis": "Gentry Wade želi pozabiti, da je hči pokojne legende country glasbe. Toda ko se čudežno vrne v leto 1995, se med njima začne stkati posebna vez."
+      "opis": "Gentry Wade želi pozabiti, da je hči pokojne legende country glasbe. Toda ko se nenavadno vrne v leto 1995, se med njima začne stkati posebna vez."
     },
     {
       "kanal": "Viasat Kino",
@@ -1511,14 +1511,14 @@
     },
     {
       "kanal": "HRT 2",
-      "naslov": "Vse te leta",
+      "naslov": "Vsa ta leta",
       "datum": "2027-01-02",
       "ura": "18:04",
       "trajanje": 131,
       "zanri": [
         "Družinski"
       ],
-      "opis": "Včasih v kakem verzu slišimo prav tisto, kar bi si želeli povedati sami. Takšne pesmi odpirajo Vse te leta, glasbeni triptih, pripravljen ob obletnici Hrvaškega radia in televizije."
+      "opis": "Včasih v kakem verzu slišimo prav tisto, kar bi si želeli povedati sami. Takšne pesmi odpirajo Vsa ta leta, glasbeni triptih, pripravljen ob obletnici Hrvaške radiotelevizije."
     },
     {
       "kanal": "Cinemax",
@@ -1541,7 +1541,7 @@
         "Komedija",
         "Grozljivka"
       ],
-      "opis": "Mlada dekle, ki v začetku 19. stoletja odrašča v revščini v Londonu, uporabi vso svojo duhovitost, zvijačnost in privlačnost, da bi se povzpela po družbeni lestvici in osvojila angleško družbo."
+      "opis": "Mlado dekle, ki v začetku 19. stoletja odrašča v revščini v Londonu, uporabi vso svojo duhovitost, zvijačnost in privlačnost, da bi se povzpela po družbeni lestvici in osvojila angleško družbo."
     },
     {
       "kanal": "STAR Crime",
@@ -1619,7 +1619,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Arheolog in univerzitetni profesor Indiana Jones mora najti legendarne zavezne skrinje, preden pade v roke Adolfa Hitlerja, ki namerava njeno moč uporabiti za..."
+      "opis": "Arheolog in univerzitetni profesor Indiana Jones mora najti legendarno zavezno skrinjo, preden pade v roke Adolfa Hitlerja, ki namerava njeno moč uporabiti za..."
     },
     {
       "kanal": "Diva",
@@ -1630,7 +1630,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Isabel odpre pekarno, potem ko kupi prazen lokal v majhnem mestu. Tam najde skrivnostno knjigo recepta in se začne spraševati, kdo jo je napisal."
+      "opis": "Isabel odpre pekarno, potem ko v majhnem mestu kupi prazen lokal. Tam naleti na skrivnostno knjigo receptov in se začne spraševati, kdo jo je napisal."
     },
     {
       "kanal": "STAR Life",
@@ -1664,7 +1664,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Lesley Manville igra gospođo Harris, vdovo in čistilko v Londonu v 50. letih prejšnjega stoletja, ki jo očaranost nad Diorjevo visoko modo popelje na pariško pustolovščino."
+      "opis": "Lesley Manville igra gospo Harris, vdovo in čistilko v Londonu v 50. letih prejšnjega stoletja, ki jo očaranost nad Diorjevo visoko modo popelje na pariško pustolovščino."
     },
     {
       "kanal": "STAR Crime",
@@ -1724,14 +1724,14 @@
     },
     {
       "kanal": "HBO 2",
-      "naslov": "Tvoje pošast",
+      "naslov": "Tvoja pošast",
       "datum": "2027-01-02",
       "ura": "21:32",
       "trajanje": 100,
       "zanri": [
         "Grozljivka"
       ],
-      "opis": "Po tem, ko jo je fant zapustil, Laura Franco naveže stik s strašljivim, a očarljivim pošastjo, ki živi v hiši njene matere."
+      "opis": "Nato ko jo zapusti fant, Laura Franco naveže stik s strašljivo, a očarljivo pošastjo, ki živi v hiši njene matere."
     },
     {
       "kanal": "Cinemax",
@@ -1865,7 +1865,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Medtem ko mož pogrešanega vojaka Danielle hčerkici bere pravljice za lahko noč o njem, začne opažati znake, da je oče še vedno v bližini."
+      "opis": "Medtem ko mož pogrešanega vojaka hčerkici bere pravljice za lahko noč o njem, Danielle začne opažati znake, da je oče še vedno v bližini."
     },
     {
       "kanal": "Cinemax 2",
@@ -1986,7 +1986,7 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Nepreadečni Spider-Man 2",
+      "naslov": "Neverjetni Spider-Man 2",
       "datum": "2027-01-03",
       "ura": "02:05",
       "trajanje": 125,
@@ -2139,7 +2139,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "V Colorado Springsu v 70. letih prejšnjega stoletja afroameriški policist in njegov judovski kolega izvedeta tajno operacijo in se infiltrirata v Ku Klux Klan."
+      "opis": "V Colorado Springsu v sedemdesetih letih prejšnjega stoletja afroameriški policist in njegov judovski kolega izvedeta tajno operacijo ter se infiltrirata v Ku Klux Klan."
     },
     {
       "kanal": "HBO 2",
@@ -2161,7 +2161,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Nenavaden in sramežljiv mladić dobi priložnost za opravljanje radijske prakse na nacionalnem radiu v Bruslju ter napreduje do ustvarjalca zvočnih učinkov (foley artist) ter urejevalca prenosov v živo."
+      "opis": "Nenavaden in sramežljiv mladić dobi priložnost za opravljanje radijske prakse na nacionalnem radiu v Bruslju ter napreduje do ustvarjalca zvočnih učinkov ter urejevalca prenosov v živo."
     },
     {
       "kanal": "STAR Movies",
@@ -2195,7 +2195,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "\"Ave, Cezar!\" spremlja en sam dan v življenju filmskega posrednika, ki rešuje težave za velika imena in zvezdnike."
+      "opis": "Film \"Ave, Cezar!\" spremlja en sam dan v življenju filmskega posrednika, ki rešuje težave za velika imena in zvezdnike."
     },
     {
       "kanal": "HRT 2",
@@ -2286,18 +2286,18 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Lesley Manville igra gospođo Harris, vdovo in čistilko v Londonu v 50. letih prejšnjega stoletja, ki jo očaranost nad Diorjevo visoko modo popelje na pariško pustolovščino."
+      "opis": "Lesley Manville igra gospo Harris, vdovo in čistilko v Londonu v 50. letih prejšnjega stoletja, ki jo očaranost nad Diorjevo visoko modo popelje na pariško pustolovščino."
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Eric Clapton: Život v 12 taktih",
+      "naslov": "Eric Clapton: Življenje v 12 taktih",
       "datum": "2027-01-03",
       "ura": "08:35",
       "trajanje": 145,
       "zanri": [
         "Drama"
       ],
-      "opis": "Intimna, razkritja polna glasbena odiseja o življenju in karieri kitarskega virtuoza Erica Claptona, ki jo pripovedujejo tisti, ki ga najbolje poznajo, med njimi B. B. King, Jimi Hendrix in..."
+      "opis": "Intimna, razkritja polna glasbena odiseja o življenju in karieri kitarskega virtuoza Erica Claptona, ki jo pripovedujejo tisti, ki ga najbolje poznajo, med njimi B. B. King, Jimi Hendrix in drugi."
     },
     {
       "kanal": "Cinemax",
@@ -2441,7 +2441,7 @@
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Arheolog in univerzitetni profesor Indiana Jones mora najti legendarne zavezne skrinje, preden pade v roke Adolfa Hitlerja, ki namerava njeno moč uporabiti za..."
+      "opis": "Arheolog in univerzitetni profesor Indiana Jones mora najti legendarno zavezno skrinjo, preden pade v roke Adolfa Hitlerja, ki namerava njeno moč uporabiti za..."
     },
     {
       "kanal": "STAR Life",
@@ -2467,7 +2467,7 @@
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Nepreadečni Spider-Man 2",
+      "naslov": "Neverjetni Spider-Man 2",
       "datum": "2027-01-03",
       "ura": "12:10",
       "trajanje": 175,
@@ -2824,7 +2824,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "\"Ave, Cezar!\" spremlja en sam dan v življenju filmskega posrednika, ki rešuje težave za velika imena in zvezdnike."
+      "opis": "Film \"Ave, Cezar!\" spremlja en sam dan v življenju filmskega posrednika, ki rešuje težave za velika imena in zvezdnike."
     },
     {
       "kanal": "HBO 2",
@@ -2959,7 +2959,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Nova Mehika, leta 1885. Mlada mati se je prisiljena združiti s svojim odtujenim očetom, potem ko ji hčer ugrabiapaški šaman."
+      "opis": "Nova Mehika, leta 1885. Mlada mati se je prisiljena združiti s svojim odtujenim očetom, potem ko ji hčer ugrabi apaški šaman."
     },
     {
       "kanal": "National Geographic",
@@ -3014,7 +3014,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Leah je kljub judovski veri velika ljubiteljica božiča. Ko je povabljena v dom fantove družine na praznike, se na začetku težko vključi."
+      "opis": "Leah je kljub judovski veri velika ljubiteljica božiča. Ko jo fantova družina povabi k sebi na praznike, se na začetku le stežka vključi."
     },
     {
       "kanal": "CineStar 2",
@@ -3025,7 +3025,7 @@
       "zanri": [
         "Kriminalka"
       ],
-      "opis": "Zgodba spremlja pisane prebivalce majhnega, slikovitega otoškega mesta, ki se morajo soočiti s pretresljivim umorom in odkritjem milijona dolarjev, kar vodi v vrsto vse slabših odločitev, ki..."
+      "opis": "Zgodba spremlja pisane prebivalce majhnega, slikovitega otoškega mesta, ki se morajo soočiti s pretresljivim umorom in odkritjem milijona dolarjev, kar sproži verigo vedno slabših odločitev, ki..."
     },
     {
       "kanal": "Cinemax 2",
@@ -3148,7 +3148,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Nerodni, velikodušni in telesno omejeni Bean odide na počitnice na jug Francije, kjer se zaplete v situacijo z mladim sinom romunskega novinarja in čudovito, ambiciozno francosko starleto."
+      "opis": "Nerodni, velikodušni in nerodni Bean odide na počitnice na jug Francije, kjer se zaplete v situacijo z mladim sinom romunskega novinarja in čudovito, ambiciozno francosko starleto."
     },
     {
       "kanal": "Cinemax 2",
@@ -3226,11 +3226,11 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "Una se bori z žalostjo, medtem ko skriva skrivnost, in ne zmore v celoti izraziti svojih čustev, medtem ko krmari skozi vrtinec zahtevnih dogodkov."
+      "opis": "Una se bori z žalostjo in skriva temno skrivnost, medtem ko poskuša ostati močna in se prebiti skozi vrtinec zahtevnih vsakdanjih dogodkov."
     },
     {
       "kanal": "STAR Movies",
-      "naslov": "Vozeč",
+      "naslov": "Baby Driver",
       "datum": "2027-01-04",
       "ura": "02:40",
       "trajanje": 95,
@@ -3239,7 +3239,7 @@
         "Drama",
         "Romantika"
       ],
-      "opis": "Mladi voznik je prisiljen delati za mafijskega šefa in se mora soočiti s posledicami, ko mu ponesrečen rop ogrozi življenje, ljubezen in svobodo..."
+      "opis": "Nadarjeni mladi voznik, ki je odvisen od glasbe za dosego najboljših rezultatov, je prisiljen delati za mafijskega šefa. Ko mu ponesrečen rop ogrozi življenje, ljubezen in svobodo, se mora soočiti s krutimi posledicami."
     },
     {
       "kanal": "Viasat Kino",
@@ -3285,7 +3285,7 @@
       "zanri": [
         "Družinski"
       ],
-      "opis": "Med obiskom družine v unutrašnjosti države se izkušeni igralec Isaiah ponovno zaplete v svet zabave, ko ga prepričajo, da prevzame vodenje božičnega mjuzikla."
+      "opis": "Med obiskom družine v notranjosti države se izkušeni igralec Isaiah ponovno zaplete v svet zabave, ko ga prepričajo, da prevzame vodenje božičnega muzikala."
     },
     {
       "kanal": "HBO 3",
