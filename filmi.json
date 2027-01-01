@@ -1,76 +1,7 @@
 {
-  "posodobljeno": "01.01.2027 ob 14:47",
-  "stevilo_filmov": 298,
+  "posodobljeno": "01.01.2027 ob 16:12",
+  "stevilo_filmov": 292,
   "filmi": [
-    {
-      "kanal": "HBO",
-      "naslov": "Batman: Na začetku",
-      "datum": "2027-01-01",
-      "ura": "12:47",
-      "trajanje": 135,
-      "zanri": [
-        "Akcija",
-        "Kriminalka"
-      ],
-      "opis": "Po umoru svojih premožnih staršev Bruce Wayne potuje po svetu in išče načine za boj proti krivici."
-    },
-    {
-      "kanal": "CineStar 2",
-      "naslov": "Bregovi ljubezni",
-      "datum": "2027-01-01",
-      "ura": "12:50",
-      "trajanje": 120,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Ko devetindvajsetletna Adaline Bowman doživi hudo prometno nesrečo, se vrne v življenje. Vendar pa po tem dogodku Adaline ne se stara več niti za en dan."
-    },
-    {
-      "kanal": "Cinemax",
-      "naslov": "Zajedljivi sosed",
-      "datum": "2027-01-01",
-      "ura": "12:50",
-      "trajanje": 95,
-      "zanri": [
-        "Drama"
-      ],
-      "opis": "Film ZAJEDLJIVI SOSED, postavljeni v osrčje gentrifikacije in družbenih neenakosti v Berlinu, se osredotoča na filmsko zvezdo (Daniel Brühl), ki jo sosed (Peter Kurth) sooči z odkritji, ki..."
-    },
-    {
-      "kanal": "STAR Channel",
-      "naslov": "Možje v črnem: Globalna grožnja",
-      "datum": "2027-01-01",
-      "ura": "13:25",
-      "trajanje": 115,
-      "zanri": [
-        "ZF & Fantazija",
-        "Pustolovščina"
-      ],
-      "opis": "Možje v črnem so vedno varovali Zemljo pred vesoljskim drhalom. V novi pustolovini se soočajo z doslej največjo grožnjo – izdajalcem v lastnih vrstah."
-    },
-    {
-      "kanal": "Discovery",
-      "naslov": "Reševalna kmetija",
-      "datum": "2027-01-01",
-      "ura": "14:00",
-      "trajanje": 120,
-      "zanri": [
-        "Akcija"
-      ],
-      "opis": "Ujeta v blatu. Misty in Matt se sama znajdeta v odločilni reševalni akciji za lastnike kmetije na Aljaski, ki so zboleli zaradi umazane vode in so ujeti v razpadajoči koči."
-    },
-    {
-      "kanal": "HBO 2",
-      "naslov": "Sladka mala skrivnost 2",
-      "datum": "2027-01-01",
-      "ura": "14:05",
-      "trajanje": 117,
-      "zanri": [
-        "Romantika",
-        "Pustolovščina"
-      ],
-      "opis": "Stephanie Smothers in Emily Nelson se ponovno srečata na čudovitem otoku Capri, tokrat na Emilyjini razkošni poroki."
-    },
     {
       "kanal": "Viasat Kino",
       "naslov": "Riba ribi grize rep",
@@ -2275,7 +2206,7 @@
       "zanri": [
         "Drama"
       ],
-      "opis": "I figli sono pezzi di cuore. U mjestu Trani beživotno tijelo djevojčice pronađeno je uz pustu plažu, ali žrtva nije bilo tko: Rossella Albani je kći jednog od najmoćnijih odvjetnika u tom području."
+      "opis": "Otroci so del srca. V kraju Trani ob zapuščeni plaži najdejo negibno truplo deklice, ki pa ni kdorkoli: Rossella Albani je hči enega najvplivnejših odvetnikov v tistem okrožju."
     },
     {
       "kanal": "Diva",
@@ -2470,14 +2401,14 @@
     },
     {
       "kanal": "CineStar 2",
-      "naslov": "Djevojka U Magli",
+      "naslov": "Dekle v megli",
       "datum": "2027-01-03",
       "ura": "11:00",
       "trajanje": 140,
       "zanri": [
         "Triler"
       ],
-      "opis": "Temeljno na bestseleru Donata Carrisija, koji je ujedno i redatelj filma. Djevojka u magli je zapanjujući, napeti triler u kojem na kraju svi likovi postanu sumnjivci."
+      "opis": "Posneto po knjižni uspešnici Donata Carrisija, ki je tudi režiser filma. Dekle v megli je osupljiv in napet triler, v katerem na koncu vsi liki postanejo osumljenci."
     },
     {
       "kanal": "HRT 2",
@@ -2605,14 +2536,16 @@
     },
     {
       "kanal": "HRT 2",
-      "naslov": "Obitelj Addams 2: Izlet",
+      "naslov": "Addamsevi 2: Izlet",
       "datum": "2027-01-03",
       "ura": "14:03",
       "trajanje": 92,
       "zanri": [
-        "Drama"
+        "Drama",
+        "Grozljivka",
+        "Družinski"
       ],
-      "opis": "Svima omiljena jeziva obitelj vraća se na male ekrane! Morticia i Gomez izvan sebe su što njihova djeca tako brzo odrastaju, izbjegavaju obiteljske večere i otresaju se na njih."
+      "opis": "Vsem ljubka grozljiva družina se vrača na male zaslone! Morticia in Gomez sta iz sebe, ker njuni otroci tako hitro odraščajo, se izogibajo družinskim večerjam in se obnašajo nesramno."
     },
     {
       "kanal": "HBO",
@@ -2638,14 +2571,14 @@
     },
     {
       "kanal": "Diva",
-      "naslov": "Veseli Božić",
+      "naslov": "Veseli božič",
       "datum": "2027-01-03",
       "ura": "14:20",
       "trajanje": 110,
       "zanri": [
-        "Drama"
+        "Družinski"
       ],
-      "opis": "Četvero braće i sestara nevoljko se vraća kući za blagdane. Svi još moraju učiti o odrastanju, a onda gradom počne harati misteriozni piroman."
+      "opis": "Štirje bratje in sestre se neradi vrnejo domov za praznike. Vsi se morajo še veliko naučiti o odraščanju, nato pa po mestu začne moriti skrivnostni požigalec."
     },
     {
       "kanal": "Viasat Kino",
@@ -2751,14 +2684,14 @@
     },
     {
       "kanal": "HRT 2",
-      "naslov": "Innsbruck: Novogodišnja Turneja 4 Skakaonice",
+      "naslov": "Innsbruck: Novoletna turneja 4 skakalnic",
       "datum": "2027-01-03",
       "ura": "16:25",
       "trajanje": 120,
       "zanri": [
         "Pustolovščina"
       ],
-      "opis": "Innsbruck: Novogodišnja turneja 4 skakaonice, prijenos."
+      "opis": "Innsbruck: Novoletna turneja 4 skakalnic, prenos."
     },
     {
       "kanal": "HBO",
