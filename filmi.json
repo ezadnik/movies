@@ -1362,7 +1362,7 @@
     },
     {
       "kanal": "STAR Channel",
-      "naslov": "Može v črnem: Globalna grožnja",
+      "naslov": "Možje v črnem: Globalna grožnja",
       "datum": "2027-01-02",
       "ura": "14:55",
       "trajanje": 120,
@@ -1370,7 +1370,7 @@
         "ZF & Fantazija",
         "Pustolovščina"
       ],
-      "opis": "Može v črnem so vedno varovali Zemljo pred vesoljskim drhalom. V novi pustolovini se soočajo z doslej največjo grožnjo – izdajalcem v lastnih vrstah."
+      "opis": "Možje v črnem so vedno varovali Zemljo pred vesoljskim drhalom. V novi pustolovini se soočajo z doslej največjo grožnjo – izdajalcem v lastnih vrstah."
     },
     {
       "kanal": "STAR Movies",
@@ -1731,7 +1731,7 @@
       "zanri": [
         "Grozljivka"
       ],
-      "opis": "Nato ko jo zapusti fant, Laura Franco naveže stik s strašljivo, a očarljivo pošastjo, ki živi v hiši njene matere."
+      "opis": "Nato ko jo zapusti fant, mlada igralka Laura Franco nepričakovano naveže stik s strašljivo, a čudaško očarljivo pošastjo, ki živi v omari v njeni novi hiši."
     },
     {
       "kanal": "Cinemax",
@@ -1991,9 +1991,9 @@
       "ura": "02:05",
       "trajanje": 125,
       "zanri": [
-        "Drama"
+        "Grozljivka"
       ],
-      "opis": "Peter Parker se spopada z vsakdanjimi izzivi, medtem ko skrivnostno podjetje Oscorp nanj pošlje vrsto močnih zlikovcev, ki ogrožajo njegovo življenje."
+      "opis": "Čudovito je biti Spider-Man. Vendar pa ima to svojo ceno: samo Spider-Man lahko zaščiti svoje sodržavljane v New Yorku pred grozljivimi zlikovci, ki ogrožajo mesto."
     },
     {
       "kanal": "Viasat Kino",
@@ -2472,9 +2472,9 @@
       "ura": "12:10",
       "trajanje": 175,
       "zanri": [
-        "Drama"
+        "Grozljivka"
       ],
-      "opis": "Peter Parker se spopada z vsakdanjimi izzivi, medtem ko skrivnostno podjetje Oscorp nanj pošlje vrsto močnih zlikovcev, ki ogrožajo njegovo življenje."
+      "opis": "Čudovito je biti Spider-Man. Vendar pa ima to svojo ceno: samo Spider-Man lahko zaščiti svoje sodržavljane v New Yorku pred grozljivimi zlikovci, ki ogrožajo mesto."
     },
     {
       "kanal": "HBO 2",
